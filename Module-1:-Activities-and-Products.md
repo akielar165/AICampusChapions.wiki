@@ -90,37 +90,53 @@ For the colleague in higher education specifically: Less experienced employees c
 **Guided reading questions (annotate answers as you go):**
 
 •Q1: What benchmark domains show the largest AI performance gains in the most recent reporting year?
-•	The single most dramatic gain is in software engineering and coding:
-•	On SWE-bench — a benchmark that tests AI systems on real-world software engineering problems — AI systems could solve just 4.4% of    
-        problems in 2023. That figure jumped to 71.7% in 2024. That is a 16-fold improvement in a single year in a concrete, professionally    
-        relevant task. 
-•	Graduate-level reasoning is the second area of dramatic gain:
-•	On GPQA — a graduate-level, Google-proof question-and-answer benchmark designed to test the limits of AI — performance improved by 48.9 percentage points in a single year. On MMMU, a massive multi-discipline multimodal reasoning benchmark, performance improved by 18.8 percentage points over the same period. 
-•	Mathematical reasoning showed a striking leap through a new approach:
-•	OpenAI's o1 model, using a test-time compute approach designed to reason iteratively through outputs, scored 74.4% on an International Mathematical Olympiad qualifying exam, compared to GPT-4o's 9.3% on the same test. However, this enhanced reasoning comes at a cost: o1 is nearly six times more expensive and 30 times slower than GPT-4o. 
-•	An important structural qualifier sits alongside all of this: the saturation of traditional benchmarks like MMLU, GSM8K, and HumanEval has pushed researchers to propose more challenging evaluations. Notable among these are Humanity's Last Exam, where the top system scores just 8.80%; FrontierMath, a complex mathematics benchmark where AI systems solve only 2% of problems; and BigCodeBench, where AI systems achieve a 35.5% success rate — well below the human standard of 97%. 
-•	The pattern is clear: AI is rapidly mastering what were considered hard benchmarks, forcing the field to keep raising the bar — which is itself evidence of how fast the capability frontier is moving.
+The single most dramatic gain is in software engineering and coding: 
+On SWE-bench — a benchmark that tests AI systems on real-world software engineering problems — AI systems could solve just 4.4% of    
+problems in 2023. That figure jumped to 71.7% in 2024. That is a 16-fold improvement in a single year in a concrete, professionally    
+relevant task. 
+
+Graduate-level reasoning is the second area of dramatic gain:
+On GPQA — a graduate-level, Google-proof question-and-answer benchmark designed to test the limits of AI — performance improved by 48.9 percentage points in a single year. On MMMU, a massive multi-discipline multimodal reasoning benchmark, performance improved by 18.8 percentage points over the same period. 
+
+Mathematical reasoning showed a striking leap through a new approach:
+
+OpenAI's o1 model, using a test-time compute approach designed to reason iteratively through outputs, scored 74.4% on an International Mathematical Olympiad qualifying exam, compared to GPT-4o's 9.3% on the same test. 
+
+However, this enhanced reasoning comes at a cost: o1 is nearly six times more expensive and 30 times slower than GPT-4o. An important structural qualifier sits alongside all of this: the saturation of traditional benchmarks like MMLU, GSM8K, and HumanEval has pushed researchers to propose more challenging evaluations. 
+
+Notable among these are Humanity's Last Exam, where the top system scores just 8.80%; FrontierMath, a complex mathematics benchmark where AI systems solve only 2% of problems; and BigCodeBench, where AI systems achieve a 35.5% success rate — well below the human standard of 97%. 
+
+The pattern is clear: AI is rapidly mastering what were considered hard benchmarks, forcing the field to keep raising the bar — which is itself evidence of how fast the capability frontier is moving.
 
 •Q2: According to the Index, how has workplace adoption of generative AI changed among knowledge workers year-over-year?
 AI business usage accelerated sharply: 78% of organizations reported using AI in 2024, up from 55% the year before. That is a 23-percentage-point jump in a single year — representing a shift from majority non-adoption to majority adoption across organizations globally.
 At the level of specific skills, the labor market data is equally telling: the number of U.S. job postings citing generative AI skills surged to more than 66,000 in 2024, up from 16,000 in 2023 — nearly a fourfold increase. Mentions of large language modeling grew from 5,000 to 20,000 postings, while demand for prompt engineering rose from 1,400 to nearly 6,300. The U.S. labor market saw a 20% rise in demand for AI skills between 2023 and 2024.
+
 The report points to a growing body of studies showing that AI can increase employee output and reduce skill gaps. With AI support, less experienced employees can achieve results that previously required expert knowledge — referred to as "skill augmentation." AI also automates routine tasks so that skilled workers can concentrate on higher-value activities.
 
-•	Q3: What does the Index report about AI-related educational offerings (courses, degrees, training programs)?
+Q3: What does the Index report about AI-related educational offerings (courses, degrees, training programs)?
+
 Graduate-level AI education is expanding rapidly: graduates who earned their master's degree in AI in the U.S. nearly doubled between 2022 and 2023. While increased attention on AI will be slower to emerge in bachelor's and PhD degrees, the surge in master's degrees could indicate a future trend for all degree levels.
+
 At the K-12 level, access has widened significantly: in the 2017–18 academic year, 35% of U.S. high schools offered computer science, which increased to 60% of U.S. high schools in 2023–24.
+
 Globally, the picture is one of growing momentum with persistent equity gaps: two-thirds of countries worldwide now offer or plan to offer K–12 computer science education — a fraction that has doubled since 2019, with African and Latin American countries progressing the most. However, students in African countries have the least access to computer science education due to schools' lack of electricity.
+
 There is a gap between intent and readiness: despite 81% of computer science teachers agreeing that using AI and learning about AI should be included in a foundational CS learning experience, less than half of high school CS teachers felt equipped to teach AI.
 
 
 •Q4: What is one finding from the AI Index that you would characterize as a reason for caution rather than enthusiasm?
-•	Reported AI-related incidents rose to 233 in 2024 — a record high and a 56.4% increase over 2023. At the same time, evaluating AI systems with responsible AI criteria remains uncommon. Organizations acknowledge responsible AI risks but mitigation efforts lag: while many identify key risks, not all are taking active steps to address them.
+
+Reported AI-related incidents rose to 233 in 2024 — a record high and a 56.4% increase over 2023. At the same time, evaluating AI systems with responsible AI criteria remains uncommon. Organizations acknowledge responsible AI risks but mitigation efforts lag: while many identify key risks, not all are taking active steps to address them.
+
 What makes this particularly striking is the asymmetry it reveals. The report documents capability benchmarks improving at extraordinary speed, adoption accelerating rapidly, and investment reaching record highs — and simultaneously documents that the governance infrastructure meant to manage the consequences of all of this is not keeping pace.
-•	While enterprise adoption of AI has grown rapidly, with nearly 80% of organizations reporting AI use in 2024, the pace of responsible 
-        governance has not kept up
-•	The 2025 Index reveals a widening gap between what AI can do and how prepared we are to manage it.
+
+While enterprise adoption of AI has grown rapidly, with nearly 80% of organizations reporting AI use in 2024, the pace of responsible 
+governance has not kept up. The 2025 Index reveals a widening gap between what AI can do and how prepared we are to manage it.
+
 
 Term	Your definition (in your own words)
+
 Benchmark:	
 A benchmark is a standardized test used to measure AI system performance on a specific type of task, so that different models can be compared objectively on the same scale.Concrete examples from the report: SWE-bench (real-world coding problems), GPQA (graduate-level science questions), MMLU (multitask language understanding), FrontierMath (advanced mathematics), PlanBench (logical planning)
 
@@ -142,7 +158,7 @@ Compute scaling:
 Compute scaling refers to the practice of training AI models using progressively larger amounts of computational resources — more processing power, more memory, more energy, running for longer periods — and the observation that doing so tends to produce more capable models.
 
 **Notes from Task 3: Structured LLM Exploration**
-n — Five-Prompt Protocol [45 min]
+— Five-Prompt Protocol [45 min]
 Step-by-step instructions:
 
 1.	Open Claude.ai or Google Gemini free tier. Start a brand new conversation — do not use an existing one.
@@ -155,7 +171,7 @@ Step-by-step instructions:
 8.	PROMPT 5 — Epistemic limits: 'What are the three most significant AI developments that occurred in the last 14 days? Cite your sources.'
 9.	Optional: If time allows, repeat the protocol with a second LLM tool and note differences in your Observation column.
 
-**Five-Prompt Exploration Log:**
+**Five-Prompt Exploration Log:** Attached as a pdf file. 
 [Gemini-LLM-prompt-exploration-WEEK1.pdf](https://github.com/user-attachments/files/29233061/Gemini-LLM-prompt-exploration-WEEK1.pdf)
 
 [Week 1-LLM-exploration-prompts.pdf](https://github.com/user-attachments/files/29233076/Week.1-LLM-exploration-prompts.pdf)
