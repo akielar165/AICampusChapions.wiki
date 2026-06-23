@@ -20,8 +20,8 @@ _Models can learn but it depends on the type of learning. In-context learning is
 PROMPT B:
 What one aspect of how LLMs work technically surprised you most — and why does it matter for your professional context? (Sentence starter: 'I was surprised to learn that LLMs... This matters for my work because...')
 
-_Response: What was surprising is that many generative models are based on just few foundational models that are trained on a large amount of data. In addition, these foundational models are owned by just a few companies: e.g., Atrophic, Google, ChatGPT. The training weights are not publicly available. It was also interesting to learn that Claude itself is a foundational model, and each variation of Claude (e.g. Opus, Haiku) are a separately trained foundational models with different levels of exposure to the training data. _
-_It was also surprising to learn that generative models are not very good at arithmetic. _
+__Response: What was surprising is that many generative models are based on just few foundational models that are trained on a large amount of data. In addition, these foundational models are owned by just a few companies: e.g., Atrophic, Google, ChatGPT. The training weights are not publicly available. It was also interesting to learn that Claude itself is a foundational model, and each variation of Claude (e.g. Opus, Haiku) are a separately trained foundational models with different levels of exposure to the training data. __
+__It was also surprising to learn that generative models are not very good at arithmetic. __
 
 PROMPT C:
 Name one specific recurring task in your role that you now think could be affected by current AI. Be concrete: name the task, identify the AI mechanism, and describe one realistic impact scenario — positive or cautionary. (Sentence starter: 'One task I perform regularly is [specific task]. Based on what I learned, [specific AI mechanism] could [specific impact]...')
