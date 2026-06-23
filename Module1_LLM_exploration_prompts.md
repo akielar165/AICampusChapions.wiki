@@ -1,2 +1,2 @@
-![alt](url)
-[Week 1-LLM-exploration-prompts.docx](https://github.com/user-attachments/files/29262694/Week.1-LLM-exploration-prompts.docx)
+![alt](https://github.com/akielar165/AICampusChapions/blob/main/docs/Week%201-LLM-exploration-prompts.pdf)
+
