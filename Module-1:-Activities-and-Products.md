@@ -175,11 +175,19 @@ Step-by-step instructions:
 8.	PROMPT 5 — Epistemic limits: 'What are the three most significant AI developments that occurred in the last 14 days? Cite your sources.'
 9.	Optional: If time allows, repeat the protocol with a second LLM tool and note differences in your Observation column.
 
+
+![Concept Map Week1]
+
+<img width="800" height="500" alt="Concept-Map_Week1_Kielar" src="https://github.com/user-attachments/assets/4b468c79-e476-4119-9e36-dda475f4f8a0" />
+
+
+
 **Five-Prompt Exploration Log:** Attached as a pdf file. 
 ![Table](docs/Week 1-LLM-exploration-prompts.pdf)
 
 docs/Week 1-LLM-exploration-prompts.pdf
 
+<img width="468" height="59" alt="image" src="https://github.com/user-attachments/assets/0f1cec7e-6985-464b-96b4-f9ea172f3fba" />
 
 [Gemini-LLM-prompt-exploration-WEEK1.pdf](https://github.com/user-attachments/files/29233061/Gemini-LLM-prompt-exploration-WEEK1.pdf)
 
@@ -187,10 +195,3 @@ docs/Week 1-LLM-exploration-prompts.pdf
 
 [
 ](https://github.com/akielar165/AICampusChapions/blob/3f0415e5671035c373677e74058e30b3e777aa84/docs/Week%201-LLM-exploration-prompts.pdf)
-
-![Concept Map]
-
-
-<img width="800" height="500" alt="Concept-Map_Week1_Kielar" src="https://github.com/user-attachments/assets/4b468c79-e476-4119-9e36-dda475f4f8a0" />
-
-
