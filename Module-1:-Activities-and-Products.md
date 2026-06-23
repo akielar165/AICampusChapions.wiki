@@ -1,4 +1,5 @@
 S2026: Module 1 Activities Template
+
 Notes from Reading 1
 Guided reading questions (annotate answers as you go):
 
@@ -61,6 +62,57 @@ Homogenization:	The idea that many models are based on just few pre-trained foun
 
 Homogenization refers to the trend where a small number of foundation models serve as the base for a very large number of AI applications. Rather than each application being built from scratch with its own distinct architecture and training, almost everything is now adapted from one of a handful of shared foundations.
 
+Notes from Reading 2: : [Stanford HAI AI Index 2025](https://hai.stanford.edu/assets/files/hai_ai_index_report_2025.pdf) — Executive Summary
+•The headline technical trends: where has AI performance improved most dramatically in the past year?
+•	A: Coding is the area of sharpest improvement. By 2024, AI performance saw remarkable improvements, with gains of 18.8 and 48.9 
+        percentage points on MMMU and GPQA respectively
+•	
+•The data on AI adoption in professional knowledge-work contexts — compare to your own experience.
+•	AI business usage is accelerating sharply: 78% of organizations reported using AI in 2024, up from 55% the year before. Meanwhile, a growing body of research confirms that AI boosts productivity and, in most cases, helps narrow skill gaps across the workforce. From my personal and professional experience, generative AI has been helpful in learning new concepts and generating prompts and ideas for teaching and in research context. 
 
+•The education chapter: what does the evidence show about AI use by students and faculty? 
+•	The chapter makes an important conceptual distinction between three things that are often conflated: AI in education (the usage of AI tools in teaching and learning), AI literacy (foundational understanding of how AI works, how to use it, and the risks of using it), and AI education (AI literacy plus technical skills required to build AI).
+While 81% of CS teachers believe AI should be included in foundational CS education, less than half feel equipped to teach it — 46% in high school, 44% in middle school, and just 34% in elementary school
+CS = Computer Science.
+On equity: which is directly relevant to a public research university like Arizona: Significant gaps remain in equitable access to CS education. In the 2023–24 academic year, students eligible for free or reduced-price lunch, those in small schools, students living in urban and rural areas, and Native students were less likely to have access to CS education. Students arriving at universities already carry these gaps, which shapes how AI tools in higher education either close or widen them further. 
+
+•Any statistic that you would want to cite when advising a colleague skeptical about AI's real-word impact?
+•	For the colleague who thinks AI is hype: In 2023, the FDA approved 223 AI-enabled medical devices, up from just six in 2015. On the roads, Waymo provides over 150,000 autonomous rides each week, while Baidu's Apollo Go robotaxi fleet now serves numerous cities across China. These are not demos — they are deployed systems affecting real patients and passengers. 
+•	For the colleague who thinks AI hasn't changed in years: On SWE-bench, AI systems could solve just 4.4% of real-world software engineering problems in 2023. That figure jumped to 71.7% in 2024. A 16-fold improvement in one year in a concrete, measurable task is not incremental progress.
+
+•	For the colleague focused on cost and accessibility: The inference cost for a system performing at the level of GPT-3.5 dropped over 280-fold between November 2022 and October 2024. At the hardware level, costs have declined by 30% annually, while energy efficiency has improved by 40% each year. The tools that seemed expensive and specialized two years ago are now approaching commodity pricing. 
+•	For the colleague in higher education specifically: Less experienced employees can achieve results that previously required expert knowledge — referred to as "skill augmentation." AI also automates routine tasks so that skilled workers can concentrate on higher-value activities. In a university context, this maps directly to student support, research assistance, and administrative efficiency
+
+Guided reading questions (annotate answers as you go):
+
+•Q1: What benchmark domains show the largest AI performance gains in the most recent reporting year?
+•	The single most dramatic gain is in software engineering and coding:
+•	On SWE-bench — a benchmark that tests AI systems on real-world software engineering problems — AI systems could solve just 4.4% of    
+        problems in 2023. That figure jumped to 71.7% in 2024. That is a 16-fold improvement in a single year in a concrete, professionally    
+        relevant task. 
+•	Graduate-level reasoning is the second area of dramatic gain:
+•	On GPQA — a graduate-level, Google-proof question-and-answer benchmark designed to test the limits of AI — performance improved by 48.9 percentage points in a single year. On MMMU, a massive multi-discipline multimodal reasoning benchmark, performance improved by 18.8 percentage points over the same period. 
+•	Mathematical reasoning showed a striking leap through a new approach:
+•	OpenAI's o1 model, using a test-time compute approach designed to reason iteratively through outputs, scored 74.4% on an International Mathematical Olympiad qualifying exam, compared to GPT-4o's 9.3% on the same test. However, this enhanced reasoning comes at a cost: o1 is nearly six times more expensive and 30 times slower than GPT-4o. 
+•	An important structural qualifier sits alongside all of this: the saturation of traditional benchmarks like MMLU, GSM8K, and HumanEval has pushed researchers to propose more challenging evaluations. Notable among these are Humanity's Last Exam, where the top system scores just 8.80%; FrontierMath, a complex mathematics benchmark where AI systems solve only 2% of problems; and BigCodeBench, where AI systems achieve a 35.5% success rate — well below the human standard of 97%. 
+•	The pattern is clear: AI is rapidly mastering what were considered hard benchmarks, forcing the field to keep raising the bar — which is itself evidence of how fast the capability frontier is moving.
+
+•Q2: According to the Index, how has workplace adoption of generative AI changed among knowledge workers year-over-year?
+AI business usage accelerated sharply: 78% of organizations reported using AI in 2024, up from 55% the year before. That is a 23-percentage-point jump in a single year — representing a shift from majority non-adoption to majority adoption across organizations globally.
+At the level of specific skills, the labor market data is equally telling: the number of U.S. job postings citing generative AI skills surged to more than 66,000 in 2024, up from 16,000 in 2023 — nearly a fourfold increase. Mentions of large language modeling grew from 5,000 to 20,000 postings, while demand for prompt engineering rose from 1,400 to nearly 6,300. The U.S. labor market saw a 20% rise in demand for AI skills between 2023 and 2024.
+The report points to a growing body of studies showing that AI can increase employee output and reduce skill gaps. With AI support, less experienced employees can achieve results that previously required expert knowledge — referred to as "skill augmentation." AI also automates routine tasks so that skilled workers can concentrate on higher-value activities.
+
+•	Q3: What does the Index report about AI-related educational offerings (courses, degrees, training programs)?
+Graduate-level AI education is expanding rapidly: graduates who earned their master's degree in AI in the U.S. nearly doubled between 2022 and 2023. While increased attention on AI will be slower to emerge in bachelor's and PhD degrees, the surge in master's degrees could indicate a future trend for all degree levels.
+At the K-12 level, access has widened significantly: in the 2017–18 academic year, 35% of U.S. high schools offered computer science, which increased to 60% of U.S. high schools in 2023–24.
+Globally, the picture is one of growing momentum with persistent equity gaps: two-thirds of countries worldwide now offer or plan to offer K–12 computer science education — a fraction that has doubled since 2019, with African and Latin American countries progressing the most. However, students in African countries have the least access to computer science education due to schools' lack of electricity.
+There is a gap between intent and readiness: despite 81% of computer science teachers agreeing that using AI and learning about AI should be included in a foundational CS learning experience, less than half of high school CS teachers felt equipped to teach AI.
+
+
+•Q4: What is one finding from the AI Index that you would characterize as a reason for caution rather than enthusiasm?
+•	Reported AI-related incidents rose to 233 in 2024 — a record high and a 56.4% increase over 2023. At the same time, evaluating AI systems with responsible AI criteria remains uncommon. Organizations acknowledge responsible AI risks but mitigation efforts lag: while many identify key risks, not all are taking active steps to address them.
+What makes this particularly striking is the asymmetry it reveals. The report documents capability benchmarks improving at extraordinary speed, adoption accelerating rapidly, and investment reaching record highs — and simultaneously documents that the governance infrastructure meant to manage the consequences of all of this is not keeping pace.
+•	While enterprise adoption of AI has grown rapidly, with nearly 80% of organizations reporting AI use in 2024, the pace of responsible governance has not kept up
+•	The 2025 Index reveals a widening gap between what AI can do and how prepared we are to manage it.
 
 
