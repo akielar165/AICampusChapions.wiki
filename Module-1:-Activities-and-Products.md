@@ -183,14 +183,12 @@ Step-by-step instructions:
 
 
 **Five-Prompt Exploration Log:** Attached as a pdf file. 
-[Click here to view the LLM Exploration Table (PDF)](https://github.com/akielar165/AICampusChapions/blob/main/docs/Week%201-LLM-exploration-prompts.pdf)
-
 
 ![Table](docs/Week 1-LLM-exploration-prompts.pdf)
 
 docs/Week 1-LLM-exploration-prompts.pdf
 
-
+[Click here to view the LLM Exploration Table (PDF)](https://github.com/akielar165/AICampusChapions/blob/main/docs/Week%201-LLM-exploration-prompts.pdf)
 
 
 [Gemini-LLM-prompt-exploration-WEEK1.pdf](https://github.com/user-attachments/files/29233061/Gemini-LLM-prompt-exploration-WEEK1.pdf)
