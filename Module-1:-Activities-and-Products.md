@@ -69,6 +69,7 @@ _Answer: Coding is the area of sharpest improvement. By 2024, AI performance saw
 _percentage points on MMMU and GPQA respectively. The data on AI adoption in professional knowledge-work contexts — compare to your own experience.AI business usage is accelerating sharply: 78% of organizations reported using AI in 2024, up from 55% the year before. Meanwhile, a growing body of research confirms that AI boosts productivity and, in most cases, helps narrow skill gaps across the workforce. From my personal and professional experience, generative AI has been helpful in learning new concepts and generating prompts and ideas for teaching and in research context._
 
 •The education chapter: what does the evidence show about AI use by students and faculty? 
+
 _The chapter makes an important conceptual distinction between three things that are often conflated: AI in education (the usage of AI tools in teaching and learning), AI literacy (foundational understanding of how AI works, how to use it, and the risks of using it), and AI education (AI literacy plus technical skills required to build AI)._
 _While 81% of CS teachers believe AI should be included in foundational CS education, less than half feel equipped to teach it — 46% in high school, 44% in middle school, and just 34% in elementary school._
 
@@ -77,11 +78,14 @@ CS = Computer Science.
 _On equity: which is directly relevant to a public research university like Arizona: Significant gaps remain in equitable access to CS education. In the 2023–24 academic year, students eligible for free or reduced-price lunch, those in small schools, students living in urban and rural areas, and Native students were less likely to have access to CS education. Students arriving at universities already carry these gaps, which shapes how AI tools in higher education either close or widen them further. _
 
 •Any statistic that you would want to cite when advising a colleague skeptical about AI's real-word impact?
-•	For the colleague who thinks AI is hype: In 2023, the FDA approved 223 AI-enabled medical devices, up from just six in 2015. On the roads, Waymo provides over 150,000 autonomous rides each week, while Baidu's Apollo Go robotaxi fleet now serves numerous cities across China. These are not demos — they are deployed systems affecting real patients and passengers. 
-•	For the colleague who thinks AI hasn't changed in years: On SWE-bench, AI systems could solve just 4.4% of real-world software engineering problems in 2023. That figure jumped to 71.7% in 2024. A 16-fold improvement in one year in a concrete, measurable task is not incremental progress.
 
-•	For the colleague focused on cost and accessibility: The inference cost for a system performing at the level of GPT-3.5 dropped over 280-fold between November 2022 and October 2024. At the hardware level, costs have declined by 30% annually, while energy efficiency has improved by 40% each year. The tools that seemed expensive and specialized two years ago are now approaching commodity pricing. 
-•	For the colleague in higher education specifically: Less experienced employees can achieve results that previously required expert knowledge — referred to as "skill augmentation." AI also automates routine tasks so that skilled workers can concentrate on higher-value activities. In a university context, this maps directly to student support, research assistance, and administrative efficiency
+For the colleague who thinks AI is hype: In 2023, the FDA approved 223 AI-enabled medical devices, up from just six in 2015. On the roads, Waymo provides over 150,000 autonomous rides each week, while Baidu's Apollo Go robotaxi fleet now serves numerous cities across China. These are not demos — they are deployed systems affecting real patients and passengers. 
+
+For the colleague who thinks AI hasn't changed in years: On SWE-bench, AI systems could solve just 4.4% of real-world software engineering problems in 2023. That figure jumped to 71.7% in 2024. A 16-fold improvement in one year in a concrete, measurable task is not incremental progress.
+
+For the colleague focused on cost and accessibility: The inference cost for a system performing at the level of GPT-3.5 dropped over 280-fold between November 2022 and October 2024. At the hardware level, costs have declined by 30% annually, while energy efficiency has improved by 40% each year. The tools that seemed expensive and specialized two years ago are now approaching commodity pricing. 
+
+For the colleague in higher education specifically: Less experienced employees can achieve results that previously required expert knowledge — referred to as "skill augmentation." AI also automates routine tasks so that skilled workers can concentrate on higher-value activities. In a university context, this maps directly to student support, research assistance, and administrative efficiency
 
 **Guided reading questions (annotate answers as you go):**
 
