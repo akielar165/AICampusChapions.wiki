@@ -1,2 +1,1 @@
-![LLM exploration table](https://github.com/akielar165/AICampusChapions/blob/main/docs/Week%201-LLM-exploration-prompts.pdf)
-
+[Click here to view the LLM Exploration Table (PDF)](https://github.com/akielar165/AICampusChapions/blob/main/docs/Week%201-LLM-exploration-prompts.pdf)
