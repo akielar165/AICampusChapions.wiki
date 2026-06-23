@@ -176,7 +176,7 @@ Step-by-step instructions:
 9.	Optional: If time allows, repeat the protocol with a second LLM tool and note differences in your Observation column.
 
 **Five-Prompt Exploration Log:** Attached as a pdf file. 
-[Table](docs/Week 1-LLM-exploration-prompts.pdf)
+![Table](docs/Week 1-LLM-exploration-prompts.pdf)
 
 docs/Week 1-LLM-exploration-prompts.pdf
 
@@ -184,3 +184,6 @@ docs/Week 1-LLM-exploration-prompts.pdf
 [Gemini-LLM-prompt-exploration-WEEK1.pdf](https://github.com/user-attachments/files/29233061/Gemini-LLM-prompt-exploration-WEEK1.pdf)
 
 [Week 1-LLM-exploration-prompts.pdf](https://github.com/user-attachments/files/29233076/Week.1-LLM-exploration-prompts.pdf)
+
+[
+](https://github.com/akielar165/AICampusChapions/blob/3f0415e5671035c373677e74058e30b3e777aa84/docs/Week%201-LLM-exploration-prompts.pdf)
