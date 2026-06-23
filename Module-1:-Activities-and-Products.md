@@ -187,3 +187,9 @@ docs/Week 1-LLM-exploration-prompts.pdf
 
 [
 ](https://github.com/akielar165/AICampusChapions/blob/3f0415e5671035c373677e74058e30b3e777aa84/docs/Week%201-LLM-exploration-prompts.pdf)
+
+AI concept Map file posted under Discussions
+
+<img width="4931" height="3272" alt="Concept-Map_Week1_Kielar" src="https://github.com/user-attachments/assets/a3f50947-7a68-4633-8ddb-c40bd867d56a" />
+<img width="4931" height="3272" alt="Concept-Map_Week1_Kielar" src="https://github.com/user-attachments/assets/a3f50947-7a68-4633-8ddb-c40bd867d56a" />
+
