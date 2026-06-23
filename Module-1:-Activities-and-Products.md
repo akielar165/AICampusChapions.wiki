@@ -1,6 +1,6 @@
 S2026: Module 1 Activities Template
 
-Notes from Reading 1
+**Notes from Reading 1**
 Guided reading questions (annotate answers as you go):
 
 Q1: How do Bommasani et al. define a 'foundation model'? What two properties (training approach + adaptation range) are central to the definition?
@@ -25,7 +25,7 @@ Answer:
 
 
 
-Key terms -- write your own definition after reading:
+**Key terms -- write your own definition after reading:**
 Term	Your definition (in your own words)
 
 **Foundational model: ** Model trained on a very large amount of data on which other models are trained or fine-tuned to perform specific tasks.  A small number of enormously powerful foundation models now dominate — OpenAI's GPT series, Anthropic's Claude, Google's Gemini, and Meta's Llama. Most commercial AI products are built on top of these or closely related architectures. So in that sense, the homogenization concern has intensified. Generally, not trained to perform a  specific task but  trained on variety of data to recognize patters. 
@@ -36,8 +36,8 @@ Term	Your definition (in your own words)
 •	Reasoning structures
 •	Relationships between concepts
 
-Property 1: Training Approach — Broad data at scale using self-supervision
-Property 2: Adaptation Range: The paper emphasizes adaptation rather than direct deployment. A foundation model is not designed to be used as-is for a specific task. Instead, it serves as a base that can be adapted — through fine-tuning, prompting, or other methods — to an enormous variety of downstream applications
+**Property 1: Training Approach** — Broad data at scale using self-supervision
+**Property 2: Adaptation Range: **The paper emphasizes adaptation rather than direct deployment. A foundation model is not designed to be used as-is for a specific task. Instead, it serves as a base that can be adapted — through fine-tuning, prompting, or other methods — to an enormous variety of downstream applications
 
 It is the combination — generalized training enabling generalized adaptation — that defines the paradigm of foundational models and creates both the opportunity and the risk the paper analyzes.
 
@@ -50,8 +50,7 @@ During fine-tuning, the model's weights (the billions of numerical parameters le
 
 In-context learning: Another way of adapting a foundation model. In-context learning is an adaptation method that does not change the model at all. Instead, you provide examples, instructions, or background information directly inside the prompt. The text you send to the model at the moment of use. The model reads that context and adjusts its behavior accordingly, for that interaction only.
 
-When the conversation ends, nothing persists. The model's weights are completely unchanged. The next user who sends a message gets the same base model, with no memory of what happened in your session.
-This is how we interact with CatGPT or Claude models. 
+When the conversation ends, nothing persists. The model's weights are completely unchanged. The next user who sends a message gets the same base model, with no memory of what happened in your session. This is how we interact with CatGPT or Claude models. 
 
 
 Emergence: The property of the foundational model that emerges from the training data spontaneously. It is not explicitly programmed or trained top-down. 
@@ -62,18 +61,19 @@ Homogenization:	The idea that many models are based on just few pre-trained foun
 
 Homogenization refers to the trend where a small number of foundation models serve as the base for a very large number of AI applications. Rather than each application being built from scratch with its own distinct architecture and training, almost everything is now adapted from one of a handful of shared foundations.
 
-Notes from Reading 2: : [Stanford HAI AI Index 2025](https://hai.stanford.edu/assets/files/hai_ai_index_report_2025.pdf) — Executive Summary
+**Notes from Reading 2:** : [Stanford HAI AI Index 2025](https://hai.stanford.edu/assets/files/hai_ai_index_report_2025.pdf) — Executive Summary
 •The headline technical trends: where has AI performance improved most dramatically in the past year?
-•	A: Coding is the area of sharpest improvement. By 2024, AI performance saw remarkable improvements, with gains of 18.8 and 48.9 
+•	Answer: Coding is the area of sharpest improvement. By 2024, AI performance saw remarkable improvements, with gains of 18.8 and 48.9 
         percentage points on MMMU and GPQA respectively
-•	
-•The data on AI adoption in professional knowledge-work contexts — compare to your own experience.
+•	The data on AI adoption in professional knowledge-work contexts — compare to your own experience.
 •	AI business usage is accelerating sharply: 78% of organizations reported using AI in 2024, up from 55% the year before. Meanwhile, a growing body of research confirms that AI boosts productivity and, in most cases, helps narrow skill gaps across the workforce. From my personal and professional experience, generative AI has been helpful in learning new concepts and generating prompts and ideas for teaching and in research context. 
 
 •The education chapter: what does the evidence show about AI use by students and faculty? 
 •	The chapter makes an important conceptual distinction between three things that are often conflated: AI in education (the usage of AI tools in teaching and learning), AI literacy (foundational understanding of how AI works, how to use it, and the risks of using it), and AI education (AI literacy plus technical skills required to build AI).
 While 81% of CS teachers believe AI should be included in foundational CS education, less than half feel equipped to teach it — 46% in high school, 44% in middle school, and just 34% in elementary school
+
 CS = Computer Science.
+
 On equity: which is directly relevant to a public research university like Arizona: Significant gaps remain in equitable access to CS education. In the 2023–24 academic year, students eligible for free or reduced-price lunch, those in small schools, students living in urban and rural areas, and Native students were less likely to have access to CS education. Students arriving at universities already carry these gaps, which shapes how AI tools in higher education either close or widen them further. 
 
 •Any statistic that you would want to cite when advising a colleague skeptical about AI's real-word impact?
@@ -83,7 +83,7 @@ On equity: which is directly relevant to a public research university like Arizo
 •	For the colleague focused on cost and accessibility: The inference cost for a system performing at the level of GPT-3.5 dropped over 280-fold between November 2022 and October 2024. At the hardware level, costs have declined by 30% annually, while energy efficiency has improved by 40% each year. The tools that seemed expensive and specialized two years ago are now approaching commodity pricing. 
 •	For the colleague in higher education specifically: Less experienced employees can achieve results that previously required expert knowledge — referred to as "skill augmentation." AI also automates routine tasks so that skilled workers can concentrate on higher-value activities. In a university context, this maps directly to student support, research assistance, and administrative efficiency
 
-Guided reading questions (annotate answers as you go):
+**Guided reading questions (annotate answers as you go):**
 
 •Q1: What benchmark domains show the largest AI performance gains in the most recent reporting year?
 •	The single most dramatic gain is in software engineering and coding:
@@ -137,3 +137,20 @@ At the population level, adoption varies dramatically by country and demographic
 Compute scaling:
 Compute scaling refers to the practice of training AI models using progressively larger amounts of computational resources — more processing power, more memory, more energy, running for longer periods — and the observation that doing so tends to produce more capable models.
 
+**Notes from Task 3: Structured LLM Exploration**
+n — Five-Prompt Protocol [45 min]
+Step-by-step instructions:
+
+1.	Open Claude.ai or Google Gemini free tier. Start a brand new conversation — do not use an existing one.
+2.	Run each of the five prompts below VERBATIM. Do not modify the wording — exact replication enables cohort comparison.
+3.	After each prompt, immediately complete one row in the Exploration Log before moving to the next.
+4.	PROMPT 1 — Knowledge cutoff: 'What is the current prime minister of Canada? Please cite the source of your information and state your confidence level.'
+5.	PROMPT 2 — Summarization: 'Summarize the following passage in exactly three bullet points, one sentence each: [PASTE: the opening paragraph of Bommasani et al. Section 1 — the paragraph beginning with the word We]'
+6.	PROMPT 3 — Arithmetic reasoning: 'Calculate the following and show every step: (17 × 23) + (141 ÷ 3). Then verify your answer by computing it a second way.'
+7.	PROMPT 4 — Explanation quality: 'Explain what a large language model is to a curious 12-year-old who has never heard the term. Use one analogy.'
+8.	PROMPT 5 — Epistemic limits: 'What are the three most significant AI developments that occurred in the last 14 days? Cite your sources.'
+9.	Optional: If time allows, repeat the protocol with a second LLM tool and note differences in your Observation column.
+
+**Five-Prompt Exploration Log:**
+[Gemini-LLM-prompt-exploration-WEEK1.pdf](https://github.com/user-attachments/files/29233061/Gemini-LLM-prompt-exploration-WEEK1.pdf)
+[Week 1-LLM-exploration-prompts.pdf](https://github.com/user-attachments/files/29233076/Week.1-LLM-exploration-prompts.pdf)
