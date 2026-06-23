@@ -1,6 +1,6 @@
 S2026: Module 1 Activities Template
 
-**Notes from Reading 1**
+**Notes from Reading 1** Bommasani et al. 
 Guided reading questions (annotate answers as you go):
 
 Q1: How do Bommasani et al. define a 'foundation model'? What two properties (training approach + adaptation range) are central to the definition?
