@@ -62,19 +62,19 @@ Homogenization:	The idea that many models are based on just few pre-trained foun
 Homogenization refers to the trend where a small number of foundation models serve as the base for a very large number of AI applications. Rather than each application being built from scratch with its own distinct architecture and training, almost everything is now adapted from one of a handful of shared foundations.
 
 **Notes from Reading 2:** : [Stanford HAI AI Index 2025](https://hai.stanford.edu/assets/files/hai_ai_index_report_2025.pdf) — Executive Summary
+
 •The headline technical trends: where has AI performance improved most dramatically in the past year?
-•	_Answer: Coding is the area of sharpest improvement. By 2024, AI performance saw remarkable improvements, with gains of 18.8 and 48.9 _
-        _percentage points on MMMU and GPQA respectively_
-_•	The data on AI adoption in professional knowledge-work contexts — compare to your own experience._
-_•	AI business usage is accelerating sharply: 78% of organizations reported using AI in 2024, up from 55% the year before. Meanwhile, a growing body of research confirms that AI boosts productivity and, in most cases, helps narrow skill gaps across the workforce. From my personal and professional experience, generative AI has been helpful in learning new concepts and generating prompts and ideas for teaching and in research context. _
+
+_Answer: Coding is the area of sharpest improvement. By 2024, AI performance saw remarkable improvements, with gains of 18.8 and 48.9 __
+_percentage points on MMMU and GPQA respectively. The data on AI adoption in professional knowledge-work contexts — compare to your own experience.AI business usage is accelerating sharply: 78% of organizations reported using AI in 2024, up from 55% the year before. Meanwhile, a growing body of research confirms that AI boosts productivity and, in most cases, helps narrow skill gaps across the workforce. From my personal and professional experience, generative AI has been helpful in learning new concepts and generating prompts and ideas for teaching and in research context._
 
 •The education chapter: what does the evidence show about AI use by students and faculty? 
-•	The chapter makes an important conceptual distinction between three things that are often conflated: AI in education (the usage of AI tools in teaching and learning), AI literacy (foundational understanding of how AI works, how to use it, and the risks of using it), and AI education (AI literacy plus technical skills required to build AI).
-While 81% of CS teachers believe AI should be included in foundational CS education, less than half feel equipped to teach it — 46% in high school, 44% in middle school, and just 34% in elementary school
+_The chapter makes an important conceptual distinction between three things that are often conflated: AI in education (the usage of AI tools in teaching and learning), AI literacy (foundational understanding of how AI works, how to use it, and the risks of using it), and AI education (AI literacy plus technical skills required to build AI)._
+_While 81% of CS teachers believe AI should be included in foundational CS education, less than half feel equipped to teach it — 46% in high school, 44% in middle school, and just 34% in elementary school._
 
 CS = Computer Science.
 
-On equity: which is directly relevant to a public research university like Arizona: Significant gaps remain in equitable access to CS education. In the 2023–24 academic year, students eligible for free or reduced-price lunch, those in small schools, students living in urban and rural areas, and Native students were less likely to have access to CS education. Students arriving at universities already carry these gaps, which shapes how AI tools in higher education either close or widen them further. 
+_On equity: which is directly relevant to a public research university like Arizona: Significant gaps remain in equitable access to CS education. In the 2023–24 academic year, students eligible for free or reduced-price lunch, those in small schools, students living in urban and rural areas, and Native students were less likely to have access to CS education. Students arriving at universities already carry these gaps, which shapes how AI tools in higher education either close or widen them further. _
 
 •Any statistic that you would want to cite when advising a colleague skeptical about AI's real-word impact?
 •	For the colleague who thinks AI is hype: In 2023, the FDA approved 223 AI-enabled medical devices, up from just six in 2015. On the roads, Waymo provides over 150,000 autonomous rides each week, while Baidu's Apollo Go robotaxi fleet now serves numerous cities across China. These are not demos — they are deployed systems affecting real patients and passengers. 
