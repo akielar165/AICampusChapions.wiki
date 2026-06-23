@@ -153,4 +153,5 @@ Step-by-step instructions:
 
 **Five-Prompt Exploration Log:**
 [Gemini-LLM-prompt-exploration-WEEK1.pdf](https://github.com/user-attachments/files/29233061/Gemini-LLM-prompt-exploration-WEEK1.pdf)
+
 [Week 1-LLM-exploration-prompts.pdf](https://github.com/user-attachments/files/29233076/Week.1-LLM-exploration-prompts.pdf)
