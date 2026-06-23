@@ -1,1 +1,1 @@
-This is where activities and outputs for Week 2 are strored
+This is where activities and outputs for Week 2 are stored
