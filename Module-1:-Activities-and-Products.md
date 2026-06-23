@@ -75,7 +75,7 @@ _While 81% of CS teachers believe AI should be included in foundational CS educa
 
 CS = Computer Science.
 
-_On equity: which is directly relevant to a public research university like Arizona: Significant gaps remain in equitable access to CS education. In the 2023–24 academic year, students eligible for free or reduced-price lunch, those in small schools, students living in urban and rural areas, and Native students were less likely to have access to CS education. Students arriving at universities already carry these gaps, which shapes how AI tools in higher education either close or widen them further. _
+On equity: which is directly relevant to a public research university like Arizona: Significant gaps remain in equitable access to CS education. In the 2023–24 academic year, students eligible for free or reduced-price lunch, those in small schools, students living in urban and rural areas, and Native students were less likely to have access to CS education. Students arriving at universities already carry these gaps, which shapes how AI tools in higher education either close or widen them further.
 
 •Any statistic that you would want to cite when advising a colleague skeptical about AI's real-word impact?
 
@@ -90,12 +90,15 @@ For the colleague in higher education specifically: Less experienced employees c
 **Guided reading questions (annotate answers as you go):**
 
 •Q1: What benchmark domains show the largest AI performance gains in the most recent reporting year?
+
 The single most dramatic gain is in software engineering and coding: 
+
 On SWE-bench — a benchmark that tests AI systems on real-world software engineering problems — AI systems could solve just 4.4% of    
 problems in 2023. That figure jumped to 71.7% in 2024. That is a 16-fold improvement in a single year in a concrete, professionally    
 relevant task. 
 
 Graduate-level reasoning is the second area of dramatic gain:
+
 On GPQA — a graduate-level, Google-proof question-and-answer benchmark designed to test the limits of AI — performance improved by 48.9 percentage points in a single year. On MMMU, a massive multi-discipline multimodal reasoning benchmark, performance improved by 18.8 percentage points over the same period. 
 
 Mathematical reasoning showed a striking leap through a new approach:
@@ -109,6 +112,7 @@ Notable among these are Humanity's Last Exam, where the top system scores just 8
 The pattern is clear: AI is rapidly mastering what were considered hard benchmarks, forcing the field to keep raising the bar — which is itself evidence of how fast the capability frontier is moving.
 
 •Q2: According to the Index, how has workplace adoption of generative AI changed among knowledge workers year-over-year?
+
 AI business usage accelerated sharply: 78% of organizations reported using AI in 2024, up from 55% the year before. That is a 23-percentage-point jump in a single year — representing a shift from majority non-adoption to majority adoption across organizations globally.
 At the level of specific skills, the labor market data is equally telling: the number of U.S. job postings citing generative AI skills surged to more than 66,000 in 2024, up from 16,000 in 2023 — nearly a fourfold increase. Mentions of large language modeling grew from 5,000 to 20,000 postings, while demand for prompt engineering rose from 1,400 to nearly 6,300. The U.S. labor market saw a 20% rise in demand for AI skills between 2023 and 2024.
 
