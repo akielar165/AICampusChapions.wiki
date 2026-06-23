@@ -112,7 +112,28 @@ There is a gap between intent and readiness: despite 81% of computer science tea
 •Q4: What is one finding from the AI Index that you would characterize as a reason for caution rather than enthusiasm?
 •	Reported AI-related incidents rose to 233 in 2024 — a record high and a 56.4% increase over 2023. At the same time, evaluating AI systems with responsible AI criteria remains uncommon. Organizations acknowledge responsible AI risks but mitigation efforts lag: while many identify key risks, not all are taking active steps to address them.
 What makes this particularly striking is the asymmetry it reveals. The report documents capability benchmarks improving at extraordinary speed, adoption accelerating rapidly, and investment reaching record highs — and simultaneously documents that the governance infrastructure meant to manage the consequences of all of this is not keeping pace.
-•	While enterprise adoption of AI has grown rapidly, with nearly 80% of organizations reporting AI use in 2024, the pace of responsible governance has not kept up
+•	While enterprise adoption of AI has grown rapidly, with nearly 80% of organizations reporting AI use in 2024, the pace of responsible 
+        governance has not kept up
 •	The 2025 Index reveals a widening gap between what AI can do and how prepared we are to manage it.
 
+Term	Your definition (in your own words)
+Benchmark:	
+A benchmark is a standardized test used to measure AI system performance on a specific type of task, so that different models can be compared objectively on the same scale.Concrete examples from the report: SWE-bench (real-world coding problems), GPQA (graduate-level science questions), MMLU (multitask language understanding), FrontierMath (advanced mathematics), PlanBench (logical planning)
+
+Frontier model:	A frontier model is the most capable AI model available at any given moment — sitting at the leading edge of what the field has achieved.Frontier models share several characteristics: they are trained at the largest scales of compute and data currently feasible, they achieve the highest scores on leading benchmarks, and they typically come from a very small number of well-resourced organizations — currently Anthropic, OpenAI, Google DeepMind, and Meta
+
+Reasoning benchmark (e.g., MMLU. GPQA):	A reasoning benchmark is a test specifically designed to evaluate how well an AI system can think through complex problems, rather than simply retrieve facts or pattern-match to memorized answers.
+
+Reasoning benchmarks try to probe this deeper capability. The two most prominent in the report are:
+MMLU — Massive Multitask Language Understanding. A test covering 57 academic subjects ranging from elementary mathematics to professional law and medicine. It was designed to test whether models have broad, general knowledge and can apply it across domains. When it was introduced, top models scored around 40-50%. By 2024 models were scoring above 90%, which is why it is now considered largely saturated as a benchmark.
+
+GPQA — Graduate-Level Google-Proof Q&A. Deliberately designed to be harder. Questions are written by domain experts (PhD scientists) and verified to be answerable by experts but very difficult to answer by Googling alone. The "Google-proof" element means a model cannot succeed simply by retrieving surface-level information — it must reason through the problem. Performance on GPQA improved by 48.9 percentage points in a single year between 2023 and 2024 — one of the most dramatic gains in the report.
+
+AI adoption rate:	
+AI adoption rate refers to the proportion of organizations, workers, or people who are actively using AI tools, measured at a specific point in time and tracked over time to show how usage is spreading.
+At the organizational level, the AI Index 2025 reports that 78% of organizations reported using AI in 2024, up from 55% the year before. This is a 23-point jump in a single year.
+At the population level, adoption varies dramatically by country and demographic. The report notes that in the United States only about 39% of people view AI as more beneficial than harmful — much lower than countries like China or Indonesia — which affects how readily individuals adopt tools even when organizations provide them.
+
+Compute scaling:
+Compute scaling refers to the practice of training AI models using progressively larger amounts of computational resources — more processing power, more memory, more energy, running for longer periods — and the observation that doing so tends to produce more capable models.
 
