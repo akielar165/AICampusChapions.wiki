@@ -1,1 +1,1 @@
-Journal Entry Week 2 Aneta Kielar 
+Journal Entry Week 2. Module 2 Reflection, Aneta Kielar, June 25, 2026
