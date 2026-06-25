@@ -1,0 +1,1 @@
+Journal Entry Week 2 Aneta Kielar 
