@@ -1,4 +1,4 @@
-Journal Entry Week 2. Module 2 Reflection, Aneta Kielar, June 25, 2026
+# Journal Entry Week 2. Module 2 Reflection, Aneta Kielar, June 25, 2026
 Module 2: Week 2 Generative AI Responses and Products
 Generative AI - Capabilities, Limitations and Prompting
 
@@ -123,7 +123,7 @@ Chain-of-thought prompting is a specific type of few-shot prompting — the diff
 
 
 
-**Reading 2: Survey of Hallucination in Natural Language Generation (Ji et al., 2023)**
+# **Reading 2: Survey of Hallucination in Natural Language Generation (Ji et al., 2023)**
 
 Guided reading questions (annotate answers as you go):
 Q1: How does Ji et al. formally define hallucination in NLG? What is the relationship between 'faithfulness' and 'factuality' in their framework?
