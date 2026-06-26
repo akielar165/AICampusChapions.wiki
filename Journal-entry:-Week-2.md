@@ -2,7 +2,7 @@ Journal Entry Week 2. Module 2 Reflection, Aneta Kielar, June 25, 2026
 Module 2: Week 2 Generative AI Responses and Products
 Generative AI - Capabilities, Limitations and Prompting
 
-Reading 1: Chain-of-Thought Prompting Elicits Reasoning in LLMs (Wei et al., 2022)
+**Reading 1: Chain-of-Thought Prompting Elicits Reasoning in LLMs (Wei et al., 2022)**
 
 Q1: What exactly is added to a prompt to make it a 'chain-of-thought' prompt? Reproduce the structure from Figure 1 in your own words.
 
@@ -54,4 +54,76 @@ The clinical reasoning is different from solving an arithmetic problem with a si
 
 This is closer to commonsense reasoning than to arithmetic, but clinical reasoning actually exceeds commonsense reasoning. 
 First, clinical reasoning involves domain-specific knowledge that is distributed unevenly in training data — the published aphasia literature is a small fraction of what LLMs are trained on, and the most recent evidence may postdate the training cutoff. Commonsense reasoning tasks in the paper involve broadly distributed world knowledge that is heavily represented in training data.
+
 Second, clinical reasoning involves consequential uncertainty in ways that commonsense reasoning tasks do not. A wrong answer on a commonsense benchmark is a benchmark error. A wrong clinical reasoning chain contributes to a patient receiving an inappropriate treatment protocol. The stakes of error are categorically different.
+
+
+Q4: What is the key limitation of the few-shot CoT approach identified by the authors? Does this concern apply to your planned Task 2 use case?
+
+The paper identifies the key limitation of few-shot chain-of-thought prompting clearly: it requires manually crafted chain-of-thought exemplars, which is labor-intensive and requires domain expertise to do well. The quality of the reasoning in the examples directly shapes the quality of the reasoning the model produces — a poorly reasoned exemplar teaches the model a poorly reasoned pattern.
+
+The paper presents this limitation as motivation for later work on zero-shot CoT — the "let's think step by step" approach that elicits chain-of-thought reasoning without requiring manually written examples. But within the Wei et al. paper itself, the few-shot requirement is acknowledged as a genuine constraint.
+
+Does this concern apply to my planned use case?
+Yes — very much, for three reasons:
+
+The exemplars require clinical expertise to write well. A chain-of-thought exemplar for aphasia treatment planning that reasons incorrectly through patient profile, evidence base, and contraindications will teach the model to reason incorrectly. Writing exemplars that reflect genuine clinical reasoning — not just plausible-sounding clinical language — requires the kind of domain expertise you have but most AI users in your institution do not. This creates a significant equity concern: CoT in clinical contexts is only as good as the clinician designing the exemplars.
+
+The exemplar requirements vary across patient profiles. A CoT exemplar designed for post-stroke Broca's aphasia may not be the right reasoning template for primary progressive aphasia, traumatic brain injury-related aphasia, or pediatric language disorders. The paper's benchmarks use a small number of exemplars for task types with consistent structure. Clinical aphasia treatment planning involves considerably more variability in what constitutes good reasoning, which may require different exemplar sets for different patient profiles.
+
+There is no ground truth for verifying that the exemplars are teaching the right reasoning pattern. In GSM8K, a correct answer is verifiable. In aphasia treatment planning, reasonable clinicians can disagree about the optimal protocol for a given patient. This means you cannot straightforwardly validate whether your exemplars are teaching the model to reason in the way that reflects best clinical practice — only that they are teaching it to reason in the way your exemplars model.
+
+Key terms — write your own definition after reading:
+
+Chain-of-thought prompting
+Prompting technique, Wei et al. 2022
+
+Definition
+A few-shot prompting technique in which the examples provided to the model include explicit intermediate reasoning steps between the question and the answer — rather than jumping directly from question to answer. The model learns from those demonstrated reasoning steps and applies the same pattern to the new question, generating its own reasoning chain before concluding.
+
+What distinguishes it:
+
+The reasoning must appear before the answer — not after it. The reasoning must be written in natural language — not symbols or equations alone. Both properties are necessary; either one alone does not produce the same improvement.
+
+Clinical example
+Prompt structure: "Walk through the patient profile, relevant evidence, and contraindications step by step before recommending a treatment approach for this patient with Broca's aphasia..." The model's visible reasoning steps become auditable before the recommendation appears.
+
+Key property
+Creates an interpretable window into model reasoning — you can audit where the logic went wrong rather than only accepting or rejecting the final conclusion.
+
+Zero-shot prompting
+Prompting technique No examples
+
+Definition
+A prompting approach in which the model is given a task description with no worked examples. The model relies entirely on patterns learned during pre-training to infer the appropriate format, depth, and reasoning style. No demonstrations of what good output looks like are provided.
+
+When it works well
+Tasks the model has encountered in many forms during training — general summarization, translation, basic question answering. Fails when the task requires a specific format, domain-specific reasoning style, or calibration to a particular clinical or professional standard.
+
+Clinical example
+"What treatment approach is recommended for a patient with Broca's aphasia six weeks post-stroke?" — produces a population-level evidence summary with no patient-specific reasoning. Sounds competent but cannot substitute for individualized clinical judgment.
+
+Relationship to other techniques
+The baseline — the default when no examples are provided. Few-shot and chain-of-thought add structure on top of this baseline.
+
+Few-shot prompting
+Prompting technique In-context learning
+
+Definition
+A prompting approach in which two to five worked examples of the task are included in the prompt before the target question. The model uses those examples as in-context learning signal — pattern-matching to the format, depth, and reasoning structure demonstrated — without any updates to its weights. Each example follows the structure: question → answer (or question → reasoning → answer in chain-of-thought variants).
+****
+Why the examples matter
+The model learns the reasoning standard you demonstrate, not just the task description. A well-reasoned clinical exemplar teaches the model to reason clinically. A poorly reasoned exemplar teaches poor reasoning — the quality of the output is bounded by the quality of the examples.
+
+Clinical example
+Providing two complete patient summaries with treatment focus and explicit rationale before presenting a third patient case. The model mirrors the clinical reasoning structure demonstrated — addressing preserved capacities, sequencing interventions, and justifying prioritization.
+
+Relationship to other techniques
+Chain-of-thought prompting is a specific type of few-shot prompting — the difference is that CoT examples include intermediate reasoning steps, not just question-answer pairs.
+
+
+**Reading 2: Survey of Hallucination in Natural Language Generation (Ji et al., 2023)**
+
+
+
+
