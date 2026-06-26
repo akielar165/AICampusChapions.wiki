@@ -122,8 +122,49 @@ Relationship to other techniques
 Chain-of-thought prompting is a specific type of few-shot prompting — the difference is that CoT examples include intermediate reasoning steps, not just question-answer pairs.
 
 
+
 **Reading 2: Survey of Hallucination in Natural Language Generation (Ji et al., 2023)**
 
+Guided reading questions (annotate answers as you go):
+Q1: How does Ji et al. formally define hallucination in NLG? What is the relationship between 'faithfulness' and 'factuality' in their framework?
 
+The formal definition:
+Within the context of NLP, hallucination is defined as generated content that is nonsensical or unfaithful to the provided source content. This is the most inclusive and standard definition. Hallucinated text gives the impression of being fluent and natural despite being unfaithful and nonsensical — it appears to be grounded in the real context provided, although it is actually hard to specify or verify the existence of such contexts.
+
+The faithfulness/factuality relationship:
+Faithfulness is defined as staying consistent and truthful to the provided source — an antonym to hallucination. Any work that tries to maximize faithfulness thus focuses on minimizing hallucination. Factuality refers to the quality of being actual or based on fact. Depending on what serves as the fact, factuality and faithfulness may or may not be the same.
+
+The paper then draws a precise distinction that many practitioners miss:
+Maynez et al. differentiate **factuality from faithfulness** by defining the fact to be world knowledge. In contrast, Dong et al. use the source input as the fact to determine factual correctness, making factuality indistinguishable from faithfulness. The paper adopts the definition from Maynez et al. because having such a distinction between source knowledge and world knowledge provides a more clear understanding.
+**In plain terms: faithfulness means staying true to what was in the input. Factuality means staying true to what is actually true in the world. These can diverge in important ways.**
+
+_A model can be faithful but not factual — it accurately reflects what the source document said, but the source document was itself wrong. A model can be factual but not faithful — it generates something that is true about the world but was not in the source input and was not asked for._
+
+Q2: What is the difference between intrinsic and extrinsic hallucination? Give one example of each that could occur in an academic professional document.
+
+The distinction from the paper:
+Intrinsic hallucinations are generated output that contradicts the source content. Extrinsic hallucinations are generated output that cannot be verified from the source content — output that can neither be supported nor contradicted by the source. Notably, extrinsic hallucination is not always erroneous because it could be from factually correct external information. However, in most of the literature, extrinsic hallucination is still treated with caution because its unverifiable aspect increases the risk from a factual safety perspective.
+
+Example of intrinsic hallucination in an academic professional document:
+You are preparing a grant application and use AI to summarize your previous publication. Your paper reported that 73% of participants showed significant improvement on the primary outcome measure. The AI-generated summary states that 37% of participants showed significant improvement. The model has directly contradicted a specific numerical finding from the source document you provided. This is intrinsic hallucination — the error is detectable by comparing the output directly to the source.
+
+Example of extrinsic hallucination in an academic professional document:
+You ask AI to synthesize the evidence base for a section of a systematic review on aphasia treatment intensity. Your prompt provides five papers you want synthesized. The AI generates an accurate synthesis of those five papers but adds: "This finding is further corroborated by a 2022 meta-analysis by Robey and Schultz reporting effect sizes of d=0.74 across 31 intervention studies." Robey and Schultz published influential aphasia outcome research — but this specific 2022 meta-analysis does not exist. The model has generated a plausible-sounding citation that cannot be verified from your source material because it was never in your source material. This is extrinsic hallucination — the addition sounds authoritative, cannot be verified from what you provided, and in this case happens to be factually wrong.
+
+The danger contrast between the two examples is instructive: the intrinsic hallucination is more obviously detectable if you check the output against your source. The extrinsic hallucination requires independent literature verification — and a colleague who doesn't know the field well might not think to check a specific citation that sounds credible.
+
+
+Q3: The paper identifies several causes of hallucination in the training process. Which cause do you think is hardest to mitigate through prompt engineering alone?
+
+The paper identifies four main causes arising from training and inference: imperfect representation learning, erroneous decoding, exposure bias, and parametric knowledge bias. Of these, **parametric knowledge bias** is the hardest to mitigate through prompt engineering alone.
+Large pre-trained models used for downstream NLG tasks prioritize parametric knowledge over the provided input. In other words, models that favor generating output with their parametric knowledge instead of the information from the input source can result in the hallucination of excess information in the output.
+
+Here is why prompt engineering cannot fully address this:
+**Parametric knowledge bias is encoded in the model's weights during pre-training**. It is not a behavior the model exhibits because the prompt is unclear — it is a structural property of how the model was trained. The model learned, across hundreds of billions of examples, to draw on what it knows to produce fluent, contextually appropriate text. That tendency to import parametric knowledge is precisely what makes it useful — the same property that generates helpful background information also generates confabulated citations and outdated clinical guidelines.
+
+Prompt engineering can reduce the expression of this bias. Explicit instructions to stay within provided sources, chain-of-thought prompts that force step-by-step reasoning, and few-shot examples that model source-grounded responses all push the model toward faithfulness. But none of these change the underlying weights — they shape the context within which the bias operates, they do not eliminate the bias itself.
+Erroneous decoding can be partially addressed through prompting strategies that reduce randomness — lower temperature, more constrained output formats. Exposure bias is a training-time problem but its effects compound in longer outputs, which prompting can partially address by requesting shorter, more targeted responses. But parametric knowledge bias is present in every generation regardless of length or format — the model's learned tendency to blend source content with its own knowledge is active in every token it produces.
+
+The mitigations that actually address parametric knowledge bias are architectural rather than prompt-based: retrieval-augmented generation that grounds the model in verified external sources, fine-tuning on domain-specific data that reshapes which parametric knowledge is prioritized, and output verification systems that check generated claims against authoritative sources. None of these are available to a user through prompting alone.
 
 
