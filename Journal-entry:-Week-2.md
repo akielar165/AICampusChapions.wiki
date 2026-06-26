@@ -135,7 +135,7 @@ The faithfulness/factuality relationship:
 Faithfulness is defined as staying consistent and truthful to the provided source — an antonym to hallucination. Any work that tries to maximize faithfulness thus focuses on minimizing hallucination. Factuality refers to the quality of being actual or based on fact. Depending on what serves as the fact, factuality and faithfulness may or may not be the same.
 
 The paper then draws a precise distinction that many practitioners miss:
-Maynez et al. differentiate **factuality from faithfulness** by defining the fact to be world knowledge. In contrast, Dong et al. use the source input as the fact to determine factual correctness, making factuality indistinguishable from faithfulness. The paper adopts the definition from Maynez et al. because having such a distinction between source knowledge and world knowledge provides a more clear understanding.
+Maynez et al. differentiate **factuality from faithfulness** by defining the fact to be world knowledge. In contrast, Dong et al. use the source input as the fact to determine factual correctness, making factuality indistinguishable from faithfulness. The paper adopts the definition from Maynez et al. because having such a distinction between **source knowledge and world knowledge** provides a more clear understanding.
 **In plain terms: faithfulness means staying true to what was in the input. Factuality means staying true to what is actually true in the world. These can diverge in important ways.**
 
 _A model can be faithful but not factual — it accurately reflects what the source document said, but the source document was itself wrong. A model can be factual but not faithful — it generates something that is true about the world but was not in the source input and was not asked for._
@@ -167,4 +167,50 @@ Erroneous decoding can be partially addressed through prompting strategies that 
 
 The mitigations that actually address parametric knowledge bias are architectural rather than prompt-based: retrieval-augmented generation that grounds the model in verified external sources, fine-tuning on domain-specific data that reshapes which parametric knowledge is prioritized, and output verification systems that check generated claims against authoritative sources. None of these are available to a user through prompting alone.
 
+Q4: Based on the taxonomy in Section 2, what type of hallucination would you most need to guard against in the professional tasks you identified in your Module 1 reflection?
+
+The three professional tasks that I perform often are teaching neuroanatomy to undergraduates, teaching neuroimaging to graduate students, and designing aphasia treatment protocols.
+
+From the taxonomy Section 2, each task has a different primary hallucination risk, but across all three, extrinsic factual hallucination — specifically fabricated or misremembered citations — is the most consistently dangerous type, and temporal hallucination is the most systematically underappreciated.
+
+For aphasia treatment protocol design:
+The most consequential hallucination type is extrinsic factual hallucination operating in the clinical evidence domain. The model may import plausible-sounding treatment recommendations, study findings, or outcome statistics from its parametric knowledge — none of which were in the prompt, and some of which may be inaccurate, outdated, or fabricated. The danger is amplified by the nature of the patient population: people with aphasia have reduced capacity to identify or communicate when a treatment approach is not appropriate for them, making the clinician's verification responsibility absolute rather than shared.
+Relational hallucination is also high-risk specifically in this context. Aphasia treatment planning requires correctly mapping patient profiles to intervention evidence. A model that correctly identifies a treatment approach and correctly identifies a patient profile but incorrectly connects them — recommending an approach with strong evidence for fluent aphasia to a non-fluent patient, for example — produces an output where every individual element is real but the clinical logic is wrong. This type of error is particularly hard to catch without aphasia-specific expertise precisely because the components are recognizable.
+
+For neuroimaging education:
+Temporal hallucination is the primary risk. Neuroimaging methodology is an area of active methodological debate and evolving standards — preprocessing pipelines, statistical thresholds, motion artifact handling, and reproducibility standards have all seen significant development in recent years. A model trained before specific methodological consensus emerged may present contested or superseded approaches with the same confidence as established ones. Graduate students designing their first studies are particularly vulnerable because they lack the methodological history to recognize when a recommended approach reflects an older standard.
+
+For neuroanatomy teaching:
+Relational hallucination is the dominant risk. Neuroanatomy is a domain where the individual facts — structure names, locations, associated functions — are relatively stable and well-represented in training data. The errors most likely to appear are not wrong names but wrong connections: a structure correctly named but incorrectly associated with a pathway, a function correctly described but attributed to the wrong hemisphere or region. For undergraduates building their first neural schemas, a relational error is particularly dangerous because it creates a coherent but wrong framework that subsequent learning has to actively correct rather than simply build upon.
+The audit question that follows from this is not only "what type of hallucination is most likely?" but "which type would most easily pass undetected by someone at this stage of training?" — because that is the type that requires the most active, explicit verification protocol before AI outputs reach students or patients.
+
+
+# Definitions: 
+## Hallucination (NLG)
+Foundational concept, Ji et al. 2023
+Generated text that is fluent and coherent in appearance but is unfaithful to the source input, factually incorrect, or unverifiable — produced as a structural consequence of how language models are trained and generate text, not as a random error. 
+
+The term is borrowed from psychology: just as a perceptual hallucination feels indistinguishable from real perception, NLG hallucination is indistinguishable from accurate text at the surface level. Source: Ji et al. (2023), Section 2 — "generated content that is nonsensical or unfaithful to the provided source content"
+
+## Intrinsic hallucination
+Generated output that directly contradicts information present in the source input provided to the model. The error is in principle detectable by comparing the output to the source — you can identify the specific claim that was inverted, distorted, or substituted. The model was given a fact and generated its opposite or a corrupted version of it.
+
+## Extrinsic hallucination
+Generated output that goes beyond the source input — adding information not present in what was provided to the model. The addition cannot be verified from the source because it was never in the source. It originates from the model's parametric knowledge — patterns encoded in its weights during training. May be accurate, inaccurate, or fabricated. The defining feature is unverifiability from the source, not incorrectness.
+
+The nuance Ji et al. flag: Extrinsic hallucination is not always wrong — the added information may be factually correct. But because it cannot be verified from the source, it always requires independent verification regardless of whether it sounds credible.
+Faithfulness
+
+The property of generated text that stays consistent and truthful to the provided source input. A faithful output does not add information beyond the source, does not contradict the source, and does not distort what the source says. Ji et al. define it as the direct antonym of hallucination — maximizing faithfulness means minimizing hallucination relative to the source.
+
+## Faithfulness vs. factuality — the critical distinction
+A faithful output accurately reflects the source. A factual output accurately reflects the world. These are different: a faithful summary of a flawed paper is faithful but not factual. A correct fact added without grounding in the source is factual but not faithful.
+
+### Factual grounding
+World-knowledge property
+Beyond source verification
+Requires external check
+The property of generated text being anchored in what is actually true about the world — not just in what the source document says. Factual grounding requires that claims be verifiable against external authoritative sources: published evidence, established clinical guidelines, verified scientific consensus. A factually grounded output can be checked not only against what was provided but against the world.
+
+Related to Ji et al.'s concept of factuality — "the quality of being actual or based on fact" — distinguished from faithfulness by using world knowledge, not source input, as the reference point.
 
