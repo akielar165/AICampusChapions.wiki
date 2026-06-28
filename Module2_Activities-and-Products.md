@@ -1,6 +1,6 @@
 This is where activities and outputs for Week 2 are stored
 
-Link to Module 2 Activities and Products [here]([text](https://github.com/akielar165/AICampusChapions/blob/main/docs/Module%202_Responses%20and%20Products.pdf))
+Link to Module 2 Activities and Products [here]([https://github.com/akielar165/AICampusChapions/blob/main/docs/Module%202_Responses%20and%20Products.pdf])
 
 Prompting Strategies:
 
