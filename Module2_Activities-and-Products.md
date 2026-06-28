@@ -5,7 +5,7 @@ Prompting Strategies:
 <img width="800" height="400" alt="Gemini_Generated_Image_prompts" src="https://github.com/user-attachments/assets/cec965e3-73fb-4887-a590-fa329214c4e0" />
 
 Generative AI and Hallucinations
-<img width="1408" height="768" alt="Gemini_Generated_Image_hallucinations1" src="https://github.com/user-attachments/assets/fd897a54-8ae6-48a5-85d2-764157a465e5" />
+<img width="800" height="400" alt="Gemini_Generated_Image_hallucinations1" src="https://github.com/user-attachments/assets/fd897a54-8ae6-48a5-85d2-764157a465e5" />
 
 
-<img width="1408" height="768" alt="Gemini_Generated_Image_hallucination2" src="https://github.com/user-attachments/assets/4d34d017-79ea-463a-bccb-fdcaf923be3a" />
+<img width="800" height="400" alt="Gemini_Generated_Image_hallucination2" src="https://github.com/user-attachments/assets/4d34d017-79ea-463a-bccb-fdcaf923be3a" />
