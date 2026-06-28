@@ -1,6 +1,6 @@
 This is where activities and outputs for Week 2 are stored
 
-
+Link to Module 2 Activities and Products [here](docs/Module 2_Responses and Products.pdf)
 
 Prompting Strategies:
 
