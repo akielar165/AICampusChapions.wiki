@@ -79,6 +79,9 @@ There is no ground truth for verifying that the exemplars are teaching the right
 
 Key terms — write your own definition after reading:
 
+[prompting_glossary.html](https://github.com/user-attachments/files/29446133/prompting_glossary.html)
+
+
 Chain-of-thought prompting
 Prompting technique, Wei et al. 2022
 
