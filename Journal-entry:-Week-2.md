@@ -2,6 +2,10 @@
 Module 2: Week 2 Generative AI Responses and Products
 Generative AI - Capabilities, Limitations and Prompting
 
+
+***
+<img width="716" height="401" alt="Module2-infographic" src="https://github.com/user-attachments/assets/975a78db-5eed-452e-92a5-35a281224c62" />
+
 **Reading 1: Chain-of-Thought Prompting Elicits Reasoning in LLMs (Wei et al., 2022)**
 
 Q1: What exactly is added to a prompt to make it a 'chain-of-thought' prompt? Reproduce the structure from Figure 1 in your own words.
