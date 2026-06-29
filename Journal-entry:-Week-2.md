@@ -81,7 +81,7 @@ There is no ground truth for verifying that the exemplars are teaching the right
 
 [prompting_glossary.html](https://github.com/user-attachments/files/29446133/prompting_glossary.html)
 
-<img width="1408" height="768" alt="Gemini_Generated_Image_prompts" src="https://github.com/user-attachments/assets/f787d2f7-b193-41d0-9d90-ca4e7810177a" />
+<img width="500" height="300" alt="Gemini_Generated_Image_prompts" src="https://github.com/user-attachments/assets/f787d2f7-b193-41d0-9d90-ca4e7810177a" />
 
 
 Chain-of-thought prompting
