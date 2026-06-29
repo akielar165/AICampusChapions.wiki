@@ -3,7 +3,35 @@ Aneta Kielar Summer 2026
 
 <img width="800" height="500" alt="Gemini_Generated_Image_wqff43wqff43wqff" src="https://github.com/user-attachments/assets/7038661f-9e76-4346-aef4-b7d6c8281718" />
 
+### About me
 
+Hi, my name is Aneta Kielar, I'm Associate Professor at the University of Arizona.  My area of expertise is cognitive neuroscience of language. 
+
+I am interested in learning how I can apply capabilities of AI technology to enhance my research and teaching. 
+
+***
+
+Here you will find all my learning experiences from the [Summer 2026 program](https://github.com/UA-AI2S/AI-Champions/wiki).
+
+### Module 1: AI Foundations
+
+[**Module 1 learning materials**](https://github.com/UA-AI2S/AI-Champions/wiki/Module-1:-AI-Foundations)
+
+**Products:**
+
+* [Concept Map](https://github.com/clizarraga-UAD7/AICampusChampions/blob/main/images/ConceptMap-Expanded.png). We were asked to elaborate a Concept Map connecting several topics (Artificial Intelligence, Machine Learning, Deep Learning, Foundation Models, LLMs, Generative AI, .. )
+* [Tasks: Notes and Answers](https://github.com/clizarraga-UAD7/AICampusChampions/wiki/Module-1-Activities-Log)
+* [Reflection on what I learned]()
+
+### Module 2: Generative AI
+
+[**Module 2 learning materials**](https://github.com/UA-AI2S/AI-Champions/wiki/Module-2:-Generative-AI)
+
+**Products:**
+
+* [Tasks: Notes and Answers](https://github.com/clizarraga-UAD7/AICampusChampions/wiki/Module-2-Activities-Log)
+
+****
 
 ## Useful links
 
