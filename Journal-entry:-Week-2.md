@@ -202,6 +202,10 @@ The audit question that follows from this is not only "what type of hallucinatio
 Foundational concept, Ji et al. 2023
 Generated text that is fluent and coherent in appearance but is unfaithful to the source input, factually incorrect, or unverifiable — produced as a structural consequence of how language models are trained and generate text, not as a random error. 
 
+<img width="1408" height="768" alt="Gemini_Generated_Image_hallucination2" src="https://github.com/user-attachments/assets/2b3d73e8-b00c-43ae-846c-3750056417d2" />
+
+
+
 The term is borrowed from psychology: just as a perceptual hallucination feels indistinguishable from real perception, NLG hallucination is indistinguishable from accurate text at the surface level. Source: Ji et al. (2023), Section 2 — "generated content that is nonsensical or unfaithful to the provided source content"
 
 ## Intrinsic hallucination
