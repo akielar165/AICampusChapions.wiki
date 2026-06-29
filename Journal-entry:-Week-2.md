@@ -77,9 +77,11 @@ The exemplar requirements vary across patient profiles. A CoT exemplar designed 
 
 There is no ground truth for verifying that the exemplars are teaching the right reasoning pattern. In GSM8K, a correct answer is verifiable. In aphasia treatment planning, reasonable clinicians can disagree about the optimal protocol for a given patient. This means you cannot straightforwardly validate whether your exemplars are teaching the model to reason in the way that reflects best clinical practice — only that they are teaching it to reason in the way your exemplars model.
 
-Key terms — write your own definition after reading:
+# Key terms — write your own definition after reading:
 
 [prompting_glossary.html](https://github.com/user-attachments/files/29446133/prompting_glossary.html)
+
+<img width="1408" height="768" alt="Gemini_Generated_Image_prompts" src="https://github.com/user-attachments/assets/f787d2f7-b193-41d0-9d90-ca4e7810177a" />
 
 
 Chain-of-thought prompting
