@@ -132,6 +132,9 @@ Chain-of-thought prompting is a specific type of few-shot prompting — the diff
 Guided reading questions (annotate answers as you go):
 Q1: How does Ji et al. formally define hallucination in NLG? What is the relationship between 'faithfulness' and 'factuality' in their framework?
 
+<img width="720" height="403" alt="Hallucinations-graphic" src="https://github.com/user-attachments/assets/07db5a2c-971b-450e-a050-09317c7fa299" />
+
+
 The formal definition:
 Within the context of NLP, hallucination is defined as generated content that is nonsensical or unfaithful to the provided source content. This is the most inclusive and standard definition. Hallucinated text gives the impression of being fluent and natural despite being unfaithful and nonsensical — it appears to be grounded in the real context provided, although it is actually hard to specify or verify the existence of such contexts.
 
