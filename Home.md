@@ -19,7 +19,7 @@ Here you will find all my learning experiences from the [Summer 2026 program](ht
 
 **Products:**
 
-* [Concept Map](https://github.com/clizarraga-UAD7/AICampusChampions/blob/main/images/ConceptMap-Expanded.png). We were asked to elaborate a Concept Map connecting several topics (Artificial Intelligence, Machine Learning, Deep Learning, Foundation Models, LLMs, Generative AI, .. )
+* [Concept Map](https://github.com/akielar165/AICampusChapions/blob/main/images2/Concept-Map_Week1_Kielar.jpg). We were asked to elaborate a Concept Map connecting several topics (Artificial Intelligence, Machine Learning, Deep Learning, Foundation Models, LLMs, Generative AI, .. )
 * [Tasks: Notes and Answers](https://github.com/clizarraga-UAD7/AICampusChampions/wiki/Module-1-Activities-Log)
 * [Reflection on what I learned]()
 
