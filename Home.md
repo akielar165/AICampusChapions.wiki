@@ -29,7 +29,7 @@ Here you will find all my learning experiences from the [Summer 2026 program](ht
 
 **Products:**
 
-* [Tasks: Notes and Answers](https://github.com/clizarraga-UAD7/AICampusChampions/wiki/Module-2-Activities-Log)
+* [Tasks: Notes and Answers](https://github.com/akielar165/AICampusChapions/wiki)
 
 ****
 
