@@ -7,7 +7,7 @@ Aneta Kielar Summer 2026
 
 Hi, my name is Aneta Kielar, I'm Associate Professor at the University of Arizona.  My area of expertise is cognitive neuroscience of language. 
 
-I am interested in learning how I can apply capabilities of AI technology to enhance my research and teaching. 
+I am participating in AI Champions workshop because I am interested in learning how I can apply capabilities of AI technology to enhance my research and teaching. 
 
 ***
 
