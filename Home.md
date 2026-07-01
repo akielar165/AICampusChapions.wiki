@@ -21,7 +21,7 @@ Here you will find all my learning experiences from the [Summer 2026 program](ht
 
 * [Concept Map](https://github.com/akielar165/AICampusChapions/blob/main/images2/Concept-Map_Week1_Kielar.jpg). We were asked to elaborate a Concept Map connecting several topics (Artificial Intelligence, Machine Learning, Deep Learning, Foundation Models, LLMs, Generative AI, .. )
 * [Tasks: Notes and Answers](https://github.com/akielar165/AICampusChapions/wiki/Module-1:-Activities-and-Products)
-* [Reflection on what I learned are under journal pages for each module](https://github.com/akielar165/AICampusChapions/wiki/Journal-entry:-Week-1)
+* [Reflection on what I learned in Week 1 are under journal pages for each module](https://github.com/akielar165/AICampusChapions/wiki/Journal-entry:-Week-1)
 
 ### Module 2: Generative AI
 
@@ -29,7 +29,10 @@ Here you will find all my learning experiences from the [Summer 2026 program](ht
 
 **Products:**
 
-* [Tasks: Notes and Answers](https://github.com/akielar165/AICampusChapions/wiki)
+* [Tasks: Notes and Answers](https://github.com/akielar165/AICampusChapions/wiki/Module2_Activities-and-Products)
+
+* [Reflection on what I learned in Week 2 are under journal pages (https://github.com/akielar165/AICampusChapions/wiki/Journal-entry:-Week-2)
+
 
 ****
 
