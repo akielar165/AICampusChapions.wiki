@@ -33,6 +33,15 @@ Here you will find all my learning experiences from the [Summer 2026 program](ht
 
 * [Reflection on what I learned in Week 2 are under journal pages](https://github.com/akielar165/AICampusChapions/wiki/Journal-entry:-Week-2)
 
+### Module 3: AI for Productivity
+
+[**Module 2 learning materials**](https://github.com/UA-AI2S/AI-Champions/wiki/Module-2:-Generative-AI)
+
+**Products:**
+
+* [Tasks: Notes and Answers](https://github.com/akielar165/AICampusChapions/wiki/Module2_Activities-and-Products)
+
+* [Reflection on what I learned in Week 2 are under journal pages](https://github.com/akielar165/AICampusChapions/wiki/Journal-entry:-Week-2)
 
 ****
 
