@@ -35,7 +35,7 @@ Here you will find all my learning experiences from the [Summer 2026 program](ht
 
 ### Module 3: AI for Productivity
 
-[**Module 2 learning materials**](https://github.com/UA-AI2S/AI-Champions/wiki/Module-2:-Generative-AI)
+[**Module 3 learning materials**](https://github.com/UA-AI2S/AI-Champions/wiki/Module-3:-AI-for-Productivity)
 
 **Products:**
 
