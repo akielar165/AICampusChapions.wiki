@@ -8,7 +8,9 @@ Citation: Noy, S., & Zhang, W. (2023). Experimental evidence on the productivity
 
 Why this matters: This is the highest-quality experimental evidence available on AI productivity effects in professional writing tasks. A randomized controlled trial with 453 college-educated workers found a 37% reduction in task completion time and improved quality, concentrated among mid-skill workers. It is the empirical anchor for Task 2's workflow documentation.
 
-**Q1: What type of tasks were used in the Noy & Zhang experiment? Are these tasks representative of the most cognitively demanding work in Ir professional role?**
+**Q1: What type of tasks were used in the Noy & Zhang experiment? Are these tasks representative of the most cognitively demanding work in your professional role?**
+
+![alt](https://github.com/akielar165/AICampusChapions/blob/main/images2/Noy_Zhang_2023_Infographic-v2.jpg)
 
 What the tasks were:
 The Noy and Zhang tasks were mid-level professional writing tasks, sensitive emails, press releases, grant applications, short reports, analysis plans. They share three defining characteristics: they are primarily linguistic in nature, they are self-contained within the session, and they can be evaluated by knowledgeable peers using general quality criteria without requiring deep domain expertise in the evaluator.
