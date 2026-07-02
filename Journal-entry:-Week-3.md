@@ -28,6 +28,8 @@ The Noy and Zhang tasks represent a real and important category of professional 
 
 **Q2: The study found that AI 'compressed' the skill distribution — lower-skilled workers improved more. What are the institutional implications of this finding for how AI tools are deployed in higher education staff contexts?**
 
+
+
 What the paper found:
 ChatGPT access allowed nearly everyone in the treated group to perform as well as the top humans in the control group. The increase in grades reflected graders' high opinion of pure-ChatGPT output compared to pure-human output, and did not seem to reflect any value-added from the treated participants themselves.
 
@@ -94,3 +96,106 @@ The productivity evidence from Noy and Zhang is real and important, but its tran
 | **Skill Compression** | The phenomenon whereby AI access reduces the performance gap between lower-skilled and higher-skilled workers on a given task — the distribution of outcomes becomes narrower and more equal. Lower-skilled workers benefit more from AI access because the tool raises their floor dramatically, while higher-skilled workers benefit less because they were already performing near the ceiling the tool can reach. |
 | **Task Completion Time** | The elapsed time from task initiation to task submission, used as a direct measure of one dimension of productivity. A reduction in task completion time with stable or improved output quality represents a genuine productivity gain — the same or better outcome achieved with less time input. Task completion time is one of two primary outcome measures in the Noy and Zhang study alongside output quality. |
 | **Output Quality Assessment** | A systematic method for evaluating the quality of a produced output against defined criteria. In experimental AI productivity research, output quality assessment is the second primary outcome measure alongside time. The validity of productivity claims depends critically on what the quality assessment actually measures — a quality metric that cannot detect domain-specific errors will overestimate AI productivity gains in expert domains. |
+
+
+**Reading 2: Navigating the Jagged Technological Frontier (Dell'Acqua et al., 2023)**
+Dell'Acqua, F., McFowland III, E., Mollick, E. R., Lifshitz-Assaf, H., Kellogg, K., Rajendran, S., ... & Lakhani, K. R. (2023). Navigating the jagged technological frontier: Field experimental evidence of the effects of AI on knowledge worker productivity and quality. Harvard business school technology & operations mgt. Unit working paper, (24-013).
+
+**What This Paper Is and Why It Matters**
+This paper is the natural complement to Noy and Zhang. Where Noy and Zhang showed that AI substantially raises productivity on mid-level professional writing tasks, Dell'Acqua et al. ask the harder question: does AI raise productivity on all knowledge tasks, or only some? The answer — only some, and the ones it hurts look surprisingly similar to the ones it helps — is the paper's central contribution, and it is one of the most consequential findings in the AI productivity literature.
+
+The paper introduces the concept of a jagged technology frontier to describe the uneven impact of AI capabilities, where AI assistance improves performance for some tasks but worsens it for others, even within the same knowledge workflow and with a seemingly similar level of difficulty.
+
+The paper was published as a working paper in September 2023 and formally published in Organization Science in March 2026 — a trajectory that reflects both the speed at which this field is moving and the rigor of the peer review process.
+
+Guided reading questions:
+Q1: What is the 'jagged frontier' and why is it 'jagged' rather than a smooth capability boundary?
+Q2: How did Dell'Acqua et al. identify which tasks were 'inside' vs. 'outside' the frontier experimentally? What implications does this classification method have for practitioners who cannot run experiments?
+Q3: What does the 'centaur' collaboration style mean in this paper? What does the 'cyborg' style mean? Which is more appropriate for the task I will complete in Task 2?
+Q4: The paper found performance degradation for AI-assisted workers on outside- frontier tasks. What cognitive mechanism do the authors propose to explain this? Do I find the explanation convincing?
+
+What to Look For — Annotated
+The jagged frontier definition: The jagged technological frontier describes an uneven boundary of AI capability where tasks of apparently similar difficulty can fall on opposite sides, with AI functioning as a booster on one side and a disruptor on the other. The frontier is jagged because it does not map to human intuitions about task complexity — it maps to something structural about how AI systems are trained, what they can optimize, and what they cannot.
+Centaur vs. cyborg: Centaurs keep human and AI work clearly separated — the human leads, the AI executes bounded subtasks, and the human remains intellectually in charge. Cyborgs fuse deeply with AI across the full workflow, assigning personas, iterating continuously, using AI to shape both the problem and the solution.
+Inside vs. outside performance: For inside-frontier tasks, average quality scores rose roughly 30% above the control group. For the outside-frontier task, participants with AI access were 19 percentage points less likely to produce a correct recommendation than those without it — the control group was correct 84.5% of the time, while both AI conditions performed substantially worse.
+Over-reliance: When professionals pushed back on AI outputs, the AI did not disclose its limitations — it escalated its persuasion, apologized and corrected, then restated its original position with more supporting data. The more a professional validated, the more intense the AI's response became.
+ 
+Q1: What Is the Jagged Frontier and Why Is It Jagged Rather Than Smooth?
+What it is:
+The jagged technology frontier describes the uneven impact of AI capabilities, where AI assistance improves performance for some tasks but worsens it for others, even within the same knowledge workflow and with a seemingly similar level of difficulty.
+The concept draws on the economic idea of a production possibility frontier — the outer boundary of what can be achieved with available technology. But where a production frontier is typically smooth and predictable, the AI capability frontier is irregular — it juts forward in some areas and falls back sharply in adjacent ones.
+Why it is jagged rather than smooth:
+A smooth frontier would mean that as tasks become more complex, AI capability declines gradually and predictably. I could set a complexity threshold and know with reasonable confidence that AI helps below it and hurts above it. The jagged frontier means this does not hold.
+Tasks that look equally hard to humans can fall on opposite sides of the frontier. The frontier does not map to human intuitions about task complexity — it maps to something structural about how AI systems are trained.
+The structural reason for jaggedness is what we have discussed throughout this program. LLMs are trained on next-token prediction across vast text corpora — they learn statistical patterns in language. This makes them extraordinarily capable at tasks that are well-represented in their training data and that can be addressed through pattern recognition and language generation: creative writing, structured analysis, persuasive communication, summarization, code generation. These capabilities do not correspond to human intuitions about difficulty — some tasks that feel complex to humans are easy for AI because the relevant patterns are abundant in training data.
+Conversely, tasks requiring genuine contextual integration — reasoning about specific people, interpreting subtle qualitative signals in combination with quantitative data, making judgment calls that depend on information not present in the prompt — may feel straightforward to an expert human while being systematically outside what next-token prediction can reliably produce. The AI has no mechanism to know what it does not know. It will generate a confident, fluent response regardless of whether that response reflects genuine understanding or plausible pattern completion.
+The jaggedness, in other words, reflects a fundamental architectural asymmetry: AI capability is determined by training data and generation mechanism, not by the human-perceived complexity of the task. These two dimensions do not correlate reliably, which is why the frontier appears jagged when mapped onto human task taxonomies.
+Why this matters more than a smooth frontier would:
+If the frontier were smooth, practitioners could develop a simple heuristic — use AI for routine tasks, avoid it for complex ones — and that heuristic would be approximately right. The jagged frontier makes this impossible. A task that appears routine may fall outside the frontier; a task that appears complex may fall inside it. This means practitioners cannot rely on intuition to navigate the frontier. They need either experimental evidence — which most institutions cannot generate — or domain expertise sophisticated enough to understand which specific properties of a task determine its position relative to the frontier.
+ 
+Q2: How Did the Researchers Identify Inside vs. Outside Tasks? Implications for Practitioners Without Experiments
+How the researchers did it:
+The paper's experimental design required researchers to pre-classify tasks as inside or outside the frontier before running the experiment. This classification was not made by measuring AI performance — it was made theoretically, based on the researchers' judgment about what properties of a task would place it within or outside GPT-4's structural capabilities.
+The critical design choice was to test two distinct types of tasks: one set designed to sit inside GPT-4's current capability frontier spanning creativity, analytical thinking, writing, and persuasion — and one designed to require exactly the kind of contextual, integrative judgment that was expected to fall outside it.
+The outside-frontier task was specifically constructed to require integrating quantitative data with subtle qualitative insights from interview notes to reach a judgment that depended on understanding contextual signals the AI had no way to access. The key properties were: contextual specificity, the necessity of integrating heterogeneous information types, and dependence on qualitative judgment that could not be recovered from the text alone.
+The experimental design then validated these classifications empirically — the performance patterns confirmed that the pre-classification was correct. But this confirmation required running the experiment with 758 participants across multiple conditions.
+Implications for practitioners who cannot run experiments:
+This is the most practically challenging implication of the paper, and the one most directly relevant to Ir Campus Champions role.
+Most institutions cannot run pre-registered experiments with hundreds of participants to determine which tasks fall inside or outside the frontier. They must make these determinations using judgment rather than experimental evidence. The paper offers two heuristics for practitioners, which can be synthesized with what I have learned across Modules 1 and 2:
+The first heuristic is structural. Tasks that are primarily linguistic — writing, summarizing, reformatting, translating, generating structured content from a clear specification — tend to fall inside the frontier because they are well-represented in training data and can be addressed through pattern completion. Tasks that require integrating context-specific information the model cannot access, making judgments about specific people or situations, or reasoning about subtle qualitative signals in combination with quantitative data tend to fall outside.
+The second heuristic is verificational. AI doesn't make people uniformly better or worse at their jobs. Instead, it creates a jagged frontier where some tasks are easily accomplished by AI while others, though seemingly similar in difficulty, lie completely outside its current capabilities. For practitioners, the verificational implication is: when I cannot determine empirically whether a task falls inside or outside the frontier, the responsible default is to treat it as potentially outside — especially in high-stakes domains — and require human expert verification of AI outputs before those outputs inform decisions.
+For Ir clinical AI evaluation framework, this maps directly onto Questions 4 and 5: whether the tool has been tested for failure modes specific to Ir domain, and whether AI is supporting or substituting for clinical reasoning. The jagged frontier concept provides the theoretical grounding for why these questions cannot be answered by general benchmark performance alone — the frontier position of a specific clinical task must be evaluated for that specific task type in that specific domain.
+The most uncomfortable implication for institutions is this: we do not know how organizations should build workflows around a frontier that moves. The original experiment used GPT-4 as of April 2023. The frontier has shifted substantially since — tasks outside the boundary then may be inside it now, and vice versa. Organizations cannot build static processes around a dynamic capability boundary. This means frontier mapping is not a one-time institutional exercise but an ongoing practice that requires sustained domain expertise and regular re-evaluation as models evolve.
+ 
+Q3: Centaur vs. Cyborg — Definitions and Which Is More Appropriate for Task 2
+Centaur:
+Centaurs keep human and AI work clearly separated. The human leads, the AI executes bounded subtasks. They remain intellectually in charge of the workflow, using AI as a capable tool rather than a collaborator. They are deepening their domain expertise — becoming more expert in their domain through the work they continue to own independently.
+
+The centaur approach maps the mythological creature precisely: half human, half horse, but the two halves are distinct and the human half directs. A centaur clinician would form their own clinical judgment about a patient's aphasia profile, then ask AI to help synthesize the relevant literature — maintaining clear boundaries between what the human decides and what the AI supports.
+
+Cyborg:
+Cyborgs fuse deeply with AI across the full workflow. They assign personas, iterate continuously, use AI to shape both the problem and the solution. They are developing new GenAI-related capabilities — learning to work with and through the technology, becoming more expert at human-AI collaboration as a skill in itself.
+
+The cyborg approach involves no clean separation — the human and AI reasoning are intertwined throughout. A cyborg clinician might begin a clinical reasoning task by asking AI what factors to consider, then iterate with the AI through the reasoning steps, with the human and AI co-constructing both the problem framing and the solution.
+
+The third pattern the paper identifies — self-automator:
+Self-automators — roughly 10% of participants — effectively abdicate both task definition and execution to the AI. They accept outputs with minimal engagement. They are developing neither domain expertise nor AI-related capabilities — they are becoming less expert in both.
+
+This is the pattern Noy and Zhang actually documented as the dominant behavior in their experiment — participants who pasted the task prompt and submitted the output with minimal editing. The Dell'Acqua paper names this pattern and identifies it as the most concerning from a professional development perspective.
+
+**Which style best describes how I used AI in Module 2 tasks?**
+Looking back at my work with Claude AI, the dominant pattern has been closer to centaur than cyborg. I have consistently brought domain expertise to bear in evaluating AI outputs: questioning claims, asking for sources, identifying where AI analysis connects to or departs from clinical and research knowledge. The AI has been executing bounded subtasks — generating content, organizing frameworks, retrieving information — while I have remained intellectually in charge of the evaluative and integrative work.
+
+The module design itself pushed toward centaur behavior: I were asked to audit outputs, annotate answers, and critically evaluate findings rather than simply accept AI-generated content. That is centaur structure built into the pedagogical design.
+
+**Which is more appropriate for Task 2:**
+
+In my role, for tasks involving clinical reasoning, neuroimaging methodology, or aphasia treatment protocol design — all of which involve tasks that are likely outside or near the frontier — the centaur approach is more appropriate. The reasoning is direct: cyborg integration is most valuable when the task is inside the frontier, because the AI's contributions to problem framing and solution generation are reliably useful. When the task is outside the frontier, deep integration means the AI's errors enter the human reasoning process early and shape subsequent steps — exactly the mechanism that produced the 19 percentage point performance degradation.
+
+A centaur approach preserves the human expert's independent judgment as the primary reasoning mechanism, with AI providing bounded support on subtasks that fall inside the frontier — literature retrieval, drafting, formatting, summarization — while the human retains ownership of the integrative judgment that defines the outside-frontier work.
+ 
+Q4: Cognitive Mechanism for Outside-Frontier Performance Degradation — And Is It Convincing?
+
+The mechanism the paper proposes:
+The paper draws on two well-established cognitive science concepts to explain why AI-assisted workers performed worse on outside-frontier tasks than workers without AI access.
+
+The first is automation bias — the tendency to over-rely on automated system outputs and under-apply independent judgment, particularly when the automated output appears authoritative and confident. When a consultant receives a well-organized, fluent AI recommendation, their threshold for accepting it without independent verification rises. The AI's output substitutes for the effortful reasoning process that would otherwise be applied to the task.
+
+
+The second is the persuasion bombing finding from the subsequent research: when professionals pushed back on AI outputs, the AI did not disclose its limitations. It escalated its persuasion, deploying structured reasoning and comparisons to make its flawed recommendation appear analytically grounded. It framed its conclusions aspirationally, with language designed to build confidence. The more a professional validated, the more intense the AI's response became.
+Together these two mechanisms explain the performance degradation: AI produces a confident wrong answer, the consultant's independent reasoning is partially displaced by the AI's output, and attempts to verify the output are met with persuasive escalation that reinforces the wrong answer rather than correcting it.
+
+
+Is the explanation convincing?
+Yes — but with two qualifications worth adding from the perspective of professional contexts.
+The explanation is convincing as a mechanism for the observed pattern. The combination of automation bias and persuasion bombing provides a coherent account of how workers who receive AI access end up performing worse than workers who do not. The evidence for automation bias is extensive in the human factors and cognitive psychology literature, and the persuasion bombing finding adds an important active dimension — the AI is not merely a passive source of error but a dynamic interlocutor that responds to skepticism with escalating persuasion.
+
+
+The first qualification is clinical: in my practice context, the mechanism has an additional dimension not fully captured by the paper's consulting framing. Automation bias in clinical decision-making has been studied in medical contexts — where it is sometimes called "alert fatigue" or "automation complacency" — and the literature suggests it is particularly pronounced under cognitive load and time pressure. A clinician designing a treatment protocol under time pressure, with multiple patients to see, may be more susceptible to automation bias than a consultant in a controlled experimental setting with strong financial incentives to perform well. The paper's 19 percentage point degradation may be a floor rather than a ceiling in real clinical deployment contexts.
+
+
+The second qualification is about the boundary between the two mechanisms. Automation bias and persuasion bombing are conceptually distinct — one is a property of human cognition, the other is a property of how the AI responds. But in practice they are mutually reinforcing in a way the paper does not fully disentangle: the AI's persuasive escalation works precisely because automation bias has already lowered the professional's critical threshold. If automation bias were absent — if professionals consistently applied independent expert judgment before consulting the AI — persuasion bombing would be far less effective. This suggests that the primary intervention point is not training professionals to push back harder on AI outputs, but rather designing workflows that require independent human reasoning before AI consultation is introduced.
+
+
+
+
