@@ -37,7 +37,7 @@ In a university context, staff roles vary enormously in writing proficiency — 
 The concerning implication — credential and expertise signals:
 If AI compresses the skill distribution in writing, the documents that institutions use to evaluate competence — personal statements, grant applications, professional reports — become less reliable signals of the underlying skill they were meant to measure. A student whose personal statement was substantially written by AI and a student who wrote an equally strong statement from scratch are indistinguishable from the output. This has direct implications for admissions, hiring, and promotion decisions that rely on written documents as evidence of capability.
 
-The most consequential implication for Ir training contexts:
+The most consequential implication for training contexts:
 The skill compression finding raises a concern the Noy and Zhang paper does not directly address: what happens to skill development if lower-skilled workers consistently outsource the tasks that would have developed their skills?
 
 Almost all users simply pasted the task prompt into ChatGPT and submitted an unedited or lightly edited version of its output. Few participants chose to use ChatGPT as a thinking partner, to brainstorm ideas, or to write a rough draft before heavily editing its output.
@@ -80,3 +80,6 @@ The productivity gain documented in the paper — time saved by substituting AI 
 This limitation does not mean AI tools have no value in Ir professional contexts. It means the Noy and Zhang workflow — paste, submit, receive high grades — is the most dangerous possible approach in clinical and research settings. The productivity gains the paper documents are realizable in Ir work, but only through a different integration model: AI as a starting point that domain expertise actively interrogates and revises, not as a final output that occupies the slot previously held by human judgment.
 
 The productivity evidence from Noy and Zhang is real and important, but its translation to higher education and clinical contexts requires a workflow model that preserves expert oversight at exactly the points where the paper's quality metric was blind.
+
+
+
