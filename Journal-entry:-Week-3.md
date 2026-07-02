@@ -4,7 +4,7 @@ Aneta Kielar Summer 2026
 
 Guided reading questions:
 ## **Reading 1: Experimental Evidence on the Productivity Effects of Generative AI (Noy & Zhang, 2023)
-**Citation: Noy, S., & Zhang, W. (2023). Experimental evidence on the productivity effects of generative AI. Science, 381(6654), 187–192. NBER Working Paper No. 31161.**
+_**Citation: Noy, S., & Zhang, W. (2023). Experimental evidence on the productivity effects of generative AI. Science, 381(6654), 187–192. NBER Working Paper No. 31161.**_
 
 Why this matters: This is the highest-quality experimental evidence available on AI productivity effects in professional writing tasks. A randomized controlled trial with 453 college-educated workers found a 37% reduction in task completion time and improved quality, concentrated among mid-skill workers. It is the empirical anchor for Task 2's workflow documentation.
 
@@ -99,7 +99,7 @@ The productivity evidence from Noy and Zhang is real and important, but its tran
 
 
 ## **Reading 2: Navigating the Jagged Technological Frontier (Dell'Acqua et al., 2023)**
-Dell'Acqua, F., McFowland III, E., Mollick, E. R., Lifshitz-Assaf, H., Kellogg, K., Rajendran, S., ... & Lakhani, K. R. (2023). Navigating the jagged technological frontier: Field experimental evidence of the effects of AI on knowledge worker productivity and quality. Harvard business school technology & operations mgt. Unit working paper, (24-013).
+_Dell'Acqua, F., McFowland III, E., Mollick, E. R., Lifshitz-Assaf, H., Kellogg, K., Rajendran, S., ... & Lakhani, K. R. (2023). Navigating the jagged technological frontier: Field experimental evidence of the effects of AI on knowledge worker productivity and quality. Harvard business school technology & operations mgt. Unit working paper, (24-013)._
 
 **What This Paper Is and Why It Matters**
 This paper is the natural complement to Noy and Zhang. Where Noy and Zhang showed that AI substantially raises productivity on mid-level professional writing tasks, Dell'Acqua et al. ask the harder question: does AI raise productivity on all knowledge tasks, or only some? The answer — only some, and the ones it hurts look surprisingly similar to the ones it helps — is the paper's central contribution, and it is one of the most consequential findings in the AI productivity literature.
