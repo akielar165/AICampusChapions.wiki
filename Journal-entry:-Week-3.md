@@ -67,6 +67,7 @@ The quality metric used in the Noy and Zhang experiment is well-suited to measur
 This connects directly to the Ji et al. hallucination finding: the outputs that would score highest on general quality metrics are precisely the ones most likely to contain the undetected domain-specific errors that matter most in clinical and research contexts.
 
 **Q4: What is one methodological limitation of this study that would affect Ir confidence in applying its findings to Ir specific work context?**
+
 The paper has several methodological limitations the authors acknowledge — external validity to real-world high-stakes tasks, inability to capture general equilibrium effects, reliance on a single AI system (ChatGPT 3.5) at a specific point in time. But the limitation most consequential for Ir work context is one the authors gesture toward but do not fully develop:
 The absence of domain-specific knowledge validation in quality assessment.
 
@@ -77,7 +78,7 @@ In domains where AI training data is sparse, contested, or temporally bounded �
 
 The productivity gain documented in the paper — time saved by substituting AI output for human output — becomes a liability in these contexts if the time saved is precisely the time that would have been spent applying domain expertise to catch errors the AI cannot flag and peer raters cannot detect.
 
-This limitation does not mean AI tools have no value in Ir professional contexts. It means the Noy and Zhang workflow — paste, submit, receive high grades — is the most dangerous possible approach in clinical and research settings. The productivity gains the paper documents are realizable in Ir work, but only through a different integration model: AI as a starting point that domain expertise actively interrogates and revises, not as a final output that occupies the slot previously held by human judgment.
+This limitation does not mean AI tools have no value in professional contexts. It means the Noy and Zhang workflow — paste, submit, receive high grades — is the most dangerous possible approach in clinical and research settings. The productivity gains the paper documents are realizable in Ir work, but only through a different integration model: AI as a starting point that domain expertise actively interrogates and revises, not as a final output that occupies the slot previously held by human judgment.
 
 The productivity evidence from Noy and Zhang is real and important, but its translation to higher education and clinical contexts requires a workflow model that preserves expert oversight at exactly the points where the paper's quality metric was blind.
 
