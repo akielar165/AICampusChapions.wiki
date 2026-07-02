@@ -16,7 +16,7 @@ What the tasks were:
 The Noy and Zhang tasks were mid-level professional writing tasks, sensitive emails, press releases, grant applications, short reports, analysis plans. They share three defining characteristics: they are primarily linguistic in nature, they are self-contained within the session, and they can be evaluated by knowledgeable peers using general quality criteria without requiring deep domain expertise in the evaluator.
 
 Are these tasks representative of most cognitively demanding work?
-No — and the mismatch is systematic across all three of Ir professional roles in ways worth naming precisely.
+No — and the mismatch is systematic across all three of professional roles in ways worth naming precisely.
 For neuroanatomy teaching, the most cognitively demanding work is not writing course materials — it is diagnosing student misconceptions in real time, sequencing conceptual complexity across a curriculum, and calibrating explanations to what a specific student already knows. None of these are mid-level writing tasks. They are judgment tasks embedded in relationship and context.
 
 For neuroimaging methodology, the most demanding work involves experimental design decisions — what contrasts to include, what preprocessing pipeline is defensible given the research question, what statistical approach handles the specific data structure of a given study. Again, these are not writing tasks. They are methodological reasoning tasks requiring synthesis of contested literature and professional judgment about acceptable tradeoffs.
