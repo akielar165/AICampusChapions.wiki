@@ -4,7 +4,7 @@ Aneta Kielar Summer 2026
 
 Guided reading questions:
 ## **Reading 1: Experimental Evidence on the Productivity Effects of Generative AI (Noy & Zhang, 2023)
-## Citation: Noy, S., & Zhang, W. (2023). Experimental evidence on the productivity effects of generative AI. Science, 381(6654), 187–192. NBER Working Paper No. 31161.**
+**Citation: Noy, S., & Zhang, W. (2023). Experimental evidence on the productivity effects of generative AI. Science, 381(6654), 187–192. NBER Working Paper No. 31161.**
 
 Why this matters: This is the highest-quality experimental evidence available on AI productivity effects in professional writing tasks. A randomized controlled trial with 453 college-educated workers found a 37% reduction in task completion time and improved quality, concentrated among mid-skill workers. It is the empirical anchor for Task 2's workflow documentation.
 
