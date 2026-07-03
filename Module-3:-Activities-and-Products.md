@@ -15,7 +15,7 @@ Step-by-step instructions:
 
 Workflow Audit Matrix:
 
-## Task Frontier Scoring — AI Integration Candidates
+## Task 1: Task Frontier Scoring — AI Integration Candidates
 
 | Task | Frequency | Time/Instance | Cognitive Demand (1–5) | AI Integration Potential (1–5) | Data Sensitivity (1–5) | Top Candidate? | Collaboration Style |
 |---|---|---|---|---|---|---|---|
