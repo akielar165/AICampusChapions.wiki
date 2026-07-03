@@ -64,9 +64,9 @@ Normal time for this task (from memory): _2-3h__. Actual time this session: _30 
 
 PROMPT SEQUENCE — add rows for each prompt used:
 
-Compose course description and objectives for neuroimaging methods course based on the Spring 2026 syllabus.  This is a co-convened course for graduate and undergraduate students. Please create separate set of objectives for undergraduate and graduate students.
+_Compose course description and objectives for neuroimaging methods course based on the Spring 2026 syllabus.  This is a co-convened course for graduate and undergraduate students. Please create separate set of objectives for undergraduate and graduate students._
 
-Before drafting course description and objectives read through the current syllabus contents and the table of scheduled activities.  
+_Before drafting course description and objectives read through the current syllabus contents and the table of scheduled activities._  
 
 Quality: 5
 
