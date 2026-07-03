@@ -114,6 +114,7 @@ Minimal, Factual Disclosure
 
 Task 3: Academic Integrity Scenario Analysis
 Purpose: Apply disclosure reasoning to four contested AI use scenarios using policy frameworks — developing the judgment needed to advise colleagues on appropriate AI use in professional university contexts.
+[code of ethics](https://www.acm.org/code-of-ethicsxt)
 https://www.acm.org/code-of-ethics
 https://github.com/UA-AI2S/AI-Champions/blob/main/docs/AcademicIntegrityScenarios.md
 
