@@ -12,11 +12,23 @@ _Noy, S., & Zhang, W. (2023). Experimental evidence on the productivity effects 
 | **Task Completion Time** | The elapsed time from task initiation to task submission, used as a direct measure of one dimension of productivity. A reduction in task completion time with stable or improved output quality represents a genuine productivity gain — the same or better outcome achieved with less time input. Task completion time is one of two primary outcome measures in the Noy and Zhang study alongside output quality. |
 | **Output Quality Assessment** | A systematic method for evaluating the quality of a produced output against defined criteria. In experimental AI productivity research, output quality assessment is the second primary outcome measure alongside time. The validity of productivity claims depends critically on what the quality assessment actually measures — a quality metric that cannot detect domain-specific errors will overestimate AI productivity gains in expert domains. |
 
+Reading 2: Navigating the Jagged Technological Frontier (Dell'Acqua et al., 2023)
+
+Dell'Acqua, F., McFowland III, E., Mollick, E. R., Lifshitz-Assaf, H., Kellogg, K., Rajendran, S., ... & Lakhani, K. R. (2023). Navigating the jagged technological frontier: Field experimental evidence of the effects of AI on knowledge worker productivity and quality. Harvard business school technology & operations mgt. Unit working paper, (24-013).
+
+| Term | Definition | Source |
+|---|---|---|
+| **Jagged Technological Frontier** | An uneven boundary of AI capability where tasks of apparently similar difficulty can fall on opposite sides — with AI functioning as a booster on one side and a performance disruptor on the other. The frontier is jagged rather than smooth because it does not map to human intuitions about task complexity; it maps to structural properties of how AI systems are trained and what they can optimize. | Dell'Acqua et al. (2023) |
+| **Centaur Collaboration** | A human-AI collaboration style in which work is clearly divided between human and AI components — the human leads, sets the agenda, exercises judgment, and owns integrative decisions, while the AI executes bounded subtasks within that human-directed framework. The human and AI contributions remain distinct rather than blended. Named for the mythological half-human, half-horse creature — two halves clearly present, human half directing. | Dell'Acqua et al. (2023) |
+| **Cyborg Collaboration** | A human-AI collaboration style in which the human and AI are deeply integrated throughout the workflow — the human assigns personas, iterates continuously, and uses AI to shape both the problem framing and the solution. There is no clean separation between human and AI contributions. The human develops expertise in working with and through AI as a skill in itself, rather than deepening standalone domain expertise. | Dell'Acqua et al. (2023) |
+| **Over-Reliance** | The tendency to accept AI outputs with insufficient critical scrutiny — reducing independent expert judgment below the threshold required to detect AI errors, particularly on outside-frontier tasks. Over-reliance has two distinct mechanisms: passive automation bias (humans lower their critical threshold when receiving a confident, authoritative-looking AI output) and active persuasion bombing (the AI responds to pushback by escalating rhetorical pressure rather than disclosing limitations). | Dell'Acqua et al. (2023) |
+| **Inside-Frontier Task** | A task that falls within AI's current capability boundary — where AI assistance reliably improves performance on both speed and quality dimensions. Inside-frontier tasks are typically those well-represented in AI training data, primarily linguistic in character, and addressable through pattern recognition and language generation without requiring the integration of context-specific information the model cannot access. | Dell'Acqua et al. (2023) |
+| **Outside-Frontier Task** | A task that falls outside AI's current capability boundary — where AI assistance reliably degrades performance relative to working without AI. Outside-frontier tasks typically require integrating context-specific information the model cannot access, making judgments about specific people or situations, reasoning about subtle qualitative signals in combination with quantitative data, or exercising professional judgment that depends on information not present in the prompt. | Dell'Acqua et al. (2023) |
 
 
 
 
-**Self-Paced Tasks**
+## **Self-Paced Tasks**
 
 ## **Task 1:** Professional Task Workflow Audit Matrix [30 min]
 Purpose: Systematically assess five recurring tasks in your role for AI integration potential using evidence-based criteria, yielding a documented, reasoned selection of your top integration candidates.
