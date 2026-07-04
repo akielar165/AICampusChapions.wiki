@@ -202,4 +202,9 @@ _Resnik, D. B., & Hosseini, M. (2026). Disclosing artificial intelligence use in
 Purpose: Translate Task 2's documented AI-assisted task completion into a reusable, communicable workflow design
 ![alt](https://github.com/akielar165/AICampusChapions/blob/main/images2/Week3_AI_workflow_Task4.png)
 
+Collaboration style
+_Centaur: Clean division of labor throughout: AI handled the inside-frontier subtasks — drafting structured prose, generating Bloom's-aligned objective language, cross-referencing the objectives list against the schedule table as a first pass. The outside-frontier judgment stayed entirely human — confirming curriculum accuracy from direct teaching knowledge, deciding what to include or exclude, and making the disclosure policy call. AI drafted and flagged, human confirmed and decided. That bounded, sequential handoff is centaur, not cyborg._
+
+
+
 
