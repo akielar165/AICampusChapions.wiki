@@ -194,4 +194,8 @@ _Resnik, D. B., & Hosseini, M. (2026). Disclosing artificial intelligence use in
 
 
 
+## **Task 4: Personal AI Workflow Sketch**
+Purpose: Translate Task 2's documented AI-assisted task completion into a reusable, communicable workflow design
+![alt](https://github.com/akielar165/AICampusChapions/blob/main/images2/Week3_AI_workflow_Task4.png)
+
 
