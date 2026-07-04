@@ -4,6 +4,8 @@ Aneta Kielar, Summer 2026
 These papers examine the profound influence of generative artificial intelligence on professional work and academic integrity. The first study demonstrates that tools like ChatGPT significantly boost productivity and quality for white-collar workers, particularly benefiting those with lower initial skill levels. While these technologies enhance job satisfaction, they primarily act as a substitute for human effort by automating the drafting process. Complementing these findings, the second source addresses the ethical necessity of disclosure in scientific research to maintain transparency and accountability. It proposes a framework where reporting AI use is mandatory for substantial contributions, such as data analysis or content generation, but unnecessary for minor editing. Together, the sources highlight a shift toward a human-AI 
 collaborative model that requires new standards for professional efficiency and ethical reporting.
 
+![alt](https://github.com/akielar165/AICampusChapions/blob/main/images2/AI_Writing_Productivity_Study_Insights.png)
+
 Reading 1: Experimental Evidence on the Productivity Effects of Generative AI (Noy & Zhang, 2023)
 _Noy, S., & Zhang, W. (2023). Experimental evidence on the productivity effects of generative AI. Science, 381(6654), 187–192. NBER Working Paper No. 31161._
 
