@@ -51,6 +51,8 @@ For neuroimaging graduate students, the writing tasks the paper describes — an
 
 This is the institutional deployment question Ir Campus Champions role is positioned to address: not whether to deploy AI tools in higher education contexts, but how to deploy them in ways that preserve the developmental purpose of the tasks they accelerate. A policy that permits AI assistance for final reports but requires human-only drafts of analytical frameworks protects the learning that matters most without sacrificing the efficiency gains the paper documents.
 
+![alt](https://github.com/akielar165/AICampusChapions/blob/main/images2/AI_Productivity_Technology_Guide.png)
+
 **Q3: The paper found quality improvements in addition to time savings. What metric was used to assess 'quality,' and is that metric applicable to the documents I produce?**
 
 What metric the paper used:
@@ -101,6 +103,10 @@ The productivity evidence from Noy and Zhang is real and important, but its tran
 
 ## **Reading 2: Navigating the Jagged Technological Frontier (Dell'Acqua et al., 2023)**
 _Dell'Acqua, F., McFowland III, E., Mollick, E. R., Lifshitz-Assaf, H., Kellogg, K., Rajendran, S., ... & Lakhani, K. R. (2023). Navigating the jagged technological frontier: Field experimental evidence of the effects of AI on knowledge worker productivity and quality. Harvard business school technology & operations mgt. Unit working paper, (24-013)._
+
+
+![alt](https://github.com/akielar165/AICampusChapions/blob/main/images2/Navigating_the_Jagged_AI_Frontier.png)
+
 
 **What This Paper Is and Why It Matters**
 This paper is the natural complement to Noy and Zhang. Where Noy and Zhang showed that AI substantially raises productivity on mid-level professional writing tasks, Dell'Acqua et al. ask the harder question: does AI raise productivity on all knowledge tasks, or only some? The answer — only some, and the ones it hurts look surprisingly similar to the ones it helps — is the paper's central contribution, and it is one of the most consequential findings in the AI productivity literature.
