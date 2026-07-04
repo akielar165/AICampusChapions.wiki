@@ -1,4 +1,7 @@
 # **Module 3: AI and Productivity: Activities and Products**
+![alt](https://github.com/akielar165/AICampusChapions/blob/main/images2/AI_Impacts_in_Knowledge_Work.png)
+
+
 AI for Productivity — Practical Integration in Academic Work
 Aneta Kielar Summer 2026
 ![alt](https://github.com/akielar165/AICampusChapions/blob/main/images2/AI_Productivity_Study_Summary_Notes.png)
