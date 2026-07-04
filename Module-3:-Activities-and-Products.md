@@ -14,7 +14,7 @@ _Noy, S., & Zhang, W. (2023). Experimental evidence on the productivity effects 
 
 Reading 2: Navigating the Jagged Technological Frontier (Dell'Acqua et al., 2023)
 
-Dell'Acqua, F., McFowland III, E., Mollick, E. R., Lifshitz-Assaf, H., Kellogg, K., Rajendran, S., ... & Lakhani, K. R. (2023). Navigating the jagged technological frontier: Field experimental evidence of the effects of AI on knowledge worker productivity and quality. Harvard business school technology & operations mgt. Unit working paper, (24-013).
+_Dell'Acqua, F., McFowland III, E., Mollick, E. R., Lifshitz-Assaf, H., Kellogg, K., Rajendran, S., ... & Lakhani, K. R. (2023). Navigating the jagged technological frontier: Field experimental evidence of the effects of AI on knowledge worker productivity and quality. Harvard business school technology & operations mgt. Unit working paper, (24-013)._
 
 | Term | Definition | Source |
 |---|---|---|
