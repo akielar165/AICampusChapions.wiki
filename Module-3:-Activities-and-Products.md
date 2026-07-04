@@ -1,9 +1,9 @@
-Module 3: AI and Productivity
+# Module 3: AI and Productivity
 Aneta Kielar, Summer 2026
 
 **Self-Paced Tasks**
 
-**Task 1:** Professional Task Workflow Audit Matrix [30 min]
+## **Task 1:** Professional Task Workflow Audit Matrix [30 min]
 Purpose: Systematically assess five recurring tasks in your role for AI integration potential using evidence-based criteria, yielding a documented, reasoned selection of your top integration candidates.
 
 Step-by-step instructions:
@@ -39,7 +39,7 @@ Grant writing earns its place as the second top candidate because it combines th
 
 * ******
 
-Task 2: AI-Assisted Task Completion with Full Documentation [90 min]
+## Task 2: AI-Assisted Task Completion with Full Documentation [90 min]
 Purpose: Generate documented, first-hand evidence of how AI changes your workflow for a real professional task — including where it adds value and where human judgment and correction remain essential.
 
 Step-by-step instructions:
