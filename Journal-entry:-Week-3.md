@@ -1,6 +1,7 @@
 # **Module 3: AI and Productivity: Activities and Products**
 AI for Productivity — Practical Integration in Academic Work
 Aneta Kielar Summer 2026
+![alt](https://github.com/akielar165/AICampusChapions/blob/main/images2/AI_Productivity_Study_Summary_Notes.png)
 
 Guided reading questions:
 ## **Reading 1: Experimental Evidence on the Productivity Effects of Generative AI (Noy & Zhang, 2023)
