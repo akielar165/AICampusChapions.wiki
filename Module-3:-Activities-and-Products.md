@@ -21,6 +21,8 @@ Reading 2: Navigating the Jagged Technological Frontier (Dell'Acqua et al., 2023
 
 _Dell'Acqua, F., McFowland III, E., Mollick, E. R., Lifshitz-Assaf, H., Kellogg, K., Rajendran, S., ... & Lakhani, K. R. (2023). Navigating the jagged technological frontier: Field experimental evidence of the effects of AI on knowledge worker productivity and quality. Harvard business school technology & operations mgt. Unit working paper, (24-013)._
 
+![alt](https://github.com/akielar165/AICampusChapions/blob/main/images2/Navigating_the_Jagged_AI_Frontier.png)
+
 | Term | Definition | Source |
 |---|---|---|
 | **Jagged Technological Frontier** | An uneven boundary of AI capability where tasks of apparently similar difficulty can fall on opposite sides — with AI functioning as a booster on one side and a performance disruptor on the other. The frontier is jagged rather than smooth because it does not map to human intuitions about task complexity; it maps to structural properties of how AI systems are trained and what they can optimize. | Dell'Acqua et al. (2023) |
