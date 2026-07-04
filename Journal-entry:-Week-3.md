@@ -242,4 +242,4 @@ The most practically consequential pairing for your work is the last one: outsid
 
 This has a direct practical implication for how you use and teach AI use. The question is never simply "should I use AI for grant writing?" — it is "which components of grant writing fall inside the frontier, and how do I maintain the centaur boundary that keeps AI involvement in those components while preserving independent expert judgment on the others?"
 
-** Module 3 Products and Tasks are included in the section Module 3: "Activities and Products"** [text](https://github.com/akielar165/AICampusChapions/wiki/Module-3:-Activities-and-Products)
+** Module 3 Products and Tasks are included in the section Module 3: "Activities and Products"** [click here](https://github.com/akielar165/AICampusChapions/wiki/Module-3:-Activities-and-Products)
