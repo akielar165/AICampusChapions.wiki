@@ -1,6 +1,21 @@
 # Module 3: AI and Productivity
 Aneta Kielar, Summer 2026
 
+Reading 1: Experimental Evidence on the Productivity Effects of Generative AI (Noy & Zhang, 2023)
+_Noy, S., & Zhang, W. (2023). Experimental evidence on the productivity effects of generative AI. Science, 381(6654), 187–192. NBER Working Paper No. 31161._
+
+| Term | Definition |
+|---|---|
+| **Randomized Controlled Trial (RCT)** | An experimental design in which participants are randomly assigned to a treatment group (who receive the intervention) or a control group (who do not), with all other conditions held constant. Random assignment is what allows causal inference — I can attribute differences in outcomes to the intervention itself rather than to pre-existing differences between groups. |
+| **Treatment Effect** | The causal impact of an intervention on an outcome — the difference in outcomes between the treatment group and the control group, attributable specifically to the intervention. In an RCT, the treatment effect is the quantity the experiment is designed to measure. It can be expressed as an absolute difference, a percentage change, or in standard deviations depending on the outcome measure. |
+| **Skill Compression** | The phenomenon whereby AI access reduces the performance gap between lower-skilled and higher-skilled workers on a given task — the distribution of outcomes becomes narrower and more equal. Lower-skilled workers benefit more from AI access because the tool raises their floor dramatically, while higher-skilled workers benefit less because they were already performing near the ceiling the tool can reach. |
+| **Task Completion Time** | The elapsed time from task initiation to task submission, used as a direct measure of one dimension of productivity. A reduction in task completion time with stable or improved output quality represents a genuine productivity gain — the same or better outcome achieved with less time input. Task completion time is one of two primary outcome measures in the Noy and Zhang study alongside output quality. |
+| **Output Quality Assessment** | A systematic method for evaluating the quality of a produced output against defined criteria. In experimental AI productivity research, output quality assessment is the second primary outcome measure alongside time. The validity of productivity claims depends critically on what the quality assessment actually measures — a quality metric that cannot detect domain-specific errors will overestimate AI productivity gains in expert domains. |
+
+
+
+
+
 **Self-Paced Tasks**
 
 ## **Task 1:** Professional Task Workflow Audit Matrix [30 min]
