@@ -1,3 +1,4 @@
+# **Module 1: Aneta Kielar Summer 2026**
 S2026: Module 1 Activities Template
 
 **Notes from Reading 1** Bommasani et al. 
@@ -73,7 +74,7 @@ _percentage points on MMMU and GPQA respectively. The data on AI adoption in pro
 _The chapter makes an important conceptual distinction between three things that are often conflated: AI in education (the usage of AI tools in teaching and learning), AI literacy (foundational understanding of how AI works, how to use it, and the risks of using it), and AI education (AI literacy plus technical skills required to build AI)._
 _While 81% of CS teachers believe AI should be included in foundational CS education, less than half feel equipped to teach it — 46% in high school, 44% in middle school, and just 34% in elementary school._
 
-CS = Computer Science.
+CS = Computer Science
 
 On equity: which is directly relevant to a public research university like Arizona: Significant gaps remain in equitable access to CS education. In the 2023–24 academic year, students eligible for free or reduced-price lunch, those in small schools, students living in urban and rural areas, and Native students were less likely to have access to CS education. Students arriving at universities already carry these gaps, which shapes how AI tools in higher education either close or widen them further.
 
