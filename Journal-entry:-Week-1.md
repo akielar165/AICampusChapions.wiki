@@ -1,6 +1,8 @@
 Journal Entry Week 1
 'Module 1 Reflection | [Aneta Kielar] | [June 22, 2026]'
 
+![alt](https://github.com/akielar165/AICampusChapions/blob/main/images2/Week1_Legal_Sector_AI_Paradigm_Shift.png)
+
 PROMPT A:
 What assumption about AI did this module confirm, challenge, or complicate? Describe the assumption and what changed. (Sentence starter: 'Before this module, I assumed AI... After reading/exploring, I now understand...')
 
