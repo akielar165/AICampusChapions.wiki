@@ -26,3 +26,20 @@ Section 3 — Root Cause Classification
 | Aggregation bias            | ✓ Yes       | The core finding of the paper: a single reported accuracy figure (87.9–93.7%) treated performance as uniform across a population where it was not, masking a subgroup-specific failure rate up to 35%.                                                                |
 | Evaluation / benchmark bias | ✓ Yes       | Existing academic benchmarks used to validate these systems' accuracy never adequately tested performance on darker-skinned subgroups in the first place, so "high accuracy" claims were never actually verified for that population.                                 |
 | Deployment bias             | Partial     | The paper motivates the study by naming deployment contexts (policing, hiring, healthcare) where this disparity would cause real harm, but does not itself audit a live deployed system in those settings—the risk is argued, not directly measured.                  |
+
+
+**Section 4 — Remediation Proposed/Implemented — Was It Sufficient?**
+Proposed by the authors: Mandatory intersectional, disaggregated subgroup performance reporting as a professional and regulatory norm for any commercial system making demographic classifications — analogous to disclosure requirements in other regulated domains — rather than relying on companies to voluntarily test and report this themselves.
+
+
+What was actually implemented: A formal follow-up audit (Raji & Buolamwini, 2019, "Actionable Auditing") re-tested all three companies roughly seven months later and found real improvement — 17–30% relative error reduction on the worst-performing subgroup (darker-skinned females), with both IBM and Microsoft explicitly referencing the original findings in their product update documentation. Longer-term: IBM exited the general-purpose facial recognition business entirely by 2020, citing concerns about mass surveillance and racial profiling.
+
+Was it sufficient? No — partial and narrowly bounded, for three specific reasons:
+1.	The disparity narrowed but did not close. Darker-skinned females remained the worst-performing subgroup relative to others on all three platforms even after remediation — the gap shrank, the ranking pattern didn't change.
+
+2.	Remediation was confined almost entirely to the companies that were publicly named. The same 2019 follow-up tested companies not included in the original audit (Amazon, Kairos) and found comparable or worse disparities with no evidence of correction — meaning the fix was a response to reputational and public pressure on specific named actors, not evidence of an industry-wide structural correction.
+
+3.	The authors' actual proposed remedy — mandatory, standardized disaggregated reporting as a norm — was never adopted industry-wide. What occurred instead was ad hoc, voluntary, audit-triggered correction by a subset of companies. Amazon's initial public response was to contest the methodology rather than remediate, and correction there only followed sustained additional external pressure (including a 2018 ACLU test of its Recognition system).
+
+_The net picture: real, measurable technical improvement occurred, but it was contingent on adversarial public exposure rather than institutionalized accountability — which is itself evidence for, rather than against, the paper's underlying argument that voluntary self-regulation is insufficient without independent, sustained external audit._
+
