@@ -72,7 +72,8 @@ Section 4 — Remediation proposed/implemented — and was it sufficient? Why or
 •	Why or why not? 
 o	Success: This label change reduced the racial bias by 84%, significantly lowering the number of excess chronic conditions in Black patients relative to their risk scores.
 o	Ongoing Challenge: While successful, the researchers noted that health is "multidimensional" and there is no single perfect measure. They are continuing to collaborate with the manufacturer to develop even more robust predictors of health for future software versions. The study concludes that label biases are fixable by changing the data (labels) used to train algorithms rather than needing entirely new statistical techniques.
-o	This is a temporally fix for the specific manufacturer and doesn’t address the wider systemic bias that is the industry wide problem. 
+
+o	This is a temporally fix for the specific manufacturer and doesn’t address the wider systemic bias that is industry wide problem. 
 
 
 
