@@ -43,3 +43,36 @@ Was it sufficient? No — partial and narrowly bounded, for three specific reaso
 
 _The net picture: real, measurable technical improvement occurred, but it was contingent on adversarial public exposure rather than institutionalized accountability — which is itself evidence for, rather than against, the paper's underlying argument that voluntary self-regulation is insufficient without independent, sustained external audit._
 
+**Case 2: Obermeyer et al. (2019) — racial bias in healthcare cost-prediction algorithms. Science, 366, 447–453.**
+
+Case Analysis Form:
+Based on the provided source, here are the answers to your questions regarding the racial bias identified in a commercial health risk-prediction algorithm:
+
+Section 1: Bias identified and how measured (include specific magnitude):
+•	Bias Identified: The researchers identified a significant racial bias in a widely used health risk-prediction algorithm. At any given risk score, Black patients were considerably sicker than White patients, yet they were less likely identified for specialized care than white patients. While the tool is designed to identify high-risk individuals for specialized care, it relies on historical healthcare costs as a proxy for illness rather than actual medical indicators. Because systemic barriers and unequal access lead to lower spending on Black patients, the algorithm incorrectly assumes they are healthier than White patients with identical chronic conditions. The algorithm effectively underestimated the health needs of Black patients because it was designed to predict health care costs rather than actual illness.
+•	How Measured: Researchers assessed the algorithm’s calibration by comparing its risk scores to patients' realized health outcomes. Health was measured using "comorbidity scores" (the total number of active chronic conditions) and biomarkers that index the severity of chronic illnesses, such as blood sugar (HbA1c) for diabetes and blood pressure for hypertension.
+
+•	Specific Magnitude: 
+o	At the 97th percentile threshold—where patients are automatically identified for extra care—Black patients had 26.3% more chronic illnesses than White patients (4.8 vs. 3.8 conditions).
+o	Remedying this disparity would increase the proportion of Black patients receiving extra help from 17.7% to 46.5%.
+o	Biomarker gaps were also large: at equivalent risk scores, Black patients had higher systolic blood pressure (5.7 mmHg difference) and higher HbA1c (0.6% difference), which are associated with significantly higher all-cause mortality.
+
+Section 2 — Who was harmed and through what institutional mechanism:
+•	Who was harmed: Black patients with complex health needs were systematically denied access to additional care resources.
+•	Institutional Mechanism: The harm occurred through a nationwide commercial algorithm used by large health systems to target patients for "high-risk care management" programs. These programs are designed to help patients with complex needs through dedicated nurses and extra primary care slots. Because the algorithm gave Black patients lower risk scores than White patients with similar health needs, sicker Black patients were less likely to be referred to these life-improving interventions.
+
+Section 3 — Root cause classification:
+1.	Problem Formulation / Label Choice Bias: The algorithm was trained to predict total medical expenditures (costs) as a proxy for health needs, but for the same level of illness, Black patients generate lower costs than White patients.
+2.	Structural/Systemic Inequality: Systemic factors—such as barriers to access (transportation, childcare), lower trust in the medical system due to historical abuses, and physician perceptions—lead to lower medical spending on Black patients even when they have the same clinical needs.
+3.	Sample Bias: The source does not attribute the bias to a non-representative sample; rather, it emphasizes that the bias arose from the standard industry practice of using cost as the primary outcome variable.
+
+Section 4 — Remediation proposed/implemented — and was it sufficient? Why or why not?
+•	Remediation: The researchers collaborated with the algorithm's manufacturer to change the "label" the algorithm was trained to predict. Instead of predicting cost alone, they created an index variable that combined health predictions with cost predictions.
+•	Was it sufficient? It was highly effective in the short term, but the researchers view it as an ongoing process.
+•	Why or why not? 
+o	Success: This label change reduced the racial bias by 84%, significantly lowering the number of excess chronic conditions in Black patients relative to their risk scores.
+o	Ongoing Challenge: While successful, the researchers noted that health is "multidimensional" and there is no single perfect measure. They are continuing to collaborate with the manufacturer to develop even more robust predictors of health for future software versions. The study concludes that label biases are fixable by changing the data (labels) used to train algorithms rather than needing entirely new statistical techniques.
+o	This is a temporally fix for the specific manufacturer and doesn’t address the wider systemic bias that is the industry wide problem. 
+
+
+
