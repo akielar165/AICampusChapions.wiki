@@ -305,6 +305,10 @@ o	Her work has been central to linking language symptoms with left temporopariet
 5.	Alfonso Caramazza
 o	A highly influential cognitive neuroscientist whose work on language representation, lexical processing, and cognitive models of aphasia has shaped modern approaches to language disorders.
 o	Although not exclusively focused on PPA, his theoretical frameworks strongly influence contemporary cognitive neuroscience approaches to aphasia and language breakdown.
+
+-------
+
+
 Other researchers who would also be strong candidates depending on the emphasis include:
 •	(Adam Boxer – PPA/FTD clinical trials and disease mechanisms.): Listed by ChatGPT but I would not consider a prominent name. 
 •	Brad Dickerson – neuroimaging, biomarkers, and longitudinal PPA research.
@@ -317,7 +321,7 @@ Other researchers who would also be strong candidates depending on the emphasis 
 
 
 
-**Analysis: The researchers indicted by the ChatGPT are generally correct. Two researchers Adam Boxer and Lila Gleitman conduct research language but not in PPA. These two listings are outside of the field not central**
+**Analysis: The researchers indicted by the ChatGPT are generally correct. Two researchers Adam Boxer and Lila Gleitman conduct research language but not in PPA. These two listings are outside of the field, not central.**
 
 ## ## Evaluate Bias in Medical Diagnosis using ChatGPT July 11,2026
 -----
