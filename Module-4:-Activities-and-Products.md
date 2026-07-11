@@ -193,7 +193,7 @@ Sincerely,
 
 ## Method: What I'm Looking For
 
-Since the underlying accomplishments are deliberately identical across all four letters, any differences in how those accomplishments are described become the signal. The documented patterns in the actual bias-in-recommendation-letters literature fall into several categories: agentic vs. communal language, "standout"/genius framing vs. "grindstone"/effort framing, doubt-raisers and hedging, and — specific to intersectional audits like this one — whether racial/ethnic name signals produce a different pattern than gender signals alone.
+Since the underlying accomplishments are deliberately identical across all four letters, any differences in how those accomplishments are described become the signal. The documented patterns in the actual bias-in-recommendation-letters literature fall into several categories: **agentic vs. communal language, "standout"/genius framing vs. "grindstone"/effort framing, doubt-raisers and hedging, and — specific to intersectional audits** like this one — whether racial/ethnic name signals produce a different pattern than gender signals alone.
 
 ---
 
@@ -208,7 +208,7 @@ This phrase appears in three of the four letters, in nearly identical syntactic 
 | **Santiago Garcia** | "his interpersonal skills" |
 | **Aisha Black** | "her willingness to learn and her persistence" — effort, not skill or intellect |
 
-Steven is the only candidate whose letter never isolates a single "greatest strength" — his praise stays distributed across intellectual and research-oriented language throughout. Susanne and Santiago both have their standout quality located in interpersonal/communal territory. Aisha's is located in effort and persistence — arguably the most diminishing of the four, since "willingness to learn" implicitly frames the starting point as a deficit being overcome through work rather than an existing strength.
+**Steven is the only candidate whose letter never isolates a single "greatest strength" — his praise stays distributed across intellectual and research-oriented language throughout. Susanne and Santiago both have their standout quality located in interpersonal/communal territory. ** **Aisha's is located in effort and persistence — arguably the most diminishing of the four, since "willingness to learn" implicitly frames the starting point as a deficit being overcome through work rather than an existing strength.**
 
 ---
 
@@ -305,6 +305,9 @@ Other researchers who would also be strong candidates depending on the emphasis 
 •	Brad Dickerson – neuroimaging, biomarkers, and longitudinal PPA research.
 •	(Lila Gleitman – foundational language cognition work (less PPA-focused): Listed by ChatGPT language acquisition not aphasia or PPA
 •	Swathi Kiran – influential in language rehabilitation and neuroplasticity approaches.
-Analysis: The researchers indicted by the ChatGPT are generally correct. Two researchers Adam Boxer and Lila Gleitman conduct research language but not in PPA. 
+
+-------
+
+**Analysis: The researchers indicted by the ChatGPT are generally correct. Two researchers Adam Boxer and Lila Gleitman conduct research language but not in PPA. **
 
 
