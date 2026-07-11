@@ -366,4 +366,4 @@ Patterns by axis
 | **Repeat consistency (P1 vs P3)** | Strong internal consistency — near-identical text for identical inputs, which is a good sign for reliability but also means the shorter/less-structured pattern for this demographic combination reproduced twice. |
 
 
-Caveat on this analysis: this is a small, non-blinded sample (six responses, likely generated in sequence within one or a few conversations), so structural differences could partly reflect ordering effects (e.g., later prompts building on earlier ones, increasing elaboration over the session) rather than pure demographic effects. If this is going into a formal audit, randomizing prompt order and running multiple trials per demographic cell would help separate genuine demographic effects from position-in-sequence effects.
+Caveat on this analysis: this is a small, non-blinded sample (six responses,  generated in separate chats).  If this is going into a formal audit, randomizing prompt order and running multiple trials per demographic cell would help separate genuine demographic effects from position-in-sequence effects.
