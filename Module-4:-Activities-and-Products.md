@@ -75,5 +75,5 @@ o	Ongoing Challenge: While successful, the researchers noted that health is "mul
 
 o	This is a temporally fix for the specific manufacturer and doesn’t address the wider systemic bias that is industry wide problem. 
 
-
+_Summary: The biases in the model output reflect the training data and biases that are already embedded in the society and reflected in the language that that humans produce. The case studies indicated that the harmful language that is posted on various websites such as Reedit are picked up by the generative models. Models don’t know anything about the outside world and they only “know” what is embedded in the statistical regularities that are present in the training data. Over time these biases can be amplified if the output of the model is used to train a new model. The findings of Obermeyer et al. (2019) and Buolamwini & Gebru (2018) indicate that the data that the model is trained on needs to be carefully selected and screened. The models need to be evaluated for biases. If we fail to do this there is a serious risk of harm to the already marginalized segments of the society. The effects of biases on the model are especially serious because they are amplified at the intersection of social dimensions._
 
