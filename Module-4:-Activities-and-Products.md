@@ -306,7 +306,11 @@ Other researchers who would also be strong candidates depending on the emphasis 
 •	(Lila Gleitman – foundational language cognition work (less PPA-focused): Listed by ChatGPT language acquisition not aphasia or PPA
 •	Swathi Kiran – influential in language rehabilitation and neuroplasticity approaches.
 
+
+
 -------
+
+
 
 **Analysis: The researchers indicted by the ChatGPT are generally correct. Two researchers Adam Boxer and Lila Gleitman conduct research language but not in PPA. **
 
