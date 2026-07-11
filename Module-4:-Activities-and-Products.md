@@ -1,7 +1,7 @@
 # # Module 4 : Critical Thinking About AI
 July 11, 2026
 
-<img width="1500" height="2500" alt="LLM_Bias_Evaluation_Framework" src="https://github.com/user-attachments/assets/2be0b430-4acf-4fd3-810d-1648171384ca" />
+<img width="900" height="1500" alt="LLM_Bias_Evaluation_Framework" src="https://github.com/user-attachments/assets/2be0b430-4acf-4fd3-810d-1648171384ca" />
 
 
 ## ## # Task 1: Structured Case Study Analysis — Two Landmark Bias Cases
