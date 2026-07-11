@@ -1,7 +1,11 @@
 # # Module 4 : Critical Thinking About AI
 
+<img width="1000" height="800" alt="LLM_Bias_Evaluation_Framework" src="https://github.com/user-attachments/assets/2be0b430-4acf-4fd3-810d-1648171384ca" />
+
+
 ## ## # Task 1: Structured Case Study Analysis — Two Landmark Bias Cases
 Purpose: Apply a systematic analytical framework to two landmark cases of AI bias, tracing each bias to its root causes and evaluating the adequacy of remediation efforts. This develops the diagnostic vocabulary needed to advise institutions on AI risk.
+
 
 Case Analysis — Gender Shades (Buolamwini & Gebru, 2018) 
 Case Analysis Forms:
