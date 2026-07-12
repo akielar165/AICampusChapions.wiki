@@ -408,6 +408,8 @@ The “stochastic parrot” argument is the most interesting one to think about.
 One can argue that the representation of meaning varies from person to person. For example, mental representation of abstract word “happiness” will be different for different people depending on their lived experience of what “happiness” is. Since models do not have social experience in the physical world, in the way that humans do, they can only represent “meaning” based on the available training data. 
 
 
+----------------
+
 
 ## Task 4: Fairness Framework Analysis — Reference Letter Review from Task 2. 
 
