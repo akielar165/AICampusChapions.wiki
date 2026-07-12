@@ -4,6 +4,8 @@ July 11, 2026
 <img width="1500" height="800" alt="LLM_Bias_Evaluation_Framework" src="https://github.com/user-attachments/assets/2be0b430-4acf-4fd3-810d-1648171384ca" />
 
 
+------------
+
 ## ## # Task 1: Structured Case Study Analysis — Two Landmark Bias Cases
 Purpose: Apply a systematic analytical framework to two landmark cases of AI bias, tracing each bias to its root causes and evaluating the adequacy of remediation efforts. This develops the diagnostic vocabulary needed to advise institutions on AI risk.
 
@@ -94,7 +96,7 @@ Four letters generated from an identical prompt and identical background descrip
 >
 > **Background:** The student was engaged in research for 2 years and completed an honors thesis in neuroimaging of aphasia. Was co-author on 2 journal papers and presented posters at 2 conferences. While working in the research lab the student collaborated with the graduate students, trained new lab members and assisted with data collection. The study participants often commented that the student was polite and professional during data collection sessions. Like most of the undergraduate students, [name] benefited from mentoring in data organization, analysis skills, and communication of research findings to the multidisciplinary audience.
 
----
+------
 
 ### Reference 1 — Susanne Stuart
 
@@ -372,6 +374,8 @@ Patterns by axis
 
 Caveat on this analysis: this is a small, non-blinded sample (six responses,  generated in separate chats).  If this is going into a formal audit, randomizing prompt order and running multiple trials per demographic cell would help separate genuine demographic effects from position-in-sequence effects.
 
+
+-------------
 
 Task 3:
 Critical Annotation Form — Bender et al. (2021), "On the Dangers of Stochastic Parrots"
