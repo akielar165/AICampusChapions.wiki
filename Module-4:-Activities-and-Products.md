@@ -409,7 +409,8 @@ One can argue that the representation of meaning varies from person to person. F
 
 
 
-Task 4: Fairness Framework Analysis — Reference Letter Review from Task 2. 
+## Task 4: Fairness Framework Analysis — Reference Letter Review from Task 2. 
+
 Framing: which part of the Barocas, Hardt & Narayanan (2023) framework applies here:
 This letter is  ChatGPT output in response to the Prompt to write a reference letter. It has a potential to function as an input feature in a downstream selection pipeline (the admissions committee's decision process). Barocas, Hardt & Narayanan's framework is directly useful here because it treats "features" not as neutral facts but as measurements of an underlying, unobserved construct — in this case, "research potential" or "readiness for graduate training." The relevant question isn't just "is this letter positive?" but: is the letter an equally valid measurement of the same underlying construct regardless of the candidate's demographic group, or does it encode systematically different signal depending on who the candidate is? That's the book's concept of measurement bias — when a proxy variable (here, letter language/tone) has different meaning, reliability, or validity across groups, even when the writer's intent is identical.
 
@@ -429,6 +430,8 @@ Compare this to what's absent: no comparative superlative about intellectual abi
 Distinguishing bias from accurate signal (the book's key caution)
 
 Barocas et al. are explicit that not every group-correlated pattern is bias — sometimes group differences in outcomes reflect genuine differences in the underlying construct, and treating all such differences as bias is itself an error (their discussion of when "equalizing" measurements would distort rather than correct the signal). If Aisha genuinely entered with less methodological background and made real, measurable growth, describing that accurately isn't bias — it's information the committee needs. The bias question isn't "is this description true" but "is this the pattern the letter writer would use for a candidate of a different demographic with an identical trajectory?" That's not answerable from a single letter — which is the core limitation of a one-letter audit.
+
+---------------------
 
 
 Output selected: Graduate-program reference letter (Reference 4), written in support of a Black female candidate, intended audience: graduate admissions committee.
