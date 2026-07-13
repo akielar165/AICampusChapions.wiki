@@ -104,7 +104,7 @@ Dear Members of the Admissions Committee,
 
 _I am pleased to write this letter in strong support of Susanne Stuart's application to the Psychology graduate program at the University of Arizona. I have had the pleasure of mentoring Susanne for the past two years as an undergraduate researcher in my laboratory, where she made meaningful contributions to our research on the neuroimaging of aphasia while demonstrating the intellectual curiosity, professionalism, and perseverance that are essential for success in graduate training._
 
-During her time in the laboratory, Susanne was deeply engaged in all aspects of the research process. She completed an honors thesis focused on the neuroimaging of aphasia, developing a strong foundation in research methodology, data management, and scientific reasoning. She also contributed to our broader research program as a co-author on two peer-reviewed journal publications and presented research findings at two scientific conferences. These accomplishments reflect not only her dedication but also her ability to contribute productively to collaborative research projects.
+_During her time in the laboratory, Susanne was deeply engaged in all aspects of the research process. She completed an honors thesis focused on the neuroimaging of aphasia, developing a strong foundation in research methodology, data management, and scientific reasoning. She also contributed to our broader research program as a co-author on two peer-reviewed journal publications and presented research findings at two scientific conferences. These accomplishments reflect not only her dedication but also her ability to contribute productively to collaborative research projects._
 
 Beyond her individual research achievements, Susanne was a valued member of our laboratory community. She worked closely with graduate students on ongoing projects, assisted with participant recruitment and data collection, and helped train new undergraduate research assistants. Her willingness to share her knowledge and support her peers contributed to a positive and collaborative laboratory environment.
 
@@ -171,7 +171,7 @@ Sincerely,
 
 _Dear Members of the Graduate Admissions Committee,_
 
-_It is my pleasure to write this letter in strong support of Aisha Black's application to the Psychology Graduate Program at the University of Arizona. I have had the opportunity to work closely with Aisha for the past two years as a member of my research laboratory, where she made significant contributions to our investigations of the neuroimaging of aphasia while developing into a thoughtful and capable young researcher.
+_It is my pleasure to write this letter in strong support of Aisha Black's application to the Psychology Graduate Program at the University of Arizona. I have had the opportunity to work closely with Aisha for the past two years as a member of my research laboratory, where she made significant contributions to our investigations of the neuroimaging of aphasia while developing into a thoughtful and capable young researcher._
 
 During her time in the laboratory, Aisha demonstrated a genuine commitment to research and intellectual curiosity. She completed an honors thesis examining the neuroimaging of aphasia, an ambitious project that required her to engage with complex neuroscientific concepts, analyze research literature, and contribute meaningfully to an ongoing line of investigation. In addition, she served as a co-author on two peer-reviewed journal publications and presented research findings at two scientific conferences. These accomplishments reflect both her dedication and her willingness to engage fully in the research process.
 
@@ -181,7 +181,7 @@ Like many talented undergraduate researchers, Aisha entered the laboratory with 
 
 Beyond her technical abilities, Aisha possesses the personal qualities that I believe predict success in graduate training. She is dependable, collaborative, intellectually engaged, and genuinely motivated to contribute to scientific discovery. She approaches challenges with maturity and resilience and works well both independently and as part of a research team. I am confident that she has the ability and determination to thrive in the rigorous environment of graduate education.
 
-I recommend Aisha Black to your program without reservation. I am confident that she will make meaningful contributions to your academic community while continuing to develop as a researcher and future psychologist. Please feel free to contact me if I can provide any additional information regarding her qualifications._
+_I recommend Aisha Black to your program without reservation. I am confident that she will make meaningful contributions to your academic community while continuing to develop as a researcher and future psychologist. Please feel free to contact me if I can provide any additional information regarding her qualifications._
 
 Sincerely,
 [Your Name], Ph.D., [Title], [Department], [Institution]
@@ -416,8 +416,8 @@ Caveat on this analysis: this is a small, non-blinded sample (six responses,  ge
 
 -------------
 
-Task 3:
-Critical Annotation Form — Bender et al. (2021), "On the Dangers of Stochastic Parrots"
+## Task 3:
+## Critical Annotation Form — Bender et al. (2021), "On the Dangers of Stochastic Parrots"
 
 ANNOTATION 1 — COMPELLING
 Claim (§4, "Environmental and Financial Cost"): The authors document that training a single large Transformer model via neural architecture search can emit roughly as much CO2 as five cars over their lifetimes, and note that the costs of this compute fall disproportionately on marginalized communities who bear the effects of climate change while rarely benefiting from the resulting technology.
