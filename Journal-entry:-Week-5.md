@@ -1,4 +1,39 @@
-Week 5 AI and Governance Notes
+# Week 5 AI and Governance Notes
 Aneta Kielar Summer 2026
 
-<img width="900" height="800" alt="pblanding_image_vsusanne_cropped" src="https://github.com/user-attachments/assets/0883a216-1a4e-40fb-b9a6-9ea992f2ec1b" />
+<img width="900" height="800" alt="pblanding_image_vsusanne_cropped" src="https://github.com/user-attachments/assets/0883a216-1a4e-40fb-b9a6-9ea992f2ec1b" />NIST AI RMF 1.0 (2023) — Main Points
+
+**What It Is**
+
+A voluntary, sector-agnostic framework published by NIST in January 2023, directed by the National AI Initiative Act of 2020. It's explicitly not a technical standard or a checklist — it's a common vocabulary and process structure intended to help any organization designing, developing, deploying, or using AI systems manage risk and build toward "trustworthy AI." It applies equally to a university, a hospital, a bank, or a five-person startup — the framework itself makes no assumptions about sector or AI system type.
+
+**Framing Risk — The Foundational Concepts**
+Risk is defined precisely: the probability of an event occurring combined with the magnitude of its consequences. Impacts can be positive, negative, or both — this isn't a purely defensive framework, it's explicitly meant to help organizations capture AI benefits too, not just avoid harm.
+
+Why AI risk measurement is unusually hard, several challenges get named directly: third-party/vendor opacity about training data and risk metrics (directly echoing the vendor-opacity problem in Gender Shades); the difficulty of tracking emergent risks that weren't anticipated at design time; the absence of consensus measurement methods across the field; risk that looks different at different lifecycle stages (a risk latent at training time may only appear after deployment); and — this one is conceptually important — the human baseline problem: managing risk for a system meant to augment or replace human decision-making requires a comparison baseline, but AI systems perform tasks differently than humans do, making that baseline hard to establish in the first place.
+
+Risk tolerance is deliberately left undefined by the framework itself — NIST is explicit that acceptable risk levels are contextual, shaped by sector, legal requirements, and organizational values, and that the framework provides the process for managing risk once tolerance is set, not the tolerance level itself.
+
+**Seven Characteristics of Trustworthy AI**
+This is the framework's evaluative core — the criteria against which risk gets assessed:
+Valid and reliable (treated as foundational — literally depicted as the base layer everything else sits on), safe, secure and resilient, accountable and transparent, explainable and interpretable, privacy-enhanced, and fair with harmful bias managed.
+Two points the document makes about these characteristics are worth flagging specifically: they trade off against each other (privacy-enhancing techniques can reduce accuracy; interpretability can conflict with predictive performance), and addressing them individually doesn't guarantee overall trustworthiness — the document states plainly that trustworthiness is only as strong as its weakest characteristic. A highly accurate but completely opaque system, or a fair but wildly inaccurate one, both fail to be trustworthy despite excelling on one dimension.
+
+The bias taxonomy here is more granular than what you saw in Gender Shades or Bender et al. — NIST identifies three categories: systemic bias (embedded in datasets, organizational norms, and broader society), computational/statistical bias (non-representative samples, algorithmic processing errors — this is essentially what Gender Shades documented empirically), and human-cognitive bias (how people interpret AI output or fill in missing information — closer to the "coherence is in the eye of the beholder" mechanism from Bender et al.). This three-way split is a genuinely useful analytical upgrade for your own bias audits — it gives you a vocabulary for locating where in the pipeline a bias originates, not just that it exists.
+
+**The Four Core Functions — GOVERN, MAP, MEASURE, MANAGE**
+
+This is the operational heart of the document.
+GOVERN: is explicitly cross-cutting — it's meant to infuse the other three functions rather than sit alongside them. It covers organizational policy, accountability structures, workforce diversity in risk-management decision-making, and third-party/supply-chain risk. Notably, GOVERN 3.1 requires that risk-mapping decisions be informed by a demographically and disciplinarily diverse team — a direct structural response to the human-cognitive bias category above, and to the "who gets to decide what counts as fair" problem that both your Week 4 readings raised without fully resolving.
+
+MAP: establishes context — intended use, foreseeable misuse, who's affected, what the organization's actual risk tolerance is — before any measurement happens. The document's logic is that you cannot meaningfully measure or manage a risk you haven't first identified and contextualized. This function ends with a go/no-go decision point.
+
+MEASURE: is where Gender Shades-style empirical auditing lives operationally — testing, evaluation, verification, and validation (TEVV) processes, including explicit subcategories for measuring fairness/bias (2.11), safety (2.6), privacy (2.10), and environmental impact (2.12) as separate, individually documented dimensions. It also calls for independent assessors, not just internal developers, to reduce the chance of self-serving evaluation.
+
+MANAGE: is where mapped and measured risks actually get acted on — prioritized by impact and likelihood, with defined response options (mitigate, transfer, avoid, or accept), plus post-deployment monitoring, incident response, and a defined process for decommissioning a system that isn't performing as intended.
+
+**AI Risk Management Profiles**
+A practical mechanism: organizations build a Current Profile (how AI risk is actually being managed today) and compare it to a Target Profile (the desired state), with the gap between them driving prioritized action. The framework deliberately provides no fixed profile template — profiles can be built per sector (a "hiring profile," a "fair housing profile") or across sectors (a shared profile for anyone using large language models, regardless of industry).
+
+**How AI Risk Differs From Traditional Software Risk (Appendix B)**
+This section is a direct, explicit bridge to your Week 4 readings. It calls out several AI-specific risk sources that traditional software risk frameworks were never built to catch: training data that may not represent the deployment context; harmful bias baked into datasets; models with billions of internal decision points that resist standard software testing approaches; opacity and reproducibility problems; and unpredictable failure modes in large pre-trained models — a direct echo of the emergent-capability unpredictability theme from Bommasani et al. in Module 1. The document states outright that pre-2023 risk guidance could not adequately manage harmful bias in AI systems or confront the challenges specific to generative AI — an implicit acknowledgment that frameworks like this one exist precisely because papers like Gender Shades and Stochastic Parrots demonstrated gaps nothing else was catching.
