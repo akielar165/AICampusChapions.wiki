@@ -5,7 +5,7 @@ Aneta Kielar Summer 2026
 
 **What It Is**
 
-A voluntary, sector-agnostic framework published by NIST in January 2023, directed by the National AI Initiative Act of 2020. It's explicitly not a technical standard or a checklist — it's a common vocabulary and process structure intended to help any organization designing, developing, deploying, or using AI systems manage risk and build toward "trustworthy AI." It applies equally to a university, a hospital, a bank, or a five-person startup — the framework itself makes no assumptions about sector or AI system type.
+A voluntary, sector-agnostic framework published by NIST in January 2023, directed by the National AI Initiative Act##  of 2020. It's explicitly not a technical standard or a checklist — it's a common vocabulary and process structure intended to help any organization designing, developing, deploying, or using AI systems manage risk and build toward "trustworthy AI." It applies equally to a university, a hospital, a bank, or a five-person startup — the framework itself makes no assumptions about sector or AI system type.
 
 **Framing Risk — The Foundational Concepts**
 Risk is defined precisely: the probability of an event occurring combined with the magnitude of its consequences. Impacts can be positive, negative, or both — this isn't a purely defensive framework, it's explicitly meant to help organizations capture AI benefits too, not just avoid harm.
@@ -37,3 +37,16 @@ A practical mechanism: organizations build a Current Profile (how AI risk is act
 
 **How AI Risk Differs From Traditional Software Risk (Appendix B)**
 This section is a direct, explicit bridge to your Week 4 readings. It calls out several AI-specific risk sources that traditional software risk frameworks were never built to catch: training data that may not represent the deployment context; harmful bias baked into datasets; models with billions of internal decision points that resist standard software testing approaches; opacity and reproducibility problems; and unpredictable failure modes in large pre-trained models — a direct echo of the emergent-capability unpredictability theme from Bommasani et al. in Module 1. The document states outright that pre-2023 risk guidance could not adequately manage harmful bias in AI systems or confront the challenges specific to generative AI — an implicit acknowledgment that frameworks like this one exist precisely because papers like Gender Shades and Stochastic Parrots demonstrated gaps nothing else was catching.
+
+## Q1: What Each Function Covers, and What Happens With GOVERN Alone
+
+GOVERN covers seven areas: legal/regulatory compliance, integrating trustworthiness characteristics into organizational policy, determining risk-management intensity based on tolerance, transparent risk-management processes, ongoing monitoring, an inventory of AI systems in use, and safe decommissioning procedures — plus accountability structures, workforce diversity in decision-making, and third-party/supply-chain risk policy.
+
+MAP establishes context for a specific system: intended purpose, foreseeable uses and misuses, categorization of what kind of AI system it is, benefits and costs relative to benchmarks, and — critically — characterizing likely impacts on individuals, groups, and communities before deployment.
+
+MEASURE runs TEVV against each trustworthiness characteristic individually and documented — fairness, safety, privacy, security, explainability each get their own measurement subcategory (2.6 through 2.12) — plus mechanisms for tracking risk over time and gathering feedback on whether the measurement approach itself is working.
+
+MANAGE prioritizes identified risks by impact and likelihood, selects a response (mitigate, transfer, avoid, accept), documents residual risk, and runs post-deployment monitoring, incident response, and decommissioning.
+
+What happens with GOVERN alone, no MAP or MEASURE: This is a genuinely important failure mode the framework's own structure implies even though it doesn't use this exact language. An organization with written AI policies but no MAP or MEASURE has documented values without operational verification — it can say it cares about fairness, safety, and privacy, but has no process for actually checking whether any specific deployed system meets those standards for its actual context of use. This is precisely the gap the Gender Shades paper exposed empirically: none of the three audited companies lacked stated values about accuracy — they lacked the independent, adversarial MEASURE step that would have caught the 34.4-point subgroup disparity before external researchers found it. GOVERN-only is policy theater: real commitments on paper, with no mechanism connecting those commitments to what a specific deployed system actually does to a specific population.
+
