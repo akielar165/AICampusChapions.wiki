@@ -52,4 +52,15 @@ MANAGE prioritizes identified risks by impact and likelihood, selects a response
 
 What happens with GOVERN alone, no MAP or MEASURE: This is a genuinely important failure mode the framework's own structure implies even though it doesn't use this exact language. An organization with written AI policies but no MAP or MEASURE has documented values without operational verification — it can say it cares about fairness, safety, and privacy, but has no process for actually checking whether any specific deployed system meets those standards for its actual context of use. This is precisely the gap the Gender Shades paper exposed empirically: none of the three audited companies lacked stated values about accuracy — they lacked the independent, adversarial MEASURE step that would have caught the 34.4-point subgroup disparity before external researchers found it. GOVERN-only is policy theater: real commitments on paper, with no mechanism connecting those commitments to what a specific deployed system actually does to a specific population.
 
+## Q2: The Three Most Relevant Trustworthiness Properties for Student-Facing University AI
+
+Given the university context specifically — advising tools, admissions-adjacent systems, tutoring/writing assistants, disability accommodation processes (echoing your Task 3 Scenario 4) — I'd prioritize:
+
+Fair, with harmful bias managed. Given everything from Weeks 4 and this session's reference-letter and medical-diagnosis audits, this is non-negotiable for any system that touches student evaluation, recommendation, or resource allocation. NIST's three-part bias taxonomy (systemic, computational/statistical, human-cognitive) gives you a more precise diagnostic vocabulary than "bias" as an undifferentiated concept — useful for identifying where in a specific student-facing system a problem originates.
+
+Accountable and transparent. Students interacting with an AI-powered advising tool or writing feedback system have a direct stake in knowing whether they're receiving human or AI-generated guidance, and in having a path to contest or appeal an output that affected them — directly connecting to your Task 3 disclosure-reasoning framework and the Resnik & Hosseini mandatory-disclosure tier.
+
+Privacy-enhanced. Students are a uniquely protected population under FERPA, and — as your Task 3 Scenario 4 (accommodation letters) demonstrated — the stakes of a data-classification failure in an educational context are immediate and legally consequential, not hypothetical.
+
+I'd rank explainable and interpretable just below these three — genuinely important, but somewhat less urgent for most current university use cases than the three above, since most student-facing AI tools today are assistive (drafting, summarizing) rather than making autonomous, high-stakes decisions about students where an explanation of why a specific decision was reached becomes legally or ethically essential.
 
