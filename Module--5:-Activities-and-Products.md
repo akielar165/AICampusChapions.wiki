@@ -91,4 +91,32 @@ Overall: 25/30
  
 ### Synthesis (150 words)
 University of Minnesota's governance is the strongest of the three peer institutions reviewed this term, driven by two distinctive features: genuine shared-governance co-authorship (the Senate Educational Policy Committee), and the most explicit, specific student-data protections seen anywhere in this evaluation — particularly the written-consent-plus-anonymization requirement before instructor use of student work, and the candid acknowledgment that AI detection tools are unreliable and should never be a sole basis for an academic integrity finding. This last point directly answers a gap flagged in every institution evaluated so far. UMN's clarity score also benefits from an unusually generous set of ready-to-use, legally-grounded syllabus templates rather than abstract guidance alone. 
-Its one clear weakness mirrors every institution in this set: no stated review date. 
+
+Its one clear weakness mirrors every institution in this set: no stated policy review date. 
+
+## Policy Evaluation — University of Michigan (Consolidated)
+Evidence base: "Course Policies & Syllabi Statements" (genai.umich.edu); "Artificial Intelligence and U-M Data" (safecomputing.umich.edu)
+
+Dimension 1 — SCOPE (1–5): 4 Justification: Explicitly covers students and instructors on the teaching side, and faculty, staff, and Michigan Medicine workforce members specifically on the data-governance side — contractor/vendor coverage is addressed only indirectly through the disclosed absence of any formal AI vendor contract, rather than a named policy category.
+
+Dimension 2 — CLARITY (1–5): 5 Justification: The most example-rich document of any institution reviewed — eight full sample syllabus statements, each explicitly labeled with domain, permission level, consequence, and source, spanning use-encouraged, conditional, and use-forbidden categories; the data page draws an unambiguous default line (third-party tools limited to LOW-sensitivity data only) with a clearly named set of exceptions (U-M GPT, U-M Maizey, U-M GPT Toolkit, Google Gemini and NotebookLM cleared for Moderate/FERPA data).
+
+Dimension 3 — ENFORCEMENT (1–5): 3 Justification: Real consequences are stated within individual example policies (failing grade, zero on assignment, referral for investigation), but enforcement is explicitly and structurally decentralized — instructors are told to "align their course policies with their college's academic misconduct policies," meaning there is no single named central office to contact, unlike UMN's Office of Community Standards or UT Austin's Information Security Office.
+
+Dimension 4 — STUDENT PROTECTIONS (1–5): 4 Justification: Contains the bluntest statement of any institution reviewed against unreliable AI-detection tools — U-M "does not currently support the use of surveillance and plagiarism detection tools as they cannot be reliably counted upon" — a strong, concrete safeguard against false-accusation risk; however, unlike UMN, there is no explicit requirement that instructors obtain student consent or anonymize student work before uploading it to an AI tool themselves.
+
+Dimension 5 — FACULTY/STAFF RIGHTS (1–5): 5 Justification: Among the strongest and most explicit academic-freedom statements reviewed — instructors are directly named as "disciplinary experts responsible for what is taught, appropriate pedagogies, and assessment methodologies," with GenAI treated as one more variable within that existing authority rather than a new constraint on it, reinforced by genuine range across the eight example policies rather than a single institutional default.
+
+Dimension 6 — UPDATE CADENCE (1–5): 2 Justification: The teaching page states course policies "need to be provisional and subject to change" given how rapidly GenAI evolves, but this instructs individual instructors to build flexibility into their own syllabi rather than committing the institution itself to a stated review date; no dated revision-history table is visible on either page, similar to UMN's gap.
+
+Overall: 23/30
+ 
+### Synthesis (150 words)
+University of Michigan's governance is defined by a clear philosophical choice: maximal instructor and college-level autonomy over maximal central control. This produces the richest syllabus-example library of any institution reviewed and the strongest explicit academic-freedom language, but it comes at a direct cost to Dimension 3 — enforcement is real but deliberately fragmented across schools and colleges rather than centralized, meaning a student's actual experience of consequences and process depends heavily on which college they're in. 
+
+UMich's rejection of AI-detection tools is unusually direct and protective, on par with UMN's. The tie between decentralization and every other dimension is worth naming explicitly: the same design choice that makes Dimension 5 (faculty rights) this strong is structurally what caps Dimension 3 (enforcement) below UMN and UT Austin. Update cadence remains unaddressed at the institutional level here too — now five documents into this evaluation, that gap has not broken even once across four different universities.
+
+
+_Comparison: UT Austin, UMN, and UMich all show that policy sophistication is achievable through genuinely different philosophies (centralized vs. decentralized enforcement). The update-cadence finding is arguably the single most actionable line in the whole comparison. The reviewed institutions do not commit clearly to the specific date to review of the policy._
+
+
