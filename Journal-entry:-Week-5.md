@@ -75,9 +75,10 @@ The current evidence is fairly strong that "voluntary" is becoming a technical f
 
 **Certification and audit ecosystem pressure.** The RMF's crosswalk to ISO/IEC 42001 means institutions building toward that certification are simultaneously building RMF alignment, and this is increasingly treated as a procurement or insurance underwriting expectation — an institution without a documented AI risk process may face higher liability insurance costs or lose eligibility for certain partnerships regardless of any explicit legal requirement.
 
-For a research university specifically, the most binding of these is probably grant compliance and litigation-defense value — not because a law requires RMF adoption, but because federal funders and state courts are increasingly treating it as the reference standard for "did this institution act reasonably," which functions as a de facto mandate even in the complete absence of a formal one.
+For a research university specifically, the most binding of these is probably grant compliance and litigation-defense value — not because a law requires RMF a## doption, but because federal funders and state courts are increasingly treating it as the reference standard for "did this institution act reasonably," which functions as a de facto mandate even in the complete absence of a formal one.
 
 **Q4: NIST's Risk Definition vs. UArizona's Current Framing**
+
 NIST's definition, precisely: risk as probability × magnitude of consequence, spanning positive and negative impacts, assessed across seven distinct trustworthiness dimensions, with an explicit three-part bias taxonomy and formal impact-characterization step for "individuals, groups, communities, organizations, and society."
 
 How UArizona's current guidance compares, based on the three pages reviewed for Task 3: the institution's risk framing is almost entirely organized around **data classification and compliance risk** — the AI Tools & Data Use Guide's decision table is essentially a MAP-and-MEASURE exercise for exactly one trustworthiness dimension (privacy/security), applied with real rigor. The Generative AI in Research page adds accountability framing (researcher responsibility, funder disclosure requirements) reasonably well.
