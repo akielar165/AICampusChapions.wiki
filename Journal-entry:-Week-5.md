@@ -92,6 +92,8 @@ Summary: UArizona's current guidance is strong on the compliance/data-governance
 *****
 # Week 5 — NIST AI Risk Management Framework (AI RMF 1.0, 2023)
 
+### **Terminology**
+
 | Term | Definition | Source |
 |---|---|---|
 | **AI RMF Core Functions (GOVERN, MAP, MEASURE, MANAGE)** | The four organizing activities of the framework's operational core. GOVERN is cross-cutting — it establishes organizational policy, accountability structures, and culture, and is meant to infuse the other three functions rather than operate alongside them. MAP establishes context for a specific AI system before any measurement occurs — intended use, foreseeable misuse, affected populations. MEASURE runs quantitative and qualitative testing, evaluation, verification, and validation (TEVV) against the trustworthiness properties. MANAGE allocates resources to the risks MAP and MEASURE identified — prioritizing, responding, monitoring post-deployment, and decommissioning. Most organizations implement GOVERN first, then proceed iteratively through MAP, MEASURE, and MANAGE rather than treating them as a strict linear sequence. | NIST AI 100-1 (2023) |
@@ -162,7 +164,7 @@ The honest institutional test for whether oversight is meaningful rather than fo
 
 # Week 5 — UNESCO Recommendation on the Ethics of Artificial Intelligence (2021)
 
-**Terminology**
+### **Terminology**
 | Term | Definition | Source |
 |---|---|---|
 | **Multi-stakeholder Governance** | An approach to AI policy-making that requires the formal involvement of parties beyond government and industry alone — explicitly including civil society, marginalized communities, and young people — in shaping how AI is governed, not merely in commenting on decisions made elsewhere. UNESCO elevates this to a standalone principle rather than treating it as an internal organizational process, distinguishing it from NIST's GOVERN function, which addresses primarily *internal* organizational governance structures rather than external, multi-party participation in policy formation itself. For a university, this implies AI governance bodies should include representation from affected communities (students, including international and disability-services populations) rather than being composed solely of administrators, IT staff, and faculty. | UNESCO (2021) |
