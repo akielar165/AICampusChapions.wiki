@@ -7,7 +7,7 @@ University of Minnesota
 
 University of Michigan
 
-# AI Policy Evaluation — Four-Institution Comparison
+# Task1: AI Policy Evaluation — Four-Institution Comparison
 
 Six-dimension rubric scores (1–5 scale) for University of Arizona, UT Austin, University of Minnesota, and University of Michigan. Full justifications for each score are documented in the individual institutional evaluations; this table consolidates for side-by-side comparison.
 
