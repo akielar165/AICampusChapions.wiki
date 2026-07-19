@@ -162,6 +162,7 @@ The honest institutional test for whether oversight is meaningful rather than fo
 
 # Week 5 — UNESCO Recommendation on the Ethics of Artificial Intelligence (2021)
 
+**Terminology**
 | Term | Definition | Source |
 |---|---|---|
 | **Multi-stakeholder Governance** | An approach to AI policy-making that requires the formal involvement of parties beyond government and industry alone — explicitly including civil society, marginalized communities, and young people — in shaping how AI is governed, not merely in commenting on decisions made elsewhere. UNESCO elevates this to a standalone principle rather than treating it as an internal organizational process, distinguishing it from NIST's GOVERN function, which addresses primarily *internal* organizational governance structures rather than external, multi-party participation in policy formation itself. For a university, this implies AI governance bodies should include representation from affected communities (students, including international and disability-services populations) rather than being composed solely of administrators, IT staff, and faculty. | UNESCO (2021) |
