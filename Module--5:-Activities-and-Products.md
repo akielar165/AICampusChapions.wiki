@@ -51,11 +51,22 @@ University of Arizona's AI governance is best understood as three independently 
 
 ## Policy Evaluation — University of Texas at Austin (Consolidated)
 Evidence base: CTL/FISD Generative AI Syllabus Statements page; Information Security Office "Acceptable Use of Generative AI Tools" page
+
 Dimension 1 — SCOPE (1–5): 4 Justification: Explicitly covers students (via the Acceptable Use Policy for Students and syllabus-statement guidance), faculty/instructors (classroom discretion), employees (a separate Acceptable Use Policy for University Employees is directly linked), and vendors/third parties (an explicit requirement to comply with IRUSP Standard 22 for vendor and third-party controls) — the only gap is that contractor coverage is implied through the vendor clause rather than named directly.
+
+
 Dimension 2 — CLARITY (1–5): 4 Justification: The Information Security Office page gives an unambiguous allowable/prohibited structure tied directly to UT's own data classification standard (Public/Published vs. Controlled/Confidential), naming specific prohibited tools by category (free/non-UT-managed ChatGPT and Copilot); the teaching page is intentionally a menu of example statements rather than one mandated policy, which costs it some precision at the classroom level, similar to UArizona's optional model.
+
+
 Dimension 3 — ENFORCEMENT (1–5): 4 Justification: A named responsible office and direct contact (security@utexas.edu, Information Security Office) is stated explicitly, a site-wide "Report Violation" mechanism exists, and — notably — Texas state law requires UT's CISO to review any AI tool used for "Heightened Scrutiny" consequential decisions before procurement, development, deployment, or use, which is real, proactive, pre-deployment enforcement infrastructure, not just after-the-fact violation reporting.
+
+
 Dimension 4 — STUDENT PROTECTIONS (1–5): 4 Justification: Contains the strongest, most specific student protection of any document reviewed this term — Texas state law explicitly prohibits AI from autonomously making or being a controlling factor in consequential decisions (grading, admissions, dismissal, academic integrity, financial aid, student conduct) without meaningful human review; FERPA-protected student records are explicitly barred from unauthorized tools; AI detection software itself is listed under prohibited/unauthorized use, an implicit but real protection against false-accusation risk that neither UArizona document addresses at all.
+
+
 Dimension 5 — FACULTY/STAFF RIGHTS (1–5): 4 Justification: Classroom AI discretion is explicitly preserved ("instructors have the discretion to explore them in the classroom"), reinforced with a real-world faculty-authored example policy (the AET 324J AI Literacy Policy) rather than only abstract guidance, and staff are separately covered under their own Acceptable Use Policy — broader than UArizona's instructor-only academic freedom protection.
+
+
 Dimension 6 — UPDATE CADENCE (1–5): 3 Justification: Neither page states a forward-looking review date, so it doesn't fully satisfy the rubric's literal requirement — but the security page's own revision history table shows five substantive updates between July 2023 and April 2026, including one just three months before this evaluation, demonstrating de facto rapid responsiveness even without a formally stated cadence; scored above UArizona's flat 1 for actual demonstrated behavior, but not a 5, since nothing commits UT to continuing that cadence going forward.
 Overall: 23/30
  
