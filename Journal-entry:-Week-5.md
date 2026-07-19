@@ -122,7 +122,7 @@ Ten principles translate those values into more operational guidance, including 
 
 Eleven policy action areas are the "how" — concrete domains where governments are meant to translate values and principles into actual policy: data governance, environment and ecosystems, gender, education and research, health and social well-being, economy and labor, culture, and several others.
 
-## Q1: Authority Relative to the EU AI Act and NIST AI RMF
+## **Q1: Authority Relative to the EU AI Act and NIST AI RMF**
 This is a genuinely interesting three-way comparison because each instrument derives its authority from a completely different source.
 
 The EU AI Act derives authority from law — it's binding on EU member states, enforceable with real penalties (fines up to 6-7% of global turnover for the most serious violations), and has direct legal consequence for any organization operating in or serving the EU market, regardless of where that organization is headquartered.
@@ -134,7 +134,7 @@ UNESCO's Recommendation derives authority from something different still: unanim
 
 The practical hierarchy for an institution like a US research university: the EU AI Act binds you only if you have EU touchpoints (EU students, EU data, EU partnerships) — genuinely possible for a research university with international students and collaborations. NIST functions as the default US operational standard and increasingly the litigation-defense baseline. UNESCO functions as the values-level reference point — the document you'd point to when justifying why a policy exists, even though it's the document with the least direct enforcement teeth of the three.
 
-## Q2: How Rights-Based Framing Changes the Governance Questions for Student Advising AI
+## **Q2: How Rights-Based Framing Changes the Governance Questions for Student Advising AI**
 
 This is where the two frameworks produce genuinely different institutional behavior, not just different vocabulary.
 A NIST-framed governance process asks: what's the accuracy of this advising tool, what are its failure rates across different measurement conditions, has it been tested (MEASURE), and what's our risk-tolerance-informed response if it fails (MANAGE)? These are good, necessary questions — but they're fundamentally about system performance and organizational risk exposure.
@@ -144,7 +144,7 @@ A UNESCO-framed governance process asks a different first question entirely: doe
 The privacy-as-precondition point from above matters concretely here too: a student advising system that's highly accurate but requires aggregating sensitive academic, financial, and personal data in ways students can't see or control isn't just a privacy risk to be traded off against accuracy under UNESCO's framing — it's a threat to the student's capacity to exercise autonomy over their own educational decisions, which is closer to the actual harm UNESCO is trying to prevent.
 
 
-## Q3: What Each Covers That the Other Doesn't — Cross-Reference to the Comparison Table
+## **Q3: What Each Covers That the Other Doesn't — Cross-Reference to the Comparison Table**
 This is answered in full detail in the comparison table from your last request, so briefly: UNESCO covers, and NIST does not, human oversight as a first-tier principle, awareness/literacy as a distinct obligation, sustainability elevated to a foundational value, a categorical prohibition on social scoring and mass surveillance, data ownership/deletion rights, a funded gender equity policy area, and the position that AI can never hold legal personality. NIST covers, and UNESCO treats only implicitly or not at all, "Valid and Reliable" as a standalone technical property (basic accuracy and robustness), the three-part bias taxonomy for diagnostic use, and — most importantly — the actual operational process (GOVERN/MAP/MEASURE/MANAGE) for implementing any of these values inside a specific organization. UNESCO tells you what matters; NIST tells you how to actually check whether a specific system honors it.
  
 ## Q4: What "Meaningful" Human Oversight Requires — Not Just Formal Oversight
