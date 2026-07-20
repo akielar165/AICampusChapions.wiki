@@ -120,3 +120,31 @@ UMich's rejection of AI-detection tools is unusually direct and protective, on p
 _Comparison: UT Austin, UMN, and UMich all show that policy sophistication is achievable through genuinely different philosophies (centralized vs. decentralized enforcement). The update-cadence finding is arguably the single most actionable line in the whole comparison. The reviewed institutions do not commit clearly to the specific date to review of the policy._
 
 
+-----------
+
+
+## Task 2: Regulatory Framework Principle Application
+I am Associate Professor at the University of Arizona. The example applicable scenarios in my role are for teaching undergraduate neurobiology course and treatment research including patients with aphasia. 
+
+## Task 2 — Regulatory Framework Principle Application
+
+**Institutional context:** Associate Professor, University of Arizona — undergraduate neurobiology teaching and clinical aphasia research
+
+| Document | Principle/Provision | Quote (≤30 words) | Institutional Scenario | Operational Implication for My Role |
+|---|---|---|---|---|
+| **NIST AI RMF** | GOVERN 3.1 — diverse, demographically and disciplinarily diverse team informing AI risk decisions | "...decision-making throughout the AI lifecycle...informed by a diverse team..." | The Department of Speech, Language, and Hearing Sciences is evaluating an AI-powered transcription tool for analyzing recorded aphasia treatment sessions, and the current vendor-review committee consists only of the PI and one IT staff member. | I would insist the review committee include at least one clinician with direct patient contact and, where feasible, a patient or caregiver representative, before finalizing vendor selection — not proceed with a two-person, non-clinical committee. |
+| **NIST AI RMF** | MAP function — characterizing impacts on individuals, groups, and communities before deployment | "...map context to inform...decisions about design, development, or deployment" | A colleague proposes using an AI transcription tool to convert recorded aphasia sessions to text for research analysis, without first checking whether transcription accuracy holds up for severe non-fluent aphasia versus milder presentations. | I would require a documented pilot specifically on non-fluent, severely impaired speech samples before approving the tool study-wide, rather than assuming accuracy is uniform across the full severity spectrum represented in our patient population. |
+| **NIST AI RMF** | MEASURE 2.11 — fairness and bias evaluated and documented as a distinct, explicit subcategory | "...evaluate...for harmful bias" | An AI writing-feedback tool is being piloted in my undergraduate neurobiology course for automated lab-report feedback, and the vendor has supplied only one aggregate accuracy figure, with no subgroup breakdown. | I would decline to adopt the tool for feedback affecting grades until I can independently test whether feedback quality differs for non-native English speakers, a substantial share of my undergraduate enrollment. |
+| **UNESCO Recommendation** | Right to Privacy and Data Protection — privacy as a precondition for trust, not a tradeable variable | "right to privacy...essential for...trust" *(paraphrase of surrounding text)* | Students in my neurobiology course are encouraged to use an AI tutoring chatbot for exam prep; the chatbot logs and retains all queries, including ones revealing specific knowledge gaps or disclosed learning difficulties. | I would review the tool's data-retention policy before endorsing it in my syllabus, and only recommend it if query data is not retained beyond the session or reused for any purpose beyond immediate tutoring. |
+| **UNESCO Recommendation** | Transparency and Explainability — students' right to know when and why AI has affected them | *Paraphrase: individuals should be informed when a decision affecting them was made using AI, and given an accessible explanation* | The university is piloting an AI-assisted early-alert system flagging at-risk students from LMS engagement data, including students in my neurobiology course, with no current notice to students about being flagged. | As a program committee member, I would push for any flagged student to be told explicitly that an algorithm contributed to the flag, with a specific human-readable explanation of the triggering factors, before it enters our advising workflow. |
+| **UNESCO Recommendation** | Multi-stakeholder and Adaptive Governance — involvement of affected communities in AI policy formation, not leadership alone | *Paraphrase: AI governance should involve civil society and affected communities in shaping policy, not only those who deploy the technology* | My department is drafting an AI use policy covering both coursework and clinical aphasia research; the drafting committee currently includes only department leadership and one faculty member. | I would propose adding a graduate student researcher and consulting our patient/caregiver advisory input before finalizing the policy, rather than letting it remain a leadership-only document given how directly it affects our research participants. For coursework faculty at different levels should be included in the decision making and student representatives. |
+
+---
+
+**Which framework is more immediately actionable?**
+
+NIST is more immediately actionable for my day-to-day operational role, because MAP and GOVERN translate directly into concrete decisions I can make about a specific tool, vendor, or committee composition in my lab or classroom this semester. UNESCO is more foundational than operational — it tells me what I should insist on and refuse to compromise (student privacy as a right, not a variable; genuine stakeholder voice, not token consultation), but it operates one level of abstraction above a single tool-adoption decision. In practice, NIST answers "what do I check before I approve this AI tool," while UNESCO answers "what should I be unwilling to approve even if NIST's process says the risk is technically manageable" — meaning the two are complementary rather than competing, but NIST is the one I'd reach for first in an actual weekly decision.
+
+
+
+
