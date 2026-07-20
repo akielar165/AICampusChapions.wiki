@@ -22,7 +22,8 @@ Reading 2: Navigating the Jagged Technological Frontier (Dell'Acqua et al., 2023
 
 _Dell'Acqua, F., McFowland III, E., Mollick, E. R., Lifshitz-Assaf, H., Kellogg, K., Rajendran, S., ... & Lakhani, K. R. (2023). Navigating the jagged technological frontier: Field experimental evidence of the effects of AI on knowledge worker productivity and quality. Harvard business school technology & operations mgt. Unit working paper, (24-013)._
 
-![alt](https://github.com/akielar165/AICampusChapions/blob/main/images2/Navigating_the_Jagged_AI_Frontier.png)
+<img width="900" height="800" alt="AI_Impacts_in_Knowledge_Work" src="https://github.com/user-attachments/assets/c5f5fd5b-edc2-45ea-8fae-e43583196b97" />
+
 
 | Term | Definition | Source |
 |---|---|---|
