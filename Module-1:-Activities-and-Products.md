@@ -1,7 +1,8 @@
 # **Module 1: Aneta Kielar Summer 2026**
 S2026: Module 1 Activities Template
 
-![alt](https://github.com/akielar165/AICampusChapions/blob/main/images2/Week1_AI_Foundations_Student_Revision_Guide.png)
+<img width="900" height="800" alt="Week1_AI_Foundations_Student_Revision_Guide" src="https://github.com/user-attachments/assets/ccbc2192-e462-44d5-bb84-3f500deabfc3" />
+
 
 **Notes from Reading 1** Bommasani et al. 
 Guided reading questions (annotate answers as you go):
