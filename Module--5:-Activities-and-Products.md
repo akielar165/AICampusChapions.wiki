@@ -146,5 +146,23 @@ I am Associate Professor at the University of Arizona. The example applicable sc
 NIST is more immediately actionable for my day-to-day operational role, because MAP and GOVERN translate directly into concrete decisions I can make about a specific tool, vendor, or committee composition in my lab or classroom this semester. UNESCO is more foundational than operational — it tells me what I should insist on and refuse to compromise (student privacy as a right, not a variable; genuine stakeholder voice, not token consultation), but it operates one level of abstraction above a single tool-adoption decision. In practice, NIST answers "what do I check before I approve this AI tool," while UNESCO answers "what should I be unwilling to approve even if NIST's process says the risk is technically manageable" — meaning the two are complementary rather than competing, but NIST is the one I'd reach for first in an actual weekly decision.
 
 
+----------
 
+
+
+## Task 3 — AI Policy Position Paper
+
+**Policy question:** Should universities require mandatory disclosure of ALL AI use that substantively shaped a student assignment's content or argument?
+
+**Position:** Universities should require students to disclose and cite any AI use that substantially shaped an assignment's content or argument, enforced through existing academic integrity procedures with graduated consequences that distinguish disclosure failures from honest, disclosed use.
+
+**Evidence 1 — Noy & Zhang (2023):** Nearly all participants given AI access pasted the task prompt into ChatGPT and submitted its output with minimal editing — substitution, not augmentation. Applied to coursework, undisclosed AI use routinely produces submissions that are largely AI-authored rather than student-revised, undermining the basic premise grading depends on.
+
+**Evidence 2 — Bender et al. (2021):** AI-generated text is coherent without comprehension — fluency the reader supplies meaning to, not evidence the system understood anything. A grade certifies a student's own understanding; without disclosure, an instructor cannot distinguish demonstrated comprehension from fluent text the student never had to comprehend.
+
+**Strongest counterargument:** Strict enforcement may penalize students with disabilities or non-native English speakers relying on AI for legitimate accommodation, and may discourage creative, exploratory use of AI as a genuine thinking tool.
+
+**Rebuttal:** This conflates disclosure with prohibition. A disclosure requirement restricts nothing about how much AI a student may use — only whether they are transparent about it. Disclosed AI-assisted work can be evaluated fairly against accommodation plans, while a no-disclosure norm leaves accommodated students indistinguishable from students concealing use for advantage. Transparency protects legitimate use; only concealment is penalized.
+
+**Closing:** Disclosure, not restriction, is the correct policy lever: it preserves accommodation and creative exploration while ensuring grades continue to certify what they claim to certify — the student's own understanding.
 
