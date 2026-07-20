@@ -35,6 +35,7 @@ _Dell'Acqua, F., McFowland III, E., Mollick, E. R., Lifshitz-Assaf, H., Kellogg,
 | **Outside-Frontier Task** | A task that falls outside AI's current capability boundary — where AI assistance reliably degrades performance relative to working without AI. Outside-frontier tasks typically require integrating context-specific information the model cannot access, making judgments about specific people or situations, reasoning about subtle qualitative signals in combination with quantitative data, or exercising professional judgment that depends on information not present in the prompt. | Dell'Acqua et al. (2023) |
 
 
+<img width="900" height="650" alt="Navigating_the_Jagged_AI_Frontier copy" src="https://github.com/user-attachments/assets/41bfdb26-0fb2-4f71-9506-e4bde57f08ed" />
 
 
 ## **Self-Paced Tasks**
