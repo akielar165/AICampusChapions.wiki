@@ -1,6 +1,6 @@
 # Week 5 AI Governance
 
-<img width="2752" height="1536" alt="Week5_Trustworthy_AI_Risk_Management_Blueprint" src="https://github.com/user-attachments/assets/4828c9f2-da82-4e1d-8e27-d5f8d99391ae" />
+<img width="1000" height="800" alt="Week5_Trustworthy_AI_Risk_Management_Blueprint" src="https://github.com/user-attachments/assets/4828c9f2-da82-4e1d-8e27-d5f8d99391ae" />
 
 
 I evaluated 3 institutions in comparison to the University of Arizona AI polices. 
