@@ -1,10 +1,11 @@
-# **Module 1: Aneta Kielar Summer 2026**
-S2026: Module 1 Activities Template
+# # **Module 1: Aneta Kielar Summer 2026**
+
+Summer 2026: Module 1 Activities Template
 
 <img width="900" height="800" alt="Week1_AI_Foundations_Student_Revision_Guide" src="https://github.com/user-attachments/assets/ccbc2192-e462-44d5-bb84-3f500deabfc3" />
 
 
-**Notes from Reading 1** Bommasani et al. 
+## **Notes from Reading 1** Bommasani et al. 
 Guided reading questions (annotate answers as you go):
 
 Q1: How do Bommasani et al. define a 'foundation model'? What two properties (training approach + adaptation range) are central to the definition?
@@ -29,7 +30,7 @@ Answer:
 
 
 
-**Key terms -- write your own definition after reading:**
+## **Key terms -- write your own definition after reading:**
 Term	Your definition (in your own words)
 
 **Foundational model: ** Model trained on a very large amount of data on which other models are trained or fine-tuned to perform specific tasks.  A small number of enormously powerful foundation models now dominate — OpenAI's GPT series, Anthropic's Claude, Google's Gemini, and Meta's Llama. Most commercial AI products are built on top of these or closely related architectures. So in that sense, the homogenization concern has intensified. Generally, not trained to perform a  specific task but  trained on variety of data to recognize patters. 
@@ -65,7 +66,7 @@ Homogenization:	The idea that many models are based on just few pre-trained foun
 
 Homogenization refers to the trend where a small number of foundation models serve as the base for a very large number of AI applications. Rather than each application being built from scratch with its own distinct architecture and training, almost everything is now adapted from one of a handful of shared foundations.
 
-**Notes from Reading 2:** : [Stanford HAI AI Index 2025](https://hai.stanford.edu/assets/files/hai_ai_index_report_2025.pdf) — Executive Summary
+## **Notes from Reading 2:** : [Stanford HAI AI Index 2025](https://hai.stanford.edu/assets/files/hai_ai_index_report_2025.pdf) — Executive Summary
 
 •The headline technical trends: where has AI performance improved most dramatically in the past year?
 
@@ -91,15 +92,13 @@ For the colleague focused on cost and accessibility: The inference cost for a sy
 
 For the colleague in higher education specifically: Less experienced employees can achieve results that previously required expert knowledge — referred to as "skill augmentation." AI also automates routine tasks so that skilled workers can concentrate on higher-value activities. In a university context, this maps directly to student support, research assistance, and administrative efficiency
 
-**Guided reading questions (annotate answers as you go):**
+## **Guided reading questions (annotate answers as you go):**
 
 •Q1: What benchmark domains show the largest AI performance gains in the most recent reporting year?
 
 The single most dramatic gain is in software engineering and coding: 
 
-On SWE-bench — a benchmark that tests AI systems on real-world software engineering problems — AI systems could solve just 4.4% of    
-problems in 2023. That figure jumped to 71.7% in 2024. That is a 16-fold improvement in a single year in a concrete, professionally    
-relevant task. 
+On SWE-bench — a benchmark that tests AI systems on real-world software engineering problems — AI systems could solve just 4.4% of problems in 2023. That figure jumped to 71.7% in 2024. That is a 16-fold improvement in a single year in a concrete, professionally relevant task. 
 
 Graduate-level reasoning is the second area of dramatic gain:
 
@@ -143,7 +142,7 @@ While enterprise adoption of AI has grown rapidly, with nearly 80% of organizati
 governance has not kept up. The 2025 Index reveals a widening gap between what AI can do and how prepared we are to manage it.
 
 
-Term	Your definition (in your own words)
+## Terminology: 
 
 Benchmark:	
 A benchmark is a standardized test used to measure AI system performance on a specific type of task, so that different models can be compared objectively on the same scale.Concrete examples from the report: SWE-bench (real-world coding problems), GPQA (graduate-level science questions), MMLU (multitask language understanding), FrontierMath (advanced mathematics), PlanBench (logical planning)
@@ -165,7 +164,7 @@ At the population level, adoption varies dramatically by country and demographic
 Compute scaling:
 Compute scaling refers to the practice of training AI models using progressively larger amounts of computational resources — more processing power, more memory, more energy, running for longer periods — and the observation that doing so tends to produce more capable models.
 
-**Notes from Task 3: Structured LLM Exploration**
+## **Notes from Task 3: Structured LLM Exploration**
 — Five-Prompt Protocol [45 min]
 Step-by-step instructions:
 
@@ -184,7 +183,7 @@ Step-by-step instructions:
 
 
 
-**Five-Prompt Exploration Log:** Attached as a pdf file. 
+## **Five-Prompt Exploration Log:** Attached as a pdf file. 
 
 
 [Click here to view the LLM Exploration Table (PDF)](https://github.com/akielar165/AICampusChapions/blob/main/docs/Week%201-LLM-exploration-prompts.pdf)
