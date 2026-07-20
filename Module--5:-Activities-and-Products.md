@@ -166,3 +166,53 @@ NIST is more immediately actionable for my day-to-day operational role, because 
 
 **Closing:** Disclosure, not restriction, is the correct policy lever: it preserves accommodation and creative exploration while ensuring grades continue to certify what they claim to certify — the student's own understanding.
 
+
+
+---------
+
+## ## Task 4: Unit-Level AI Acceptable Use Guideline Draft 
+
+Unit AI Acceptable Use Guideline — SLHS 362: Neurobiology of Communication
+UNIT/COURSE/TEAM NAME: SLHS 362 — Neurobiology of Communication EFFECTIVE DATE: August 2026
+ 
+Purpose
+SLHS 362 covers brain structure and function as they relate to speech, language, and hearing, and is a Tier II writing-intensive course. Students benefit from AI tools for organizing and reviewing dense neuroanatomical material, but the course's core writing assessment — a structured APA-style summary of a single assigned research article — is designed to demonstrate each student's own comprehension of scientific methodology and findings. This guideline distinguishes legitimate support from substitution of that comprehension.
+ 
+Scope
+Undergraduate students enrolled in SLHS 362, covering all graded work: Tests 1–3, the Final Exam, the ten D2L quizzes, the three D2L discussions, the Neuroanatomy Portfolio, and both the first draft and revised APA summary of Turkeltaub et al. (2012).
+Tests 1–3 and the Final Exam are closed-book, in-person, proctored assessments; no AI tool use of any kind is permitted during these exams, consistent with the syllabus's existing prohibition on phone, texting, and messaging use during testing.
+ 
+Key Definitions
+AI-generated content: Any summary, explanation, or written passage produced substantially or entirely by an AI tool — including a summary of the assigned article's methods, results, or conclusions — with minimal student modification.
+AI-assisted content: Support that leaves the student's own reading, comprehension, and written summary of the article intact — such as formatting help, grammar/style correction of the student's own draft, or clarification of unfamiliar terminology encountered while reading.
+Approved AI tool (for this unit): General-purpose AI tools (e.g., Claude, ChatGPT, NotebookLM) for the specific supporting uses listed below; no AI tool is approved as a substitute for reading and summarizing the assigned article in the student's own words.
+ 
+Permitted Uses
+1.	Using AI to clarify unfamiliar terminology or concepts encountered while reading the Turkeltaub et al. article (e.g., "what is tDCS," "what does 'reading efficiency' mean as an outcome measure") — rationale: supports comprehension of the source material itself, which is the point of the assignment.
+2.	Using AI to check APA formatting mechanics — title page layout, reference list formatting, in-text citation style — rationale: formatting is a mechanical skill separate from the comprehension the assignment assesses.
+3.	Using AI for grammar and sentence-level style editing on a summary the student has already written in their own words — rationale: consistent with the kind of feedback the Think Tank Writing Center already provides and is explicitly permitted to give.
+4.	Using NotebookLM or similar tools to build personal study aids (flashcards, terminology tables) from lecture slides and textbook readings for test preparation — rationale: supports learning for Tests 1–3 and the Final, unconnected to graded summary content.
+ 
+Restricted Uses
+1.	Using AI to generate any part of the Introduction, Methods, Results, or Discussion/Conclusions sections of the paper summary from the article (or from a prompt describing the article) — risk category: authorship/originality — this defeats the assignment's core purpose of demonstrating the student's own comprehension.
+2.	Using AI to summarize or describe the Turkeltaub et al. findings without the student having read the actual article — risk category: accuracy/hallucination — because the article is a well-established, publicly indexed paper, an AI tool may generate a plausible-sounding summary from general pattern knowledge that is subtly wrong on specific methods, sample size, or results, and a student who hasn't read the source has no way to catch this.
+3.	Using AI in place of consulting the TA, preceptors, or Writing Center for developing understanding of the article or improving the draft — risk category: substitution of designated support — these resources are structured specifically to develop the student's own analytical and writing skill, which an AI-generated draft bypasses entirely.
+4.	Uploading the assigned article, other students' papers, or instructor feedback/comments into any AI tool — risk category: data/intellectual property — protects copyrighted published material and the confidentiality of peer and instructor feedback.
+ 
+AI Accuracy and Student Responsibility
+AI tools can produce fluent, confident-sounding output that is nonetheless factually incorrect, outdated, or fabricated — including invented citations, incorrect statistics, or plausible-sounding but wrong descriptions of research findings. This is a well-documented property of how these tools generate text, not an occasional glitch.
+Students are responsible for the accuracy of all content they submit, regardless of its source. Using an AI tool does not transfer that responsibility to the tool. If an AI tool produces an inaccurate answer, incorrect terminology, or an incorrect description of the Turkeltaub et al. article's methods or findings, and a student submits that content, the student — not the AI — is accountable for the error.
+
+"The AI produced this answer" is not a valid basis for a grade dispute. A request for regrading on the basis that AI-generated or AI-assisted content should be marked correct despite being factually wrong will not be accepted, consistent with the course's existing Dispute of Grade policy, which allows regrading only for the instructor's own mathematical or grading errors — not for content the student is responsible for verifying before submission.
+ 
+Disclosure Requirements
+Any use of AI in preparing the first draft or revised APA summary — even permitted uses like terminology clarification or grammar editing — must be disclosed in a brief statement on the final page of the submission (not counted toward the 2-page content limit), noting which tool was used and for which specific purpose. Students should identify the purpose using these categories: editing/grammar review, terminology clarification, or (if applicable, and subject to the Restricted Uses above) summarizing the original article.
+
+Disclosure is worth 2 points of the paper's total grade (drawn from the existing 40-point first-draft and 80-point revised-draft totals), to help students build a consistent habit of AI-use transparency rather than treating it as an afterthought. A student who used no AI tools receives full disclosure credit by stating so explicitly ("No AI tools were used in preparing this submission"). Credit is awarded for complete, specific disclosure — not for whether AI was used at all; a paper disclosing permitted AI use and a paper disclosing no AI use are equally eligible for full disclosure credit. A paper with undisclosed AI use discovered after submission is treated as a Code of Academic Integrity matter, not merely a 2-point deduction.
+No disclosure is required for AI used only as a personal study aid for tests/quizzes, since this doesn't touch graded submission content.
+ 
+REVIEW DATE: June 2027 OWNER OF THIS GUIDELINE: Course instructor
+ 
+Compiled for the AI Campus Champions program, Task 4 — SLHS 362 Unit AI Acceptable Use Guideline.
+
+
