@@ -13,6 +13,9 @@ I am participating in AI Champions workshop because I am interested in learning 
 
 Here you will find all my learning experiences from the [Summer 2026 program](https://github.com/UA-AI2S/AI-Champions/wiki).
 
+--------
+
+
 ### Module 1: AI Foundations
 
 [**Module 1 learning materials**](https://github.com/UA-AI2S/AI-Champions/wiki/Module-1:-AI-Foundations)
@@ -22,6 +25,9 @@ Here you will find all my learning experiences from the [Summer 2026 program](ht
 * [Concept Map](https://github.com/akielar165/AICampusChapions/blob/main/images2/Concept-Map_Week1_Kielar.jpg). We were asked to elaborate a Concept Map connecting several topics (Artificial Intelligence, Machine Learning, Deep Learning, Foundation Models, LLMs, Generative AI, .. )
 * [Tasks: Notes and Answers](https://github.com/akielar165/AICampusChapions/wiki/Module-1:-Activities-and-Products)
 * [Reflection on what I learned in Week 1 are under journal pages for each module](https://github.com/akielar165/AICampusChapions/wiki/Journal-entry:-Week-1)
+
+------------
+
 
 ### Module 2: Generative AI
 
@@ -33,6 +39,8 @@ Here you will find all my learning experiences from the [Summer 2026 program](ht
 
 * [Reflection on what I learned in Week 2 are under journal pages](https://github.com/akielar165/AICampusChapions/wiki/Journal-entry:-Week-2)
 
+------------
+
 ### Module 3: AI for Productivity
 
 [**Module 3 learning materials**](https://github.com/UA-AI2S/AI-Champions/wiki/Module-3:-AI-for-Productivity)
@@ -42,6 +50,34 @@ Here you will find all my learning experiences from the [Summer 2026 program](ht
 * [Tasks: Notes and Answers](https://github.com/akielar165/AICampusChapions/wiki/Module-3:-Activities-and-Products)
 
 * [Reflection on what I learned in Week 3 are under journal pages](https://github.com/akielar165/AICampusChapions/wiki/Journal-entry:-Week-3)
+
+--------
+
+### Module 4: 
+
+[**Module 4 learning materials**]()
+
+**Products:**
+
+* [Tasks: Notes and Answers]()
+
+* [Reflection on what I learned in Week 4 are under journal pages]()
+
+---------
+
+### Module 5: 
+
+[**Module 5 learning materials**]()
+
+**Products:**
+
+* [Tasks: Notes and Answers]()
+
+* [Reflection on what I learned in Week 5 are under journal pages]()
+
+----------
+
+### Module 6: 
 
 ****
 
