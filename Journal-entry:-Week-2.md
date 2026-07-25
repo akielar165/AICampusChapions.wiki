@@ -209,7 +209,7 @@ The audit question that follows from this is not only "what type of hallucinatio
 Foundational concept, Ji et al. 2023
 Generated text that is fluent and coherent in appearance but is unfaithful to the source input, factually incorrect, or unverifiable — produced as a structural consequence of how language models are trained and generate text, not as a random error. 
 
-<img width="400" height="300" alt="Gemini_Generated_Image_hallucination2" src="https://github.com/user-attachments/assets/2b3d73e8-b00c-43ae-846c-3750056417d2" />
+<img width="800" height="600" alt="Gemini_Generated_Image_hallucination2" src="https://github.com/user-attachments/assets/2b3d73e8-b00c-43ae-846c-3750056417d2" />
 
 
 
