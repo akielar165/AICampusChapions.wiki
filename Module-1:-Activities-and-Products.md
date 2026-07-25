@@ -1,4 +1,5 @@
-# Module 1: Aneta Kielar Summer 2026
+# Module 1: AI Foundations — What Is AI and Why Does It Matter Now?
+Aneta Kielar Summer 2026
 
 Summer 2026: Module 1 Activities
 
