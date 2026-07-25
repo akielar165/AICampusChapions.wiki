@@ -1,9 +1,11 @@
 # Journal Entry Week 2. Module 2 Reflection, Aneta Kielar, June 25, 2026
-Module 2: Week 2 Generative AI Responses and Products
+# Module 2: Week 2 Generative AI | Responses and Products
+
 Generative AI - Capabilities, Limitations and Prompting
 
 
-***
+****
+
 <img width="716" height="401" alt="Module2-infographic" src="https://github.com/user-attachments/assets/975a78db-5eed-452e-92a5-35a281224c62" />
 
 **Reading 1: Chain-of-Thought Prompting Elicits Reasoning in LLMs (Wei et al., 2022)**
@@ -11,35 +13,35 @@ Generative AI - Capabilities, Limitations and Prompting
 Q1: What exactly is added to a prompt to make it a 'chain-of-thought' prompt? Reproduce the structure from Figure 1 in your own words.
 
 Answer: In standard few-shot prompting, each example in the prompt follows this format:
-Question → Answer
+_Question → Answer_
 
 In chain-of-thought prompting, each example follows this format:
-Question → Reasoning steps → Answer
+_Question → Reasoning steps → Answer_
 
-The addition is the reasoning steps — a natural language walkthrough of the intermediate thinking between the question and the answer. The paper calls these "chain-of-thought sequences" or "rationales."
+_The addition is the reasoning steps — a natural language walkthrough of the intermediate thinking between the question and the answer. The paper calls these "chain-of-thought sequences" or "rationales."_
 
 From Figure 1, the contrast looks like this in plain terms:
-Standard few-shot example: Question: Roger has 5 tennis balls. He buys 2 cans of 3 tennis balls each. How many tennis balls does he have now? Answer: The answer is 11.
+_Standard few-shot example: Question: Roger has 5 tennis balls. He buys 2 cans of 3 tennis balls each. How many tennis balls does he have now? Answer: The answer is 11._
 
-Chain-of-thought few-shot example: Question: Roger has 5 tennis balls. He buys 2 cans of 3 tennis balls each. How many tennis balls does he have now? Answer: Roger started with 5 balls. 2 cans of 3 tennis balls each is 6 balls. 5 + 6 = 11. The answer is 11
+_Chain-of-thought few-shot example: Question: Roger has 5 tennis balls. He buys 2 cans of 3 tennis balls each. How many tennis balls does he have now? Answer: Roger started with 5 balls. 2 cans of 3 tennis balls each is 6 balls. 5 + 6 = 11. The answer is 11_
 
-First, the reasoning is written in natural language, not mathematical notation or formal logic. This matters mechanistically — the paper's ablation studies showed that equations or symbols alone do not produce the same improvement. The natural language steps function as meaningful context that shapes subsequent token probabilities.
+_First, the reasoning is written in natural language, not mathematical notation or formal logic. This matters mechanistically — the paper's ablation studies showed that equations or symbols alone do not produce the same improvement. The natural language steps function as meaningful context that shapes subsequent token probabilities._
 
-Second, the reasoning is sequential and explicit — each step follows from the previous one, making the logical chain visible. This is not a summary of how you arrived at the answer; it is the actual step-by-step process written out.
+_Second, the reasoning is sequential and explicit — each step follows from the previous one, making the logical chain visible. This is not a summary of how you arrived at the answer; it is the actual step-by-step process written out._
 
-Third, the answer appears at the end of the reasoning, not before it. The paper's ablation studies confirmed that placing the answer before the reasoning eliminates the benefit — the reasoning must precede the conclusion to function as generative context.
+_Third, the answer appears at the end of the reasoning, not before it. The paper's ablation studies confirmed that placing the answer before the reasoning eliminates the benefit — the reasoning must precede the conclusion to function as generative context._
 
 Q2: Wei et al. report that CoT benefits are 'emergent' — they appear only in sufficiently large models. What does this imply for practitioners using smaller or older LLMs?
 
-The paper's finding suggest that chain-of-thought prompting does not improve performance in smaller models, and in some cases actively worsens it. The threshold the paper identifies is approximately 100 billion parameters — below that scale, models produce what the authors describe as "fluent but illogical chains of thought," leading to lower performance than standard prompting.
+_The paper's finding suggest that chain-of-thought prompting does not improve performance in smaller models, and in some cases actively worsens it. The threshold the paper identifies is approximately 100 billion parameters — below that scale, models produce what the authors describe as "fluent but illogical chains of thought," leading to lower performance than standard prompting._
 
 This has several direct implications for practitioners:
-CoT applied to small models can make outputs more dangerous, not more useful. A small model asked to reason step by step will produce text that looks like careful reasoning — fluent, sequential, confident — but the logical chain may be incoherent or factually wrong. Because the output now looks reasoned, a practitioner may be more inclined to trust it than they would a direct answer. The appearance of deliberation without the reality of it is more misleading than a direct answer would be.
+_CoT applied to small models can make outputs more dangerous, not more useful. A small model asked to reason step by step will produce text that looks like careful reasoning — fluent, sequential, confident — but the logical chain may be incoherent or factually wrong. Because the output now looks reasoned, a practitioner may be more inclined to trust it than they would a direct answer. The appearance of deliberation without the reality of it is more misleading than a direct answer would be._
 
-Many institutionally deployed AI tools are smaller models. Cost and speed considerations push institutions toward lighter, faster models — particularly for high-volume applications like student-facing chatbots, automated summarization tools, or administrative assistants. If these tools are based on smaller foundation models, applying chain-of-thought prompting to them is not just ineffective — it is counterproductive.
-Older models that were state-of-the-art when deployed may now be below the CoT threshold. The AI landscape moves fast enough that a tool deployed two or three years ago may have been the best available then but falls well below current frontier scale. Practitioners who learned CoT with a current frontier model and then apply it to an older institutional tool may not understand why the results differ.
+_Many institutionally deployed AI tools are smaller models. Cost and speed considerations push institutions toward lighter, faster models — particularly for high-volume applications like student-facing chatbots, automated summarization tools, or administrative assistants. If these tools are based on smaller foundation models, applying chain-of-thought prompting to them is not just ineffective — it is counterproductive.
+Older models that were state-of-the-art when deployed may now be below the CoT threshold. The AI landscape moves fast enough that a tool deployed two or three years ago may have been the best available then but falls well below current frontier scale. Practitioners who learned CoT with a current frontier model and then apply it to an older institutional tool may not understand why the results differ._
 
-The practical question this raises: Before applying chain-of-thought prompting in any institutional context, a practitioner should ask — what is the scale of the underlying model, and has CoT been validated to improve performance on this specific model? For Claude Sonnet, which is a frontier-tier model, CoT is well-supported. For a smaller fine-tuned model deployed in a clinical decision support tool, the same assumption cannot be made without evidence
+_The practical question this raises: Before applying chain-of-thought prompting in any institutional context, a practitioner should ask — what is the scale of the underlying model, and has CoT been validated to improve performance on this specific model? For Claude Sonnet, which is a frontier-tier model, CoT is well-supported. For a smaller fine-tuned model deployed in a clinical decision support tool, the same assumption cannot be made without evidence._
 
 
 Q3: The paper tests CoT on arithmetic, symbolic reasoning, and commonsense reasoning tasks. Which of these task types is most analogous to tasks you perform professionally?
@@ -81,7 +83,7 @@ There is no ground truth for verifying that the exemplars are teaching the right
 
 [prompting_glossary.html](https://github.com/user-attachments/files/29446133/prompting_glossary.html)
 
-<img width="500" height="300" alt="Gemini_Generated_Image_prompts" src="https://github.com/user-attachments/assets/f787d2f7-b193-41d0-9d90-ca4e7810177a" />
+<img width="800" height="600" alt="Gemini_Generated_Image_prompts" src="https://github.com/user-attachments/assets/f787d2f7-b193-41d0-9d90-ca4e7810177a" />
 
 
 Chain-of-thought prompting
@@ -92,7 +94,7 @@ A few-shot prompting technique in which the examples provided to the model inclu
 
 What distinguishes it:
 
-The reasoning must appear before the answer — not after it. The reasoning must be written in natural language — not symbols or equations alone. Both properties are necessary; either one alone does not produce the same improvement.
+_The reasoning must appear before the answer — not after it. The reasoning must be written in natural language — not symbols or equations alone. Both properties are necessary; either one alone does not produce the same improvement._
 
 Clinical example
 Prompt structure: "Walk through the patient profile, relevant evidence, and contraindications step by step before recommending a treatment approach for this patient with Broca's aphasia..." The model's visible reasoning steps become auditable before the recommendation appears.
@@ -101,7 +103,7 @@ Key property
 Creates an interpretable window into model reasoning — you can audit where the logic went wrong rather than only accepting or rejecting the final conclusion.
 
 Zero-shot prompting
-Prompting technique No examples
+Prompting technique: No examples
 
 Definition
 A prompting approach in which the model is given a task description with no worked examples. The model relies entirely on patterns learned during pre-training to infer the appropriate format, depth, and reasoning style. No demonstrations of what good output looks like are provided.
@@ -120,7 +122,9 @@ Prompting technique In-context learning
 
 Definition
 A prompting approach in which two to five worked examples of the task are included in the prompt before the target question. The model uses those examples as in-context learning signal — pattern-matching to the format, depth, and reasoning structure demonstrated — without any updates to its weights. Each example follows the structure: question → answer (or question → reasoning → answer in chain-of-thought variants).
+
 ****
+
 Why the examples matter
 The model learns the reasoning standard you demonstrate, not just the task description. A well-reasoned clinical exemplar teaches the model to reason clinically. A poorly reasoned exemplar teaches poor reasoning — the quality of the output is bounded by the quality of the examples.
 
