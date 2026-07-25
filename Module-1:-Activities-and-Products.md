@@ -143,7 +143,7 @@ Citation: _Maslej, N., Fattorini, L., Perrault, R., Gil, Y., Parli, V., Kariuki,
 
 •The headline technical trends: where has AI performance improved most dramatically in the past year?
 
-Answer: **Coding** is the area of sharpest improvement. By 2024, AI performance saw remarkable improvements, with gains of 18.8 and 48.9 __
+**Coding** is the area of sharpest improvement. By 2024, AI performance saw remarkable improvements, with gains of 18.8 and 48.9 __
 _percentage points on MMMU and GPQA respectively. The data on AI adoption in professional knowledge-work contexts — compare to your own experience.AI business usage is accelerating sharply: 78% of organizations reported using AI in 2024, up from 55% the year before. Meanwhile, a growing body of research confirms that AI boosts productivity and, in most cases, helps narrow skill gaps across the workforce. From my personal and professional experience, generative AI has been helpful in learning new concepts and generating prompts and ideas for teaching and in research context._
 
 •The education chapter: what does the evidence show about AI use by students and faculty? 
@@ -169,7 +169,7 @@ For the colleague in higher education specifically: Less experienced employees c
 
 •Q1: What benchmark domains show the largest AI performance gains in the most recent reporting year?
 
-The single most dramatic gain is in software engineering and coding: 
+The single most dramatic gain is in _software engineering and coding_: 
 
 On SWE-bench — a benchmark that tests AI systems on real-world software engineering problems — AI systems could solve just 4.4% of problems in 2023. That figure jumped to 71.7% in 2024. That is a 16-fold improvement in a single year in a concrete, professionally relevant task. 
 
@@ -252,8 +252,8 @@ Compute scaling:
 Compute scaling refers to the practice of training AI models using progressively larger amounts of computational resources — more processing power, more memory, more energy, running for longer periods — and the observation that doing so tends to produce more capable models.
 
 
-### Task 2: Concept Map of AI landscape: 
-Purpose	Establish a documented, comparable first-contact baseline with an LLM using a standardized protocol that probes distinct capability and limitation dimensions. 
+### Task 2: Concept Map of AI landscape
+Purpose: Establish a documented, comparable first-contact baseline with an LLM using a standardized protocol that probes distinct capability and limitation dimensions. 
 
 ![Concept Map Week1]<img width="800" height="500" alt="Concept-Map_Week1_Kielar" src="https://github.com/user-attachments/assets/4b468c79-e476-4119-9e36-dda475f4f8a0" />
 
