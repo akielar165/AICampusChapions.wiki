@@ -135,10 +135,13 @@ Relationship to other techniques
 Chain-of-thought prompting is a specific type of few-shot prompting — the difference is that CoT examples include intermediate reasoning steps, not just question-answer pairs.
 
 
+*****
+
 
 # **Reading 2: Survey of Hallucination in Natural Language Generation (Ji et al., 2023)**
 
 Guided reading questions (annotate answers as you go):
+
 Q1: How does Ji et al. formally define hallucination in NLG? What is the relationship between 'faithfulness' and 'factuality' in their framework?
 
 <img width="720" height="403" alt="Hallucinations-graphic" src="https://github.com/user-attachments/assets/07db5a2c-971b-450e-a050-09317c7fa299" />
