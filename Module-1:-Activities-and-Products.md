@@ -6,7 +6,7 @@ Summer 2026: Module 1 Activities
 <img width="900" height="800" alt="Week1_AI_Foundations_Student_Revision_Guide" src="https://github.com/user-attachments/assets/ccbc2192-e462-44d5-bb84-3f500deabfc3" />
 
 
-## **Notes from Reading 1** Bommasani et al. ## ## **Notes from Reading 1** Bommasani et al. 
+## **Notes from Reading 1** Bommasani et al. ##
 
 _Citation: Bommasani, R., Hudson, D. A., Adeli, E., Altman, R., Arora, S., von Arx, S., ... & Liang, P. (2021). On the opportunities and risks of foundation models. arXiv preprint arXiv:2108.07258._
 
@@ -55,7 +55,7 @@ Foundation models rest on tenuous legal footings at present; how the law bears o
 ********
 
 
-_Guided reading questions and answers:_
+## _Guided reading questions and answers:_
 
 Q1: How do Bommasani et al. define a 'foundation model'? What two properties (training approach + adaptation range) are central to the definition?
 
@@ -80,6 +80,26 @@ Answer:
 
 
 ## **Key terms -- write your own definition after reading:**
+
+## Module 1 — AI Taxonomy & Foundation Models
+
+| Term | Definition | Source |
+|---|---|---|
+| **Artificial Intelligence (AI)** | Broadest umbrella term for any computational approach enabling machines to perform tasks normally requiring human reasoning, perception, or decision-making — includes rule-based systems as well as modern neural networks. | General |
+| **Machine Learning (ML)** | A subset of AI in which systems improve performance by finding patterns in data rather than following hand-coded rules. | General |
+| **Deep Learning** | A subset of ML using neural networks with many stacked layers to automatically learn hierarchical representations from raw, unstructured data (images, audio, text) without hand-engineered features. | General |
+| **Neural Network** | The architectural mechanism underlying deep learning — interconnected layers of nodes that transform inputs into outputs via learned numerical weights. | General |
+| **Foundation Model** | A model trained on broad data at scale (via self-supervision) that can be adapted to a wide range of downstream tasks, rather than built for one specific purpose. | Bommasani et al. (2021) |
+| **Generative AI** | AI systems defined by their output type — producing new text, images, audio, video, or code — rather than by architecture. | General |
+| **Large Language Model (LLM)** | A foundation model trained specifically on text via next-token prediction, powering chatbots, writing tools, and reasoning systems. | General |
+| **Transformer** | The neural network architecture (introduced 2017) using self-attention to relate every token in a sequence to every other token in parallel, replacing sequential RNN processing. | General |
+| **Emergence** | Capabilities that appear in a model as a consequence of scale — implicitly induced by training rather than explicitly programmed; cannot be predicted from smaller models. | Bommasani et al. (2021) |
+| **Homogenization** | The trend of a small number of foundation models serving as the shared base for a very large number of downstream applications — creates leverage but also single points of failure. | Bommasani et al. (2021) |
+| **Fine-tuning** | An adaptation method that updates a model's weights via additional training on a smaller, targeted dataset — genuinely modifies the model. | General |
+| **In-context learning** | An adaptation method where examples or instructions are provided directly in the prompt; the model's behavior shifts for that session only — no weights are changed. | General |
+
+
+
 Term	Your definition (in your own words)
 
 **Foundational model: ** Model trained on a very large amount of data on which other models are trained or fine-tuned to perform specific tasks.  A small number of enormously powerful foundation models now dominate — OpenAI's GPT series, Anthropic's Claude, Google's Gemini, and Meta's Llama. Most commercial AI products are built on top of these or closely related architectures. So in that sense, the homogenization concern has intensified. Generally, not trained to perform a  specific task but  trained on variety of data to recognize patters. 
