@@ -100,8 +100,6 @@ Answer:
 
 
 
-Term	Your definition (in your own words)
-
 **Foundational model: ** Model trained on a very large amount of data on which other models are trained or fine-tuned to perform specific tasks.  A small number of enormously powerful foundation models now dominate — OpenAI's GPT series, Anthropic's Claude, Google's Gemini, and Meta's Llama. Most commercial AI products are built on top of these or closely related architectures. So in that sense, the homogenization concern has intensified. Generally, not trained to perform a  specific task but  trained on variety of data to recognize patters. 
 
 **The foundation model** is trained on enormous, general datasets obtained from hundreds of billions of words available from books, websites, code, scientific papers... The goal at this stage is not to teach the model any specific task. Instead, the model learns:
@@ -136,7 +134,7 @@ Homogenization:	The idea that many models are based on just few pre-trained foun
 Homogenization refers to the trend where a small number of foundation models serve as the base for a very large number of AI applications. Rather than each application being built from scratch with its own distinct architecture and training, almost everything is now adapted from one of a handful of shared foundations.
 
 
-*******
+********
 
 
 ## **Notes from Reading 2:** : [Stanford HAI AI Index 2025](https://hai.stanford.edu/assets/files/hai_ai_index_report_2025.pdf) — Executive Summary
@@ -260,9 +258,10 @@ Purpose	Establish a documented, comparable first-contact baseline with an LLM us
 ![Concept Map Week1]<img width="800" height="500" alt="Concept-Map_Week1_Kielar" src="https://github.com/user-attachments/assets/4b468c79-e476-4119-9e36-dda475f4f8a0" />
 
 
+********
 
 
-## **Notes from Task 3: Structured LLM Exploration**
+## **Task 3: Structured LLM Exploration**
 — Five-Prompt Protocol [45 min]
 Step-by-step instructions:
 
