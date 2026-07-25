@@ -55,6 +55,12 @@ Foundation models rest on tenuous legal footings at present; how the law bears o
 ********
 
 
+<img width="468" height="395" alt="AI-diagram-relationships" src="https://github.com/user-attachments/assets/48518aec-d5fa-4155-9e68-cb9341ca153b" />
+
+
+*******
+
+
 ## Task 1 _Guided reading questions and answers:_
 
 Q1: How do Bommasani et al. define a 'foundation model'? What two properties (training approach + adaptation range) are central to the definition?
