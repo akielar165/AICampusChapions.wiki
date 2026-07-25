@@ -143,7 +143,7 @@ Citation: _Maslej, N., Fattorini, L., Perrault, R., Gil, Y., Parli, V., Kariuki,
 
 •The headline technical trends: where has AI performance improved most dramatically in the past year?
 
-_Answer: Coding is the area of sharpest improvement. By 2024, AI performance saw remarkable improvements, with gains of 18.8 and 48.9 __
+Answer: **Coding** is the area of sharpest improvement. By 2024, AI performance saw remarkable improvements, with gains of 18.8 and 48.9 __
 _percentage points on MMMU and GPQA respectively. The data on AI adoption in professional knowledge-work contexts — compare to your own experience.AI business usage is accelerating sharply: 78% of organizations reported using AI in 2024, up from 55% the year before. Meanwhile, a growing body of research confirms that AI boosts productivity and, in most cases, helps narrow skill gaps across the workforce. From my personal and professional experience, generative AI has been helpful in learning new concepts and generating prompts and ideas for teaching and in research context._
 
 •The education chapter: what does the evidence show about AI use by students and faculty? 
