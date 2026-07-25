@@ -55,7 +55,7 @@ Foundation models rest on tenuous legal footings at present; how the law bears o
 ********
 
 
-<img width="468" height="395" alt="AI-diagram-relationships" src="https://github.com/user-attachments/assets/48518aec-d5fa-4155-9e68-cb9341ca153b" />
+<img width="500" height="600" alt="AI-diagram-relationships" src="https://github.com/user-attachments/assets/48518aec-d5fa-4155-9e68-cb9341ca153b" />
 
 
 *******
