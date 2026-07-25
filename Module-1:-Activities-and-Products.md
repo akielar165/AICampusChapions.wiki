@@ -135,7 +135,13 @@ Homogenization:	The idea that many models are based on just few pre-trained foun
 
 Homogenization refers to the trend where a small number of foundation models serve as the base for a very large number of AI applications. Rather than each application being built from scratch with its own distinct architecture and training, almost everything is now adapted from one of a handful of shared foundations.
 
+
+*******
+
+
 ## **Notes from Reading 2:** : [Stanford HAI AI Index 2025](https://hai.stanford.edu/assets/files/hai_ai_index_report_2025.pdf) — Executive Summary
+
+Citation: _Maslej, N., Fattorini, L., Perrault, R., Gil, Y., Parli, V., Kariuki, N., ... & Oak, S. (2025). Artificial intelligence index report 2025. arXiv preprint arXiv:2504.07139._
 
 •The headline technical trends: where has AI performance improved most dramatically in the past year?
 
@@ -210,8 +216,22 @@ What makes this particularly striking is the asymmetry it reveals. The report do
 While enterprise adoption of AI has grown rapidly, with nearly 80% of organizations reporting AI use in 2024, the pace of responsible 
 governance has not kept up. The 2025 Index reveals a widening gap between what AI can do and how prepared we are to manage it.
 
+******
+
 
 ## Terminology: 
+
+
+## AI Index (2025) — Benchmarks, Adoption & Scaling Terminology
+
+| Term | Definition | Source |
+|---|---|---|
+| **Benchmark** | A standardized test used to measure AI system performance on a specific type of task, so that different models can be compared objectively on the same scale. Concrete examples from the report: SWE-bench (real-world coding problems), GPQA (graduate-level science questions), MMLU (multitask language understanding), FrontierMath (advanced mathematics), PlanBench (logical planning). | AI Index (2025) |
+| **Frontier Model** | The most capable AI model available at any given moment — sitting at the leading edge of what the field has achieved. Frontier models share several characteristics: they are trained at the largest scales of compute and data currently feasible, they achieve the highest scores on leading benchmarks, and they typically come from a very small number of well-resourced organizations — currently Anthropic, OpenAI, Google DeepMind, and Meta. | AI Index (2025) |
+| **Reasoning Benchmark (e.g., MMLU, GPQA)** | A test specifically designed to evaluate how well an AI system can think through complex problems, rather than simply retrieve facts or pattern-match to memorized answers. **MMLU** (Massive Multitask Language Understanding) covers 57 academic subjects ranging from elementary mathematics to professional law and medicine, designed to test broad general knowledge applied across domains; top models scored 40–50% when introduced, but by 2024 scored above 90%, making it now largely saturated. **GPQA** (Graduate-Level Google-Proof Q&A) is deliberately harder — questions are written by domain experts (PhD scientists) and verified to be answerable by experts but very difficult to answer by Googling alone, so a model cannot succeed by surface-level retrieval alone. Performance on GPQA improved by 48.9 percentage points in a single year between 2023 and 2024 — one of the most dramatic gains in the report. | AI Index (2025) |
+| **AI Adoption Rate** | The proportion of organizations, workers, or people actively using AI tools, measured at a specific point in time and tracked over time to show how usage is spreading. At the organizational level, 78% of organizations reported using AI in 2024, up from 55% the year before — a 23-point jump in a single year. At the population level, adoption varies dramatically by country and demographic; in the United States only about 39% of people view AI as more beneficial than harmful — much lower than countries like China or Indonesia — which affects how readily individuals adopt tools even when organizations provide them. | AI Index (2025) |
+| **Compute Scaling** | The practice of training AI models using progressively larger amounts of computational resources — more processing power, more memory, more energy, running for longer periods — and the observation that doing so tends to produce more capable models. | AI Index (2025) |
+
 
 Benchmark:	
 A benchmark is a standardized test used to measure AI system performance on a specific type of task, so that different models can be compared objectively on the same scale.Concrete examples from the report: SWE-bench (real-world coding problems), GPQA (graduate-level science questions), MMLU (multitask language understanding), FrontierMath (advanced mathematics), PlanBench (logical planning)
