@@ -6,7 +6,7 @@ Summer 2026: Module 1 Activities
 <img width="900" height="800" alt="Week1_AI_Foundations_Student_Revision_Guide" src="https://github.com/user-attachments/assets/ccbc2192-e462-44d5-bb84-3f500deabfc3" />
 
 
-## **Notes from Reading 1** Bommasani et al. ##
+## **Notes from Reading 1** : Bommasani et al. ##
 
 _Citation: Bommasani, R., Hudson, D. A., Adeli, E., Altman, R., Arora, S., von Arx, S., ... & Liang, P. (2021). On the opportunities and risks of foundation models. arXiv preprint arXiv:2108.07258._
 
@@ -55,7 +55,7 @@ Foundation models rest on tenuous legal footings at present; how the law bears o
 ********
 
 
-## _Guided reading questions and answers:_
+## Task 1 _Guided reading questions and answers:_
 
 Q1: How do Bommasani et al. define a 'foundation model'? What two properties (training approach + adaptation range) are central to the definition?
 
