@@ -1,16 +1,64 @@
-# # **Module 1: Aneta Kielar Summer 2026**
+# Module 1: Aneta Kielar Summer 2026
 
-Summer 2026: Module 1 Activities Template
+Summer 2026: Module 1 Activities
 
 <img width="900" height="800" alt="Week1_AI_Foundations_Student_Revision_Guide" src="https://github.com/user-attachments/assets/ccbc2192-e462-44d5-bb84-3f500deabfc3" />
 
 
-## **Notes from Reading 1** Bommasani et al. 
-Guided reading questions (annotate answers as you go):
+## **Notes from Reading 1** Bommasani et al. ## ## **Notes from Reading 1** Bommasani et al. 
+
+_Citation: Bommasani, R., Hudson, D. A., Adeli, E., Altman, R., Arora, S., von Arx, S., ... & Liang, P. (2021). On the opportunities and risks of foundation models. arXiv preprint arXiv:2108.07258._
+
+What is this paper?
+This report from Stanford's Center for Research on Foundation Models (CRFM) investigates an emerging paradigm for building AI systems based on a general class of models — "foundation models" — that are trained on broad data (generally using self-supervision at scale) and can be adapted to a wide range of downstream tasks. Current examples at the time of writing included BERT, GPT-3, and CLIP.
+It was written collaboratively by over 100 researchers across disciplines — computer scientists, ethicists, legal scholars, economists — and covers 26 distinct topics across 4 major sections.
+
+1. The Core Concept: What Are Foundation Models?
+The paper introduces a new term to describe a paradigm shift:
+The significance of foundation models can be summarized by two words: emergence and homogenization. Emergence means that the behavior of a system is implicitly induced rather than explicitly constructed — it is both the source of scientific excitement and anxiety about unanticipated consequences. Homogenization indicates the consolidation of methodologies for building machine learning systems across a wide range of applications; it provides strong leverage towards many tasks but also creates single points of failure.
+In plain terms: these models learn abilities no one explicitly programmed (emergence), and increasingly every AI system is built on top of a small number of shared foundation models (homogenization). That combination is both powerful and dangerous.
+
+The word "foundation" specifies the role these models play: a foundation model is itself incomplete but serves as the common basis from which many task-specific models are built via adaptation. The word "foundation" also connotes the significance of architectural stability, safety, and security: poorly-constructed foundations are a recipe for disaster.
+
+
+2. Why Homogenization Creates Risk
+Foundation models have led to an unprecedented level of homogenization: almost all state-of-the-art NLP models are now adapted from one of a few foundation models. While this homogenization produces extremely high leverage (any improvements in the foundation models can lead to immediate benefits across all of NLP), it is also a liability — all AI systems might inherit the same problematic biases of a few foundation models.
+This is a key insight for higher education: when universities adopt AI tools built on the same underlying models, they may be inheriting the same blind spots and failure modes at scale.
+ 
+3. The Ecosystem View — Not Just the Model
+One of the paper's most important contributions is insisting that we think beyond the model itself:
+The foundation model is only one component of an AI system. The ecosystem includes: (1) Data creation — all data is created by people and most is at least implicitly about people; (2) Data curation — there is no single natural distribution of data; (3) Training — the celebrated centerpiece in AI research, though only one of many stages; (4) Adaptation — creating a system with potentially many modules, custom rules, and combinations with other signals; and (5) Deployment — where the direct social impact occurs.
+
+
+4. Applications Relevant to Higher Education
+The paper dedicates a full section to education:
+Education is a complex and subtle domain; effective teaching involves reasoning about student cognition and should reflect the learning goals of students. Foundation models present promise that has yet to be realized in AI for education. The sample efficient adaptation of foundation models suggests greater ability for adaptive and personalized learning. In this event, renewed consideration is required of hallmarks of applying technology to education — student privacy — along with certain concerns becoming more critical, such as inequity in access to technology and technology-aided plagiarism.
+
+
+5. Societal Risks — The Paper's Most Sobering Contributions
+The paper covers six major risk domains. 
+
+Inequity and Fairness:
+Foundation models may extend existing trends of machine learning contributing to societal inequity, furthering the unjust treatment of people who have been historically discriminated against. The sources of bias include training data, lack of diversity among foundation model developers, and the broader sociotechnical context.
+
+Misuse:
+Advances in foundation models will result in higher-quality machine-generated content that will be easier to create and personalize for misuse purposes. For example, disinformation actors may use them to quickly generate collections of articles targeted across different demographic groups.
+
+Environment:
+Foundation models are the byproducts of computationally expensive training regimes, with the existing trajectory favoring even more intensive models; the energy required for this training coincides with the release of more carbon into the atmosphere.
+
+
+Legality:
+Foundation models rest on tenuous legal footings at present; how the law bears on both the development and use of these models is largely unclear. Legal and regulatory frameworks for foundation models specifically will be needed to influence, constrain, and even foster practices in research, development, and deployment.
+
+********
+
+
+_Guided reading questions and answers:_
 
 Q1: How do Bommasani et al. define a 'foundation model'? What two properties (training approach + adaptation range) are central to the definition?
 
-********Answer: Foundational models************ are trained on broad data (generally using self-supervision at a large scale). They are not trained to perform a specific task but  can be adapted to a wide range of downstream tasks. Examples of foundational models at the time of writing included BERT, GPT-3, and CLIP.
+**Answer: Foundational models** are trained on broad data (generally using self-supervision at a large scale). _They are not trained to perform a specific task_ but  can be adapted to a wide range of downstream tasks. Examples of foundational models at the time of writing included BERT, GPT-3, and CLIP.
 
 Q2: What does the paper mean by 'emergence,' and why does this property make foundation models difficult to predict even for their creators?
 
