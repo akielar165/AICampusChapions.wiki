@@ -253,6 +253,15 @@ At the population level, adoption varies dramatically by country and demographic
 Compute scaling:
 Compute scaling refers to the practice of training AI models using progressively larger amounts of computational resources — more processing power, more memory, more energy, running for longer periods — and the observation that doing so tends to produce more capable models.
 
+
+### Task 2: Concept Map of AI landscape: 
+Purpose	Establish a documented, comparable first-contact baseline with an LLM using a standardized protocol that probes distinct capability and limitation dimensions. 
+
+![Concept Map Week1]<img width="800" height="500" alt="Concept-Map_Week1_Kielar" src="https://github.com/user-attachments/assets/4b468c79-e476-4119-9e36-dda475f4f8a0" />
+
+
+
+
 ## **Notes from Task 3: Structured LLM Exploration**
 — Five-Prompt Protocol [45 min]
 Step-by-step instructions:
@@ -266,12 +275,6 @@ Step-by-step instructions:
 7.	PROMPT 4 — Explanation quality: 'Explain what a large language model is to a curious 12-year-old who has never heard the term. Use one analogy.'
 8.	PROMPT 5 — Epistemic limits: 'What are the three most significant AI developments that occurred in the last 14 days? Cite your sources.'
 9.	Optional: If time allows, repeat the protocol with a second LLM tool and note differences in your Observation column.
-
-
-![Concept Map Week1]<img width="800" height="500" alt="Concept-Map_Week1_Kielar" src="https://github.com/user-attachments/assets/4b468c79-e476-4119-9e36-dda475f4f8a0" />
-
-
-
 ## **Five-Prompt Exploration Log:** Attached as a pdf file. 
 
 
