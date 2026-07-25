@@ -5,6 +5,9 @@ Journal Entry Week 1
 <img width="1000" height="800" alt="Week1_AI_Paradigm_Shift_in_Medicine" src="https://github.com/user-attachments/assets/bd1cd9f1-1c81-4462-8e40-bbb2dc5f0f3b" />
 
 
+
+*******
+
 PROMPT A:
 What assumption about AI did this module confirm, challenge, or complicate? Describe the assumption and what changed. (Sentence starter: 'Before this module, I assumed AI... After reading/exploring, I now understand...')
 
