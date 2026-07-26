@@ -53,7 +53,7 @@ Here you will find all my learning experiences from the [Summer 2026 program](ht
 
 --------
 
-### Module 4: 
+### Module 4: Critical Thinking About AI
 
 [**Module 4 learning materials**]()
 
