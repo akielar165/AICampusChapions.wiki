@@ -3,7 +3,7 @@ Aneta Kielar Summer 2026
 
 <img width="900" height="800" alt="pblanding_image_vsusanne_cropped" src="https://github.com/user-attachments/assets/0883a216-1a4e-40fb-b9a6-9ea992f2ec1b" />NIST AI RMF 1.0 (2023) — Main Points
 
-**What It Is**
+## **What It Is**
 
 A voluntary, sector-agnostic framework published by NIST in January 2023, directed by the National AI Initiative Act##  of 2020. It's explicitly not a technical standard or a checklist — it's a common vocabulary and process structure intended to help any organization designing, developing, deploying, or using AI systems manage risk and build toward "trustworthy AI." It applies equally to a university, a hospital, a bank, or a five-person startup — the framework itself makes no assumptions about sector or AI system type.
 
@@ -77,7 +77,7 @@ The current evidence is fairly strong that "voluntary" is becoming a technical f
 
 For a research university specifically, the most binding of these is probably grant compliance and litigation-defense value — not because a law requires RMF a## doption, but because federal funders and state courts are increasingly treating it as the reference standard for "did this institution act reasonably," which functions as a de facto mandate even in the complete absence of a formal one.
 
-**Q4: NIST's Risk Definition vs. UArizona's Current Framing**
+## **Q4: NIST's Risk Definition vs. UArizona's Current Framing**
 
 NIST's definition, precisely: risk as probability × magnitude of consequence, spanning positive and negative impacts, assessed across seven distinct trustworthiness dimensions, with an explicit three-part bias taxonomy and formal impact-characterization step for "individuals, groups, communities, organizations, and society."
 
@@ -87,6 +87,7 @@ What's largely missing relative to the full NIST picture: there's no visible equ
 And critically, there's no visible MAP 5 equivalent — no formal impact-characterization process for how a specific AI tool might affect specific student subpopulations differently, which is precisely the gap that would need to be filled to operationalize everything Gender Shades and your own reference-letter and medical-diagnosis audits demonstrated empirically this week.
 
 ****
+
 Summary: UArizona's current guidance is strong on the compliance/data-governance dimension of AI risk and comparatively underdeveloped on the fairness/bias-measurement dimension — which is exactly the gap your Campus Champions work, and this week's readings specifically, are positioned to help close.
 
 *****
