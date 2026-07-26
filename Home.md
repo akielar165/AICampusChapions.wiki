@@ -55,13 +55,13 @@ Here you will find all my learning experiences from the [Summer 2026 program](ht
 
 ### Module 4: Critical Thinking About AI
 
-[**Module 4 learning materials**]()
+[**Module 4 learning materials**](https://github.com/UA-AI2S/AI-Champions/wiki/Module-4:-Critical-Thinking-About-AI)
 
 **Products:**
 
-* [Tasks: Notes and Answers]()
+* [Tasks: Notes and Answers](https://github.com/akielar165/AICampusChampions/wiki/Module-4:-Activities-and-Products)
 
-* [Reflection on what I learned in Week 4 are under journal pages]()
+* [Reflection on what I learned in Week 4 are under journal pages](https://github.com/akielar165/AICampusChampions/wiki/Journal-entry:-Week-4)
 
 ---------
 
