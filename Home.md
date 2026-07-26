@@ -65,19 +65,21 @@ Here you will find all my learning experiences from the [Summer 2026 program](ht
 
 ---------
 
-### Module 5: 
+### Module 5: AI Governance
 
-[**Module 5 learning materials**]()
+[**Module 5 learning materials**](https://github.com/UA-AI2S/AI-Champions/wiki/Module-5:-AI-Governance)
 
 **Products:**
 
-* [Tasks: Notes and Answers]()
+* [Tasks: Notes and Answers](https://github.com/akielar165/AICampusChampions/wiki/Module-5:-Activities-and-Products)
 
-* [Reflection on what I learned in Week 5 are under journal pages]()
+* [Reflection on what I learned in Week 5 are under journal pages](https://github.com/akielar165/AICampusChampions/wiki/Journal-entry:-Week-5)
 
 ----------
 
-### Module 6: 
+### Module 6: Capstone Project
+
+[**Module 6 learning materials**](https://github.com/UA-AI2S/AI-Champions/wiki/Module-6:-Becoming-an-AI-Campus-Champion)
 
 ****
 
