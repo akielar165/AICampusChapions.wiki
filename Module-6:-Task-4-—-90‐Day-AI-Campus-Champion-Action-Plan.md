@@ -14,15 +14,18 @@
 **Action 1:** Send Katlyn Nickels the completed Design Canvas, the treatment-menu schema, and the Task 2 one-page brief as a single packet — this *is* the Task 2 call-to-action, now actually executed rather than drafted. Ask for her 15-minute gut-reaction read.
 **Deadline:** By Friday, July 31, 2026.
 
-**Action 2:** Locate and read UArizona's current AI Tools & Data Use Guide in full (not from memory or summary) to confirm the LOW/PUBLIC classification assumed throughout the canvas for synthetic profiles, and note whether it says anything specific about clinical-instrument-adjacent tools.
+**Action 2:** Build the pipeline skeleton — a script that (a) sends the constrained-selection-plus-discovery prompt to the LLM API with a supplied `AVAILABLE_MENU` + `PATIENT_PROFILE`, (b) parses the JSON output, (c) automatically checks every `treatment_id` against the menu and flags anything off-menu, and (d) logs each prompt/output pair to CSV. Build and test it now against the *structural* example menu and profile already drafted in the Treatment Planning Prompt file — the real menu content doesn't need to exist yet for the pipeline itself to be built and working.
+**Deadline:** By Friday, August 21, 2026.
+
+**Action 3:** Locate and read UArizona's current AI Tools & Data Use Guide in full (not from memory or summary) to confirm the LOW/PUBLIC classification assumed throughout the canvas for synthetic profiles, and note whether it says anything specific about clinical-instrument-adjacent tools.
 **Deadline:** By Friday, August 14, 2026.
 
-**Collaborator (named person):** Katlyn Nickels (packet + reaction) — no coordination needed yet from Kindle Rising; she enters at Days 31–60.
+**Collaborator (named person):** Katlyn Nickels (packet + reaction) — no coordination needed yet from Kindle Rising; she enters at Days 31–60. Pipeline build (Action 2) is solo, or delegate to an RA if one is available.
 
-**Resource needed:** Existing Claude/LLM access (already have); the four files already drafted (canvas, menu schema, planning prompt, Task 2 brief); UArizona's published AI Tools & Data Use Guide (self-serve, no request needed).
+**Resource needed:** Existing Claude/LLM access (already have; Claude Code is a natural fit for writing and iterating on the pipeline script itself); a Python environment; the four files already drafted (canvas, menu schema, planning prompt, Task 2 brief) — the planning prompt's worked example is the pipeline's test fixture; UArizona's published AI Tools & Data Use Guide (self-serve, no request needed).
 
 **Barrier:** Fall classes begin **August 24, 2026** — day 29 of this 30-day window — so nearly this entire horizon sits inside SLHS 362 syllabus-prep season, and bandwidth drops sharply the moment classes start.
-**Response:** Both actions above are scheduled to land *before* August 24 (July 31 and August 14), specifically so neither depends on post-start-of-semester time. Treat August 24 as a hard internal deadline, not a soft target.
+**Response:** All three actions above are scheduled to land *before* August 24 (July 31, August 21, and August 14, respectively), specifically so none depends on post-start-of-semester time. Treat August 24 as a hard internal deadline, not a soft target.
 
 ---
 
@@ -50,12 +53,12 @@
 **Action 1:** With IRB status resolved and collaborator hours confirmed, begin Canvas Step 1 for real: co-author the vetted treatment menu with Katlyn and Kindle (starting with the LRT entry, since Kindle can author it from primary authorship knowledge) and construct the first matched set of synthetic profiles for the bias audit.
 **Deadline:** By Friday, October 9, 2026.
 
-**Action 2:** Draft and run the constrained-selection-plus-discovery prompt against the first small batch of profiles (Canvas Step 2, started early); log every prompt and output; run the automated on-menu compliance check.
+**Action 2:** Swap the real, clinician-authored menu into the already-built pipeline (from Days 1–30) in place of the structural test fixture, and run the constrained-selection-plus-discovery prompt against the first small batch of real profiles; log every prompt and output; confirm the on-menu compliance check behaves correctly on real content, not just the test menu.
 **Deadline:** By Friday, October 23, 2026.
 
 **Collaborator (named person):** Katlyn Nickels & Kindle Rising (menu authorship, active); a UArizona Research Development / grants office contact `[confirm named contact]` to identify the right funding mechanism (internal seed grant vs. external award) before drafting the full grant narrative.
 
-**Resource needed:** Committed collaborator hours (confirmed Days 31–60); LLM API access with a logging pipeline; the on-menu verification script (to be written — a short Python check, not yet built); a first meeting with the grants/research-development office.
+**Resource needed:** Committed collaborator hours (confirmed Days 31–60); LLM API access; the pipeline and on-menu verification script (already built and tested in Days 1–30 — this horizon populates it with real content rather than building it from scratch); a first meeting with the grants/research-development office.
 
 **Barrier:** Identifying the right funding mechanism and grant-writing timeline is a different skill and administrative process than the clinical-research design work done so far, and is easy to under-budget time for.
 **Response:** Get on a UArizona Research Development office contact's calendar by Day 75 specifically to scope the funding-mechanism question, rather than letting it default to "figure it out after Day 90."
