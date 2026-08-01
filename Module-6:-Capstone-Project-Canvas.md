@@ -164,7 +164,7 @@ Word count (body): 258 / 300 max
 
 ******
 
-# # Task 4 — 90-Day AI Campus Champion Action Plan
+# Task 4 — 90-Day AI Campus Champion Action Plan
 
 **AI Campus Champions Capstone — Task 4, Part A (Module 6)**
 **Prepared by:** Aneta Kielar — Associate Professor, University of Arizona
