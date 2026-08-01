@@ -1,4 +1,4 @@
-# Week 4:
+# Week 4: Critical Thinking About AI
 
 <img width="1000" height="800" alt="Critical_Thinking_About_AI_Fairness" src="https://github.com/user-attachments/assets/4d4ef8b5-17bc-4fbc-8195-97f64dd9cf76" />
 
