@@ -81,6 +81,8 @@ Here you will find all my learning experiences from the [Summer 2026 program](ht
 
 [**Module 6 learning materials**](https://github.com/UA-AI2S/AI-Champions/wiki/Module-6:-Becoming-an-AI-Campus-Champion)
 
+[Project Canvas](https://github.com/akielar165/AICampusChampions/wiki/Module-6:-Capstone-Project-Canvas)
+
 ****
 
 ## Useful links
