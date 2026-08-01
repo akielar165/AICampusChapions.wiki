@@ -1,4 +1,4 @@
-# Week 5 AI and Governance Notes
+# Week 5: AI and Governance Notes
 Aneta Kielar Summer 2026
 
 <img width="900" height="800" alt="pblanding_image_vsusanne_cropped" src="https://github.com/user-attachments/assets/0883a216-1a4e-40fb-b9a6-9ea992f2ec1b" />NIST AI RMF 1.0 (2023) — Main Points
