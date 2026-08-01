@@ -111,7 +111,7 @@ Summary: UArizona's current guidance is strong on the compliance/data-governance
 # Reading 2: UNESCO Recommendation on the Ethics of Artificial Intelligence — Executive Summary (2021)
 _Unesco. (2022). Recommendation on the ethics of artificial intelligence. United Nations Educational, Scientific and Cultural Organization._
 
-**What It Is**
+**What It Is**:
 Adopted on 23 November 2021 by all 193 UNESCO Member States, this is the first global standard-setting instrument on AI ethics — the only document in this program so far adopted through unanimous international agreement rather than by a single national agency or research team. It emerged from three years of multidisciplinary consultation involving experts from over 150 countries. Like the NIST RMF, it's non-binding — Member States apply it "on a voluntary basis" — but unlike NIST, it carries a formal reporting obligation: under UNESCO's constitution, Member States must periodically report on steps taken toward implementation, giving it more institutional teeth than pure voluntary guidance despite not being enforceable law.
 
 The Foundational Structure: Values → Principles → Policy Actions
