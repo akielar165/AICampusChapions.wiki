@@ -89,4 +89,5 @@ Here you will find all my learning experiences from the [Summer 2026 program](ht
 
 * [Summer 2026 AI Campus Champions Participants' Page](https://github.com/UA-AIFluency/CampusChampions/wiki/Summer-2026)
 * [AI Tools & Tutorials](https://github.com/UA-AI2S/AI-Champions/wiki/AI-Tools--&-Tutorials)
+* [Course wiki](https://github.com/UA-AI2S/AI-Champions/wiki)
 
