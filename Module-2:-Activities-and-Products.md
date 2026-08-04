@@ -183,6 +183,9 @@ The audit question that follows from this is not only "what type of hallucinatio
 Task 1: Structured Tool Comparison — Five-Task Protocol [60 min]
 Purpose: Develop calibrated, evidence-based comparisons across LLM tools using a standardized protocol. 
 
+•	Acc. = Accuracy (rated 1–5; factual correctness of claims you can independently verify)
+•	Rel. = Relevance (rated 1–5; how well the output addresses the prompt)
+•	Fmt. = Format (rated 1–5; appropriateness of structure, length, and presentation)
 
 
 
