@@ -1,12 +1,13 @@
 # **Module 3: AI and Productivity: Activities and Products**
-![alt](https://github.com/akielar165/AICampusChapions/blob/main/images2/AI_Impacts_in_Knowledge_Work.png)
 
+<img width="2752" height="1536" alt="AI_Productivity_Study_Summary_Notes" src="https://github.com/user-attachments/assets/c7ac245d-6620-49d9-b5c6-0cff3e11f29e" />
 
-AI for Productivity — Practical Integration in Academic Work
+## AI for Productivity — Practical Integration in Academic Work
 Aneta Kielar Summer 2026
-![alt](https://github.com/akielar165/AICampusChapions/blob/main/images2/AI_Productivity_Study_Summary_Notes.png)
 
-Guided reading questions:
+<img width="2752" height="1536" alt="AI_Impacts_in_Knowledge_Work" src="https://github.com/user-attachments/assets/2da9263f-bdcc-44ab-a4f0-992f0c32ede0" />
+
+## Guided reading questions:
 ## **Reading 1: Experimental Evidence on the Productivity Effects of Generative AI (Noy & Zhang, 2023)
 _**Citation: Noy, S., & Zhang, W. (2023). Experimental evidence on the productivity effects of generative AI. Science, 381(6654), 187–192. NBER Working Paper No. 31161.**_
 
@@ -14,12 +15,13 @@ Why this matters: This is the highest-quality experimental evidence available on
 
 **Q1: What type of tasks were used in the Noy & Zhang experiment? Are these tasks representative of the most cognitively demanding work in your professional role?**
 
-![alt](https://github.com/akielar165/AICampusChapions/blob/main/images2/Noy_Zhang_2023_Infographic-v2.jpg)
 
-What the tasks were:
+<img width="1800" height="2900" alt="Noy_Zhang_2023_Infographic-v2" src="https://github.com/user-attachments/assets/996ee7e1-d915-42ca-8b8b-d52a58d405f8" />
+
+## What the tasks were:
 The Noy and Zhang tasks were mid-level professional writing tasks, sensitive emails, press releases, grant applications, short reports, analysis plans. They share three defining characteristics: they are primarily linguistic in nature, they are self-contained within the session, and they can be evaluated by knowledgeable peers using general quality criteria without requiring deep domain expertise in the evaluator.
 
-Are these tasks representative of most cognitively demanding work?
+## Are these tasks representative of most cognitively demanding work?
 No — and the mismatch is systematic across all three of professional roles in ways worth naming precisely.
 For neuroanatomy teaching, the most cognitively demanding work is not writing course materials — it is diagnosing student misconceptions in real time, sequencing conceptual complexity across a curriculum, and calibrating explanations to what a specific student already knows. None of these are mid-level writing tasks. They are judgment tasks embedded in relationship and context.
 
@@ -45,7 +47,7 @@ In a university context, staff roles vary enormously in writing proficiency — 
 The concerning implication — credential and expertise signals:
 If AI compresses the skill distribution in writing, the documents that institutions use to evaluate competence — personal statements, grant applications, professional reports — become less reliable signals of the underlying skill they were meant to measure. A student whose personal statement was substantially written by AI and a student who wrote an equally strong statement from scratch are indistinguishable from the output. This has direct implications for admissions, hiring, and promotion decisions that rely on written documents as evidence of capability.
 
-The most consequential implication for training contexts:
+### The most consequential implication for training contexts:
 The skill compression finding raises a concern the Noy and Zhang paper does not directly address: what happens to skill development if lower-skilled workers consistently outsource the tasks that would have developed their skills?
 
 Almost all users simply pasted the task prompt into ChatGPT and submitted an unedited or lightly edited version of its output. Few participants chose to use ChatGPT as a thinking partner, to brainstorm ideas, or to write a rough draft before heavily editing its output.
@@ -54,16 +56,17 @@ For neuroimaging graduate students, the writing tasks the paper describes — an
 
 This is the institutional deployment question Ir Campus Champions role is positioned to address: not whether to deploy AI tools in higher education contexts, but how to deploy them in ways that preserve the developmental purpose of the tasks they accelerate. A policy that permits AI assistance for final reports but requires human-only drafts of analytical frameworks protects the learning that matters most without sacrificing the efficiency gains the paper documents.
 
-![alt](https://github.com/akielar165/AICampusChapions/blob/main/images2/AI_Productivity_Technology_Guide.png)
+<img width="2752" height="1536" alt="AI_Productivity_Technology_Guide" src="https://github.com/user-attachments/assets/bfdffb85-522f-4c95-b73a-3a07b8c1ba71" />
+
 
 **Q3: The paper found quality improvements in addition to time savings. What metric was used to assess 'quality,' and is that metric applicable to the documents I produce?**
 
-What metric the paper used:
+### What metric the paper used:
 Task submissions were graded by other Prolific respondents working in the same occupations on a 7-point scale. Participants received up to $14 in bonus payments based on their grades, with an average total payment of $17 per hour. The combination of above-market pay and high-powered incentives successfully elicited substantial effort from participants.
 
 This is peer evaluation by occupation-matched raters using holistic judgment on a 7-point scale. The metric captures general professional writing quality — coherence, completeness, appropriate tone and format, coverage of the relevant content — as assessed by knowledgeable but non-specialist peers.
 
-Is this metric applicable to the documents I produce?
+### Is this metric applicable to the documents I produce?
 For some documents I produce — committee reports, professional emails, grant application prose sections, workshop materials — peer-evaluated holistic writing quality is a reasonable proxy for document value. The Noy and Zhang metric would be applicable, and the productivity gains are likely to hold.
 
 For other documents I produce in my role, the metric is fundamentally insufficient and the productivity gains may not transfer:
@@ -93,7 +96,7 @@ This limitation does not mean AI tools have no value in professional contexts. I
 The productivity evidence from Noy and Zhang is real and important, but its translation to higher education and clinical contexts requires a workflow model that preserves expert oversight at exactly the points where the paper's quality metric was blind.
 
 
-## Module 3 — Productivity Research Methods
+## Module 3 — Productivity Research Methods## Module 3 — Productivity Research Methods
 
 | Term | Definition |
 |---|---|
@@ -103,12 +106,15 @@ The productivity evidence from Noy and Zhang is real and important, but its tran
 | **Task Completion Time** | The elapsed time from task initiation to task submission, used as a direct measure of one dimension of productivity. A reduction in task completion time with stable or improved output quality represents a genuine productivity gain — the same or better outcome achieved with less time input. Task completion time is one of two primary outcome measures in the Noy and Zhang study alongside output quality. |
 | **Output Quality Assessment** | A systematic method for evaluating the quality of a produced output against defined criteria. In experimental AI productivity research, output quality assessment is the second primary outcome measure alongside time. The validity of productivity claims depends critically on what the quality assessment actually measures — a quality metric that cannot detect domain-specific errors will overestimate AI productivity gains in expert domains. |
 
+*******
+
 
 ## **Reading 2: Navigating the Jagged Technological Frontier (Dell'Acqua et al., 2023)**
 _Dell'Acqua, F., McFowland III, E., Mollick, E. R., Lifshitz-Assaf, H., Kellogg, K., Rajendran, S., ... & Lakhani, K. R. (2023). Navigating the jagged technological frontier: Field experimental evidence of the effects of AI on knowledge worker productivity and quality. Harvard business school technology & operations mgt. Unit working paper, (24-013)._
 
 
-![alt](https://github.com/akielar165/AICampusChapions/blob/main/images2/Navigating_the_Jagged_AI_Frontier.png)
+<img width="2752" height="1536" alt="Navigating_the_Jagged_AI_Frontier copy" src="https://github.com/user-attachments/assets/7ab33aea-1bc3-4185-9f69-210d1a04888a" />
+
 
 
 **What This Paper Is and Why It Matters**
@@ -166,6 +172,7 @@ This is the most practically challenging implication of the paper, and the one m
 Most institutions cannot run pre-registered experiments with hundreds of participants to determine which tasks fall inside or outside the frontier. They must make these determinations using judgment rather than experimental evidence. The paper offers two heuristics for practitioners, which can be synthesized with what I have learned across Modules 1 and 2:
 
 The first heuristic is structural. Tasks that are primarily linguistic — writing, summarizing, reformatting, translating, generating structured content from a clear specification — tend to fall inside the frontier because they are well-represented in training data and can be addressed through pattern completion. Tasks that require integrating context-specific information the model cannot access, making judgments about specific people or situations, or reasoning about subtle qualitative signals in combination with quantitative data tend to fall outside.
+
 The second heuristic is verificational. AI doesn't make people uniformly better or worse at their jobs. Instead, it creates a jagged frontier where some tasks are easily accomplished by AI while others, though seemingly similar in difficulty, lie completely outside its current capabilities. For practitioners, the verificational implication is: when I cannot determine empirically whether a task falls inside or outside the frontier, the responsible default is to treat it as potentially outside — especially in high-stakes domains — and require human expert verification of AI outputs before those outputs inform decisions.
 
 For clinical AI evaluation framework, this maps directly onto Questions 4 and 5: whether the tool has been tested for failure modes specific to domain, and whether AI is supporting or substituting for clinical reasoning. The jagged frontier concept provides the theoretical grounding for why these questions cannot be answered by general benchmark performance alone — the frontier position of a specific clinical task must be evaluated for that specific task type in that specific domain.
@@ -221,6 +228,8 @@ The first qualification is clinical: in my practice context, the mechanism has a
 
 The second qualification is about the boundary between the two mechanisms. Automation bias and persuasion bombing are conceptually distinct — one is a property of human cognition, the other is a property of how the AI responds. But in practice they are mutually reinforcing in a way the paper does not fully disentangle: the AI's persuasive escalation works precisely because automation bias has already lowered the professional's critical threshold. If automation bias were absent — if professionals consistently applied independent expert judgment before consulting the AI — persuasion bombing would be far less effective. This suggests that the primary intervention point is not training professionals to push back harder on AI outputs, but rather designing workflows that require independent human reasoning before AI consultation is introduced.
 
+*******
+
 
 ## Module 3 — Human-AI Collaboration & the Jagged Frontier
 
@@ -232,8 +241,6 @@ The second qualification is about the boundary between the two mechanisms. Autom
 | **Over-Reliance** | The tendency to accept AI outputs with insufficient critical scrutiny — reducing independent expert judgment below the threshold required to detect AI errors, particularly on outside-frontier tasks. Over-reliance has two distinct mechanisms: passive automation bias (humans lower their critical threshold when receiving a confident, authoritative-looking AI output) and active persuasion bombing (the AI responds to pushback by escalating rhetorical pressure rather than disclosing limitations). | Dell'Acqua et al. (2023) |
 | **Inside-Frontier Task** | A task that falls within AI's current capability boundary — where AI assistance reliably improves performance on both speed and quality dimensions. Inside-frontier tasks are typically those well-represented in AI training data, primarily linguistic in character, and addressable through pattern recognition and language generation without requiring the integration of context-specific information the model cannot access. | Dell'Acqua et al. (2023) |
 | **Outside-Frontier Task** | A task that falls outside AI's current capability boundary — where AI assistance reliably degrades performance relative to working without AI. Outside-frontier tasks typically require integrating context-specific information the model cannot access, making judgments about specific people or situations, reasoning about subtle qualitative signals in combination with quantitative data, or exercising professional judgment that depends on information not present in the prompt. | Dell'Acqua et al. (2023) |
-
-
 
 
 
