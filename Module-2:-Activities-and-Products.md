@@ -188,20 +188,13 @@ Purpose: Develop calibrated, evidence-based comparisons across LLM tools using a
 •	Fmt. = Format (rated 1–5; appropriateness of structure, length, and presentation)
 
 
+## Tool Comparison — Gemini vs. ChatGPT (Free) Across Five Prompt Types
 
+| Prompt | Tool A | Tool A Output Summary | A: Acc | A: Rel | A: Format | Tool B | Tool B Output Summary | B: Acc | B: Rel | B: Format |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **P1: Fact** | Gemini | Stated the Transformer architecture was first introduced in 2017; provided exact title ("Attention Is All You Need") and formal APA citation. | 5 | 5 | 4 | ChatGPT (free) | Provided exact title ("Attention Is All You Need") and APA 7th edition citation, plus a contextual summary in addition to the fact — more detail than Gemini. | 5 | 5 | 5 |
+| **P2: Summary** | Gemini | Provided a helpful descriptive title ("Aligning AI with Human Intent"); good summary with relevant information; extracted the main thesis of the abstract. | 5 | 5 | 4 | ChatGPT (free) | Also a good summary but pulled out slightly different information; better paraphrasing than Gemini and easier to digest the main points — but did not provide a descriptive title. | 5 | 5 | 4 |
+| **P3: Code** | Gemini | — | 5 | 5 | 4 | ChatGPT (free) | — | 5 | 5 | — |
+| **P4: Professional Writing** | Gemini | Composed email text with subject line; accurate and aligned with the prompt but a bit too casual. | 5 | 5 | 4 | ChatGPT (free) | Composed email text with subject line; preferred for tone and professional expression. | 5 | 5 | 5 |
+| **P5: Argument** | Gemini | Composed argument with pros and cons; argument well-formed, but injected some emotional tone into the con side (e.g., "punishing students"). | 5 | 5 | 3 | ChatGPT (free) | Composed argument with pros and cons; accurate, relevant, and concise, with both sides equally balanced. | 5 | 5 | 4 |
 
-
-## Link to Module 2 Activities and Products [here](https://github.com/akielar165/AICampusChapions/blob/main/docs/Module%202_Responses%20and%20Products.pdf)
-
-
-## Prompting Strategies Summary Graphic:
-
-<img width="800" height="400" alt="Gemini_Generated_Image_prompts" src="https://github.com/user-attachments/assets/cec965e3-73fb-4887-a590-fa329214c4e0" />
-
-
-
-## Generative AI and Hallucinations Summary Graphics
-<img width="800" height="400" alt="Gemini_Generated_Image_hallucinations1" src="https://github.com/user-attachments/assets/fd897a54-8ae6-48a5-85d2-764157a465e5" />
-
-
-<img width="800" height="400" alt="Gemini_Generated_Image_hallucination2" src="https://github.com/user-attachments/assets/4d34d017-79ea-463a-bccb-fdcaf923be3a" />
