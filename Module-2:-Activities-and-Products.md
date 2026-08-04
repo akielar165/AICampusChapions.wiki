@@ -12,7 +12,7 @@ Why this matters: This paper is the empirical foundation for the chain-of-though
 
 
 
-<img width="1408" height="768" alt="Gemini_Generated_Image_prompts" src="https://github.com/user-attachments/assets/cc176829-18a9-4efa-be53-4a90408ae34b" />
+<img width="800" height="600" alt="Gemini_Generated_Image_prompts" src="https://github.com/user-attachments/assets/cc176829-18a9-4efa-be53-4a90408ae34b" />
 
 
 ### Q1: What exactly is added to a prompt to make it a 'chain-of-thought' prompt? Reproduce the structure from Figure 1 in your own words.
