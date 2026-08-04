@@ -10,6 +10,11 @@ Citation: Wei, J., Wang, X., Schuurmans, D., Bosma, M., Xia, F., Chi, E., ... & 
 
 Why this matters: This paper is the empirical foundation for the chain-of-thought technique you will apply in Task 2. Understanding WHY CoT works (it models explicit intermediate reasoning steps) enables you to apply it deliberately rather than as a ritual.
 
+
+
+<img width="1408" height="768" alt="Gemini_Generated_Image_prompts" src="https://github.com/user-attachments/assets/cc176829-18a9-4efa-be53-4a90408ae34b" />
+
+
 ### Q1: What exactly is added to a prompt to make it a 'chain-of-thought' prompt? Reproduce the structure from Figure 1 in your own words.
 ### Answer: In standard few-shot prompting, each example in the prompt follows this format:
 
