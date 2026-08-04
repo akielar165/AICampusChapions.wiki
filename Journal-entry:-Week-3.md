@@ -1,11 +1,11 @@
 # **Module 3: AI and Productivity: Activities and Products**
 
-<img width="2752" height="1536" alt="AI_Productivity_Study_Summary_Notes" src="https://github.com/user-attachments/assets/c7ac245d-6620-49d9-b5c6-0cff3e11f29e" />
+<img width="1000" height="800" alt="AI_Productivity_Study_Summary_Notes" src="https://github.com/user-attachments/assets/c7ac245d-6620-49d9-b5c6-0cff3e11f29e" />
 
 ## AI for Productivity — Practical Integration in Academic Work
 Aneta Kielar Summer 2026
 
-<img width="2752" height="1536" alt="AI_Impacts_in_Knowledge_Work" src="https://github.com/user-attachments/assets/2da9263f-bdcc-44ab-a4f0-992f0c32ede0" />
+<img width="1000" height="800" alt="AI_Impacts_in_Knowledge_Work" src="https://github.com/user-attachments/assets/2da9263f-bdcc-44ab-a4f0-992f0c32ede0" />
 
 ## Guided reading questions:
 ## **Reading 1: Experimental Evidence on the Productivity Effects of Generative AI (Noy & Zhang, 2023)
@@ -16,7 +16,7 @@ Why this matters: This is the highest-quality experimental evidence available on
 **Q1: What type of tasks were used in the Noy & Zhang experiment? Are these tasks representative of the most cognitively demanding work in your professional role?**
 
 
-<img width="1800" height="2900" alt="Noy_Zhang_2023_Infographic-v2" src="https://github.com/user-attachments/assets/996ee7e1-d915-42ca-8b8b-d52a58d405f8" />
+<img width="1200" height="850" alt="Noy_Zhang_2023_Infographic-v2" src="https://github.com/user-attachments/assets/996ee7e1-d915-42ca-8b8b-d52a58d405f8" />
 
 ## What the tasks were:
 The Noy and Zhang tasks were mid-level professional writing tasks, sensitive emails, press releases, grant applications, short reports, analysis plans. They share three defining characteristics: they are primarily linguistic in nature, they are self-contained within the session, and they can be evaluated by knowledgeable peers using general quality criteria without requiring deep domain expertise in the evaluator.
@@ -56,7 +56,7 @@ For neuroimaging graduate students, the writing tasks the paper describes — an
 
 This is the institutional deployment question Ir Campus Champions role is positioned to address: not whether to deploy AI tools in higher education contexts, but how to deploy them in ways that preserve the developmental purpose of the tasks they accelerate. A policy that permits AI assistance for final reports but requires human-only drafts of analytical frameworks protects the learning that matters most without sacrificing the efficiency gains the paper documents.
 
-<img width="2752" height="1536" alt="AI_Productivity_Technology_Guide" src="https://github.com/user-attachments/assets/bfdffb85-522f-4c95-b73a-3a07b8c1ba71" />
+<img width="1000" height="850" alt="AI_Productivity_Technology_Guide" src="https://github.com/user-attachments/assets/bfdffb85-522f-4c95-b73a-3a07b8c1ba71" />
 
 
 **Q3: The paper found quality improvements in addition to time savings. What metric was used to assess 'quality,' and is that metric applicable to the documents I produce?**
@@ -113,7 +113,7 @@ The productivity evidence from Noy and Zhang is real and important, but its tran
 _Dell'Acqua, F., McFowland III, E., Mollick, E. R., Lifshitz-Assaf, H., Kellogg, K., Rajendran, S., ... & Lakhani, K. R. (2023). Navigating the jagged technological frontier: Field experimental evidence of the effects of AI on knowledge worker productivity and quality. Harvard business school technology & operations mgt. Unit working paper, (24-013)._
 
 
-<img width="2752" height="1536" alt="Navigating_the_Jagged_AI_Frontier copy" src="https://github.com/user-attachments/assets/7ab33aea-1bc3-4185-9f69-210d1a04888a" />
+<img width="1000" height="850" alt="Navigating_the_Jagged_AI_Frontier copy" src="https://github.com/user-attachments/assets/7ab33aea-1bc3-4185-9f69-210d1a04888a" />
 
 
 
