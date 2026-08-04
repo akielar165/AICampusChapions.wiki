@@ -95,6 +95,11 @@ There is no ground truth for verifying that the exemplars are teaching the right
 
 # Reading 2: Survey of Hallucination in Natural Language Generation (Ji et al., 2023)
 
+
+
+<img width="1408" height="768" alt="Gemini_Generated_Image_hallucination2" src="https://github.com/user-attachments/assets/77b9db46-a63f-4990-9d97-c702a666a650" />
+
+
 Guided reading questions (annotate answers as you go):
 Q1: How does Ji et al. formally define hallucination in NLG? What is the relationship between 'faithfulness' and 'factuality' in their framework?
 The formal definition:
