@@ -179,6 +179,14 @@ The audit question that follows from this is not only "what type of hallucinatio
 | **Factual Grounding** | The property of generated text being anchored in what is actually true about the world — not just in what the source document says. Requires that claims be verifiable against external authoritative sources: published evidence, established clinical guidelines, verified scientific consensus. A factually grounded output can be checked not only against what was provided but against the world. | Related to Ji et al.'s concept of factuality — "the quality of being actual or based on fact" — distinguished from faithfulness by using world knowledge, not source input, as the reference point. | Ji et al. (2023) |
 
 
+# Self-Paced Tasks
+Task 1: Structured Tool Comparison — Five-Task Protocol [60 min]
+Purpose: Develop calibrated, evidence-based comparisons across LLM tools using a standardized protocol. 
+
+
+
+
+
 
 ## Link to Module 2 Activities and Products [here](https://github.com/akielar165/AICampusChapions/blob/main/docs/Module%202_Responses%20and%20Products.pdf)
 
