@@ -99,26 +99,39 @@ There is no ground truth for verifying that the exemplars are teaching the right
 
 <img width="1000" height="600" alt="Gemini_Generated_Image_hallucination2" src="https://github.com/user-attachments/assets/77b9db46-a63f-4990-9d97-c702a666a650" />
 
+*****
+
+
 
 Guided reading questions (annotate answers as you go):
 Q1: How does Ji et al. formally define hallucination in NLG? What is the relationship between 'faithfulness' and 'factuality' in their framework?
+
 The formal definition:
 Within the context of NLP, hallucination is defined as generated content that is nonsensical or unfaithful to the provided source content. This is the most inclusive and standard definition. Hallucinated text gives the impression of being fluent and natural despite being unfaithful and nonsensical — it appears to be grounded in the real context provided, although it is actually hard to specify or verify the existence of such contexts.
+
 The faithfulness/factuality relationship:
 Faithfulness is defined as staying consistent and truthful to the provided source — an antonym to hallucination. Any work that tries to maximize faithfulness thus focuses on minimizing hallucination. Factuality refers to the quality of being actual or based on fact. Depending on what serves as the fact, factuality and faithfulness may or may not be the same.
+
 The paper then draws a precise distinction that many practitioners miss:
 Maynez et al. differentiate factuality from faithfulness by defining the fact to be world knowledge. In contrast, Dong et al. use the source input as the fact to determine factual correctness, making factuality indistinguishable from faithfulness. The paper adopts the definition from Maynez et al. because having such a distinction between source knowledge and world knowledge provides a more clear understanding.
+
 In plain terms: faithfulness means staying true to what was in the input. Factuality means staying true to what is actually true in the world. These can diverge in important ways.
+
 A model can be faithful but not factual — it accurately reflects what the source document said, but the source document was itself wrong. A model can be factual but not faithful — it generates something that is true about the world but was not in the source input and was not asked for.
 
 
 Q2: What is the difference between intrinsic and extrinsic hallucination? Give one example of each that could occur in an academic professional document.
+
 The distinction from the paper:
 Intrinsic hallucinations are generated output that contradicts the source content. Extrinsic hallucinations are generated output that cannot be verified from the source content — output that can neither be supported nor contradicted by the source. Notably, extrinsic hallucination is not always erroneous because it could be from factually correct external information. However, in most of the literature, extrinsic hallucination is still treated with caution because its unverifiable aspect increases the risk from a factual safety perspective.
+
 Example of intrinsic hallucination in an academic professional document:
 You are preparing a grant application and use AI to summarize your previous publication. Your paper reported that 73% of participants showed significant improvement on the primary outcome measure. The AI-generated summary states that 37% of participants showed significant improvement. The model has directly contradicted a specific numerical finding from the source document you provided. This is intrinsic hallucination — the error is detectable by comparing the output directly to the source.
+
 Example of extrinsic hallucination in an academic professional document:
 You ask AI to synthesize the evidence base for a section of a systematic review on aphasia treatment intensity. Your prompt provides five papers you want synthesized. The AI generates an accurate synthesis of those five papers but adds: "This finding is further corroborated by a 2022 meta-analysis by Robey and Schultz reporting effect sizes of d=0.74 across 31 intervention studies." Robey and Schultz published influential aphasia outcome research — but this specific 2022 meta-analysis does not exist. The model has generated a plausible-sounding citation that cannot be verified from your source material because it was never in your source material. This is extrinsic hallucination — the addition sounds authoritative, cannot be verified from what you provided, and in this case happens to be factually wrong.
+
+
 The danger contrast between the two examples is instructive: the intrinsic hallucination is more obviously detectable if you check the output against your source. The extrinsic hallucination requires independent literature verification — and a colleague who doesn't know the field well might not think to check a specific citation that sounds credible.
 
 Q3: The paper identifies several causes of hallucination in the training process. Which cause do you think is hardest to mitigate through prompt engineering alone?
@@ -146,9 +159,10 @@ The most consequential hallucination type is extrinsic factual hallucination ope
 
 Relational hallucination is also high-risk specifically in this context. Aphasia treatment planning requires correctly mapping patient profiles to intervention evidence. A model that correctly identifies a treatment approach and correctly identifies a patient profile but incorrectly connects them — recommending an approach with strong evidence for fluent aphasia to a non-fluent patient, for example — produces an output where every individual element is real but the clinical logic is wrong. This type of error is particularly hard to catch without aphasia-specific expertise precisely because the components are recognizable.
 
-For neuroimaging education:
+### For neuroimaging education:
 Temporal hallucination is the primary risk. Neuroimaging methodology is an area of active methodological debate and evolving standards — preprocessing pipelines, statistical thresholds, motion artifact handling, and reproducibility standards have all seen significant development in recent years. A model trained before specific methodological consensus emerged may present contested or superseded approaches with the same confidence as established ones. Graduate students designing their first studies are particularly vulnerable because they lack the methodological history to recognize when a recommended approach reflects an older standard.
-For neuroanatomy teaching:
+
+### For neuroanatomy teaching:
 Relational hallucination is the dominant risk. Neuroanatomy is a domain where the individual facts — structure names, locations, associated functions — are relatively stable and well-represented in training data. The errors most likely to appear are not wrong names but wrong connections: a structure correctly named but incorrectly associated with a pathway, a function correctly described but attributed to the wrong hemisphere or region. For undergraduates building their first neural schemas, a relational error is particularly dangerous because it creates a coherent but wrong framework that subsequent learning has to actively correct rather than simply build upon.
 
 The audit question that follows from this is not only "what type of hallucination is most likely?" but "which type would most easily pass undetected by someone at this stage of training?" — because that is the type that requires the most active, explicit verification protocol before AI outputs reach students or patients.
