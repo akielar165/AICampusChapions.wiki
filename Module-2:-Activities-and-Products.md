@@ -97,7 +97,7 @@ There is no ground truth for verifying that the exemplars are teaching the right
 
 
 
-<img width="1408" height="768" alt="Gemini_Generated_Image_hallucination2" src="https://github.com/user-attachments/assets/77b9db46-a63f-4990-9d97-c702a666a650" />
+<img width="1000" height="600" alt="Gemini_Generated_Image_hallucination2" src="https://github.com/user-attachments/assets/77b9db46-a63f-4990-9d97-c702a666a650" />
 
 
 Guided reading questions (annotate answers as you go):
