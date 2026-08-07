@@ -328,4 +328,11 @@ The module complicated this in two ways. First, the distinction between Haiku, S
 The practical implication for higher education is significant: institutional AI decisions should match the tool to the task rather than defaulting to the largest available model. Doing otherwise wastes resources and may introduce unnecessary data privacy exposure when powerful external APIs are used for tasks a smaller, locally deployable model could handle adequately.
 
 
+### Assumption 5: The Most Significant Complication — That AI Literacy Is Primarily About Using Tools
+
+Perhaps the deepest shift the module produced is a complication of what AI literacy actually means. The common framing — including in much of the public conversation about AI in higher education — treats AI literacy as primarily about learning to use AI tools effectively: how to prompt, which tools to choose, how to evaluate outputs.
+
+The module, anchored in the Bommasani et al. paper and extended through the AI Index, revealed that this framing is necessary but insufficient. The concepts of emergence and homogenization showed that even expert users of AI tools may be making consequential institutional decisions based on an incomplete understanding of the systems they are using. You cannot evaluate whether a vendor's AI tool is appropriate for student advising by using it well — you need to understand what foundation model it is built on, what data it was trained on, what failure modes it inherits, and what happens to institutional data when it flows through the system.
+
+The module in effect argued — through conceptual frameworks, historical arc, benchmarks, and adoption data — that genuine AI literacy for a Campus Champion requires understanding the ecosystem, not just the interface. That is a more demanding definition than most AI literacy initiatives currently embrace, and it is the one your program appears to be building toward.
 
