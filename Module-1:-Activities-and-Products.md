@@ -288,7 +288,7 @@ Step-by-step instructions:
 
 [Gemini-LLM-prompt-exploration-WEEK1.pdf](https://github.com/akielar165/AICampusChampions/blob/main/docs/Gemini-LLM-prompt-exploration-WEEK1.pdf)
 
-[Week 1-LLM-exploration-prompts.pdf](https://github.com/user-attachments/files/29233076/Week.1-LLM-exploration-prompts.pdf)
+[Week 1-LLM-exploration-prompts.pdf](https://github.com/akielar165/AICampusChampions/blob/main/docs/Week%201-LLM-exploration-prompts.pdf)
 
 [
 ](https://github.com/akielar165/AICampusChapions/blob/3f0415e5671035c373677e74058e30b3e777aa84/docs/Week%201-LLM-exploration-prompts.pdf)
