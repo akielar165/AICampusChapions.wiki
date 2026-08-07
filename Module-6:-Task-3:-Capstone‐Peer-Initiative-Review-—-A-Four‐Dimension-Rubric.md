@@ -1,4 +1,4 @@
-# Task 3: Peer Initiative Review — Crete a Four-Dimension Rubric 
+# Task 3: Peer Initiative Review — Create a Four-Dimension Rubric 
 
 Purpose: Develop the peer review skills needed to provide substantive, constructive feedback on institutional design work — a core competency for AI Campus Champions who will advise colleagues and review proposals.
 
