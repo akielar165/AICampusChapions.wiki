@@ -1,9 +1,9 @@
 # Module 1: AI Foundations — What Is AI and Why Does It Matter Now?
 Aneta Kielar Summer 2026
 
-Summer 2026: Module 1 Activities
+## Summer 2026: Module 1 Activities
 
-<img width="900" height="800" alt="Week1_AI_Foundations_Student_Revision_Guide" src="https://github.com/user-attachments/assets/ccbc2192-e462-44d5-bb84-3f500deabfc3" />
+<img width="800" height="600" alt="Week1_AI_Foundations_Student_Revision_Guide" src="https://github.com/user-attachments/assets/ccbc2192-e462-44d5-bb84-3f500deabfc3" />
 
 
 ## **Notes from Reading 1** : Bommasani et al. ##
@@ -258,7 +258,11 @@ Compute scaling:
 Compute scaling refers to the practice of training AI models using progressively larger amounts of computational resources — more processing power, more memory, more energy, running for longer periods — and the observation that doing so tends to produce more capable models.
 
 
+*******
+
+
 ### Task 2: Concept Map of AI landscape
+
 Purpose: Establish a documented, comparable first-contact baseline with an LLM using a standardized protocol that probes distinct capability and limitation dimensions. 
 
 ![Concept Map Week1]<img width="800" height="500" alt="Concept-Map_Week1_Kielar" src="https://github.com/user-attachments/assets/4b468c79-e476-4119-9e36-dda475f4f8a0" />
@@ -268,6 +272,8 @@ Purpose: Establish a documented, comparable first-contact baseline with an LLM u
 
 
 ## **Task 3: Structured LLM Exploration**
+Purpose	Establish a documented, comparable first-contact baseline with an LLM using a standardized protocol that probes distinct capability and limitation dimensions. This baseline is referenced in Module 2's tool comparison.
+
 — Five-Prompt Protocol [45 min]
 Step-by-step instructions:
 
@@ -289,3 +295,37 @@ Step-by-step instructions:
 [Gemini-LLM-prompt-exploration-WEEK1.pdf](https://github.com/akielar165/AICampusChampions/blob/main/docs/Gemini-LLM-prompt-exploration-WEEK1.pdf)
 
 [Week 1-LLM-exploration-prompts.pdf](https://github.com/akielar165/AICampusChampions/blob/main/docs/Week%201-LLM-exploration-prompts.pdf)
+
+*******
+
+### Task 4: Reflection Journal — Entry 1 [30 min]
+Purpose	Consolidate module learning through structured written reflection that connects conceptual content to your specific professional practice. 
+
+### Response: Assumption 1: Confirmed — AI is Moving Faster Than Institutions Can Manage
+Going into this module, you likely held a general sense that AI was advancing rapidly. What the module confirmed — and sharpened into something more precise — is that the speed is not uniform across domains, and the governance gap is a documented, measurable phenomenon rather than just a general worry.
+
+The AI Index finding that reported AI-related incidents rose to 233 in 2024, a record high and a 56.4% increase over 2023, while organizations acknowledge responsible AI risks but mitigation efforts lag gives that intuition an empirical spine. It is not that people aren't aware of the risks — 78% of organizations are using AI. It is that awareness and action are decoupled. That confirmation matters because it justifies the urgency of programs like yours, grounded in evidence rather than anxiety.
+
+
+### Assumption 2: Challenged — That AI Tools Are Roughly Interchangeable
+Many people coming into contact with AI tools assume that ChatGPT, Claude, Gemini, and similar tools are essentially the same thing with different branding — the way one spreadsheet application is largely interchangeable with another.
+
+This module directly challenged that assumption at several levels. The distinction between foundation models and fine-tuned derivatives showed that what looks like product diversity often masks deep architectural similarity — while also showing that genuinely independent foundation models (Claude, GPT, Gemini, Llama) have meaningfully different training approaches, failure modes, and behavioral dispositions. The table of foundation model families made this concrete: open-weight models like Llama carry different institutional implications than proprietary API models like Claude, not because one is better, but because they embed fundamentally different relationships between the institution and the AI provider.
+
+The complication underneath the challenge is this: the tools are similar enough that the interchangeability assumption is not entirely wrong — they share architectural roots, transformer-based designs, and overlapping training data. But they are different enough that treating them as identical when making institutional decisions is genuinely risky. That nuance — similar but not the same, and the differences matter precisely in the ways that are hardest to see — is one of the module's most practically useful contributions.
+ 
+### Assumption 3: Complicated — That AI "Learns" and "Understands"
+This is perhaps the assumption the module most productively complicated. Most people who use AI tools develop an intuitive sense that the model is learning from the conversation, remembering what was said, and understanding what is meant. The language we use — "Claude knows," "the model thinks," "it understood my question" — reinforces this impression.
+
+The module introduced a set of distinctions that complicate this without dismissing it. In-context learning is real — within a session, the model genuinely adjusts its behavior based on what has been exchanged. But this is categorically different from the model updating its weights, which is what actual learning in the machine learning sense means. The model that answers your question tomorrow has not been changed by your conversation today. Memory systems that give the appearance of continuity are external retrieval mechanisms, not genuine retention.
+What changed is not the abandonment of the "learning" framing — it remains a useful shorthand — but the acquisition of a more precise mental model underneath it. That precision matters when evaluating vendor claims ("our AI learns from your institution"), when thinking about privacy ("does student data persist in the model?"), and when explaining AI behavior to skeptical colleagues who have noticed the model sometimes "forgets" what was discussed.
+ 
+### Assumption 4: Complicated — That Bigger Is Better
+A natural assumption about AI systems is that more powerful, more capable, larger models are simply better and should always be preferred. The Campus Champions context might reinforce this — if you're advising colleagues on which AI tools to use, the instinct is to recommend the most capable option.
+
+The module complicated this in two ways. First, the distinction between Haiku, Sonnet, and Opus showed that the tiers are purpose-built for different tasks rather than arranged in a simple quality hierarchy — a fast, cheap model is genuinely better than a slow, expensive one for high-volume, lower-complexity tasks. Second, the AI Index finding that Microsoft's Phi-3-mini, with just 3.8 billion parameters, achieved benchmark scores in 2024 that previously required a 540-billion-parameter model — a 142-fold reduction in size in just over two years directly challenges the equation of size with capability. DEV Community
+
+The practical implication for higher education is significant: institutional AI decisions should match the tool to the task rather than defaulting to the largest available model. Doing otherwise wastes resources and may introduce unnecessary data privacy exposure when powerful external APIs are used for tasks a smaller, locally deployable model could handle adequately.
+
+
+
