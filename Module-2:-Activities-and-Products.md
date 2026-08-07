@@ -204,7 +204,7 @@ Both Gemini and free version of ChatGPT 4.0 did what they were asked. For P1 bot
 *******
 
  Task 2 and Task 3 Products can be found in the pdf file:
-[document](<docs/Module 2_Responses and Products.pdf>)
+[document](https://github.com/akielar165/AICampusChampions/blob/main/docs/Module%202_Responses%20and%20Products.pdf)
 
 ## Task 2: Prompt Engineering Lab - Four-iteration refinement [60 min]
 Purpose: Apply zero-shot, role-specification, few-shot, and chain-of-thought prompting strategies to a real professional task through documented iteration. The learning is in the iteration process, not the final output.
