@@ -7,6 +7,21 @@ Journal Entry Week 1
 
 
 *******
+## Module 1 — Foundation Model Comparison
+
+| | Claude | ChatGPT | Gemini |
+|---|---|---|---|
+| **Developer** | Anthropic | OpenAI | Google DeepMind |
+| **Foundation** | Independent | Independent | Independent |
+| **Architecture** | Transformer-based | Transformer-based | Transformer-based |
+| **Training approach** | Constitutional AI | RLHF + proprietary | RLHF + proprietary |
+| **Underlying biases / failure modes** | Distinct | Distinct | Distinct |
+	
+They share a family resemblance — but they are not the same system, and they don't share the same failure modes. That distinction matters when institutions are making decisions about which tools to adopt and for what purposes.
+
+*********
+
+
 
 PROMPT A:
 What assumption about AI did this module confirm, challenge, or complicate? Describe the assumption and what changed. (Sentence starter: 'Before this module, I assumed AI... After reading/exploring, I now understand...')
