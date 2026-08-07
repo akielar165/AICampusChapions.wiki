@@ -200,3 +200,89 @@ Purpose: Develop calibrated, evidence-based comparisons across LLM tools using a
 
 ## Summary Synthesis: 
 Both Gemini and free version of ChatGPT 4.0 did what they were asked. For P1 both tools produced correct response. ChatGPT was more detailed and provided helpful contextual summary. Response to P2: abstract summary was also comparable. Gemini provided helpful descriptive tile, but ChatGPT did not. For P4 the response was comparable. The tone was mor professional for with ChatGPT. P5: argument was more balanced with ChatGPT. Gemini provided argument with cons weighted slightly more heavily. The argument included emotional expressions e.g., “falsely accusing innocent students…” In general, both tools perform similarly on the fact finding and summarization tasks. For professional writing I would prefer ChatGPT because it provided more refined responses. 
+
+*******
+
+
+## Task 2: Prompt Engineering Lab - Four-iteration refinement [60 min]
+Purpose: Apply zero-shot, role-specification, few-shot, and chain-of-thought prompting strategies to a real professional task through documented iteration. The learning is in the iteration process, not the final output.
+
+
+## Task 3: Hallucination Detection Audit [45 min]
+Purpose: Apply the Ji et al. (2023) hallucination taxonomy to five AI-generated texts, developing the fact-checking discipline essential for professional AI use. Calibrate your detection accuracy against the provided answer key.
+
+
+## Task 4: AI Tool Landscape Annotation [15 min]
+Purpose: Create a personally annotated, role-specific map of generative AI tools organized by modality, access status, and institutional fit — a working reference you will update throughout the workshop.
+
+
+## AI Tool Governance Comparison — Data Retention, Access Tiers & Institutional Risk
+
+> **Vendor policy details verified as of: _[insert your verification date]_.** Retention windows, tier names, and training-opt-in terms below change frequently — reconfirm against each vendor's current documentation before relying on specific figures.
+
+| Tool | Modality | Access Status | Best Use Case for My Role | Risk Summary |
+|---|---|---|---|---|
+| **[Claude](#claude-anthropic)** (Anthropic) | Multimodal | Free and paid (personal subscription) | Research and coding | Consumer tiers are not HIPAA compliant and require manual training opt-out; clinical use needs Enterprise + BAA + ZDR. |
+| **[ChatGPT-4o](#chatgpt-4o-openai)** (OpenAI) | Text | Free and paid | Summarization, learning, teaching materials | Consumer tiers may train on data and lack admin controls; legal holds can override retention policy; not appropriate for PHI. |
+| **[Google Colab AI](#google-colab-ai-google)** (Google) | Text, code | Free and paid | Running code/applications for research | Consumer Colab and Colab Enterprise have fundamentally different privacy terms; only Enterprise/Vertex AI carries a no-training guarantee. |
+| **[Whisper](#whisper-openai)** (OpenAI) | Audio | Free / open source | Transcription of audio files | Three different "Whisper" products with different governance; only API + BAA + ZDR, or self-hosting, is HIPAA-appropriate. |
+
+---
+
+### Claude (Anthropic)
+
+**Training opt-out:** Only Commercial/Enterprise tiers prohibit data training by default — Free, Pro, and Max users must change privacy settings to prevent training use.
+
+**HIPAA:** Free, Pro, and Max are not HIPAA compliant. Enterprise can be configured for HIPAA via a Business Associate Agreement (BAA), Zero Data Retention (ZDR), and audit logging.
+
+**API retention:** Stricter default (7 days) than consumer tiers — privacy-conscious institutions building internal tools should use the API, not consumer accounts.
+
+**The "Pro account" trap:** Faculty/staff using personal Pro accounts for work are governed by consumer terms, not institutional terms. Pro is not a professional-grade data protection tier despite the name and cost.
+
+**Shadow AI risk:** Employees who accept the September 2025 training opt-in on personal accounts, then use them for work, have unknowingly placed institutional data into a 5-year training pipeline without organizational oversight or authorization.
+
+**Clinical floor:** No tier below Enterprise + signed BAA + ZDR is appropriate for any patient-identifiable information under HIPAA — non-negotiable regardless of how the tool is used.
+
+**The right question for any AI vendor:** "Which tier is this deployment on, is there a signed BAA, and is ZDR enabled?" — not "is this AI safe to use with patients?"
+
+---
+
+### ChatGPT-4o (OpenAI)
+
+**Training/tiers:** Free and Plus are built for individual users; submitted data may be used for training unless the user opts out. Neither tier is appropriate for enterprise use given the lack of admin controls, audit capabilities, and data governance.
+
+**API retention:** Published default is up to 30 days for abuse monitoring, after which inputs/outputs are deleted. ZDR endpoints never log or retain inputs/outputs and don't retain them for application state.
+
+**Legal-hold lesson:** The NYT court order affecting OpenAI (April–September 2025) is a reminder that vendor retention policies can be overridden by legal obligations neither vendor nor institution controls — an argument for ZDR at Enterprise tier, since data never retained cannot be subject to a legal hold. Applies to both OpenAI and Anthropic deployments.
+
+**Retention specifics:** Consumer chat retention is indefinite until deleted; API default is 30 days (longer than Claude API's 7 days). ZDR brings both to an equivalent zero-retention standard.
+
+**Clinical:** Neither Free nor Plus/Pro is appropriate for patient-identifiable clinical data regardless of opt-out status. ChatGPT for Healthcare is a dedicated compliance tier; Claude's healthcare compliance instead goes through Enterprise + BAA configuration.
+
+---
+
+### Google Colab AI (Google)
+
+Two categorically different products share the "Colab" name, with fundamentally different data retention and privacy policies — which matters enormously for institutional use.
+
+**Consumer Colab (Free / Pro / Pro+):** AI features are powered by Gemini under Google's consumer terms. With conversation history off, new chats are saved up to 72 hours so Google can provide the service and process feedback; with history on, chats are saved until auto-deletion per the auto-delete control. For Google Workspace organizations, check whether Colab and Drive use is covered by your org's data processing terms and retention policies; obtain written consent before uploading personal data; and perform a lightweight data protection impact assessment for sensitive workloads. Consumer Colab AI data may be used to improve Google's models unless actively managed in Google Account settings. Accessing Gemini through Google Cloud's Vertex AI carries a contractual guarantee that data is not used to train foundation models — standard consumer Colab does not carry that guarantee.
+
+**HIPAA (consumer):** Not HIPAA compliant and no BAA pathway — the same limitation that applies to Gemini in Chrome (no ISO, SOC, or FedRAMP support; not covered by Google's BAA).
+
+**Colab Enterprise:** A Google Cloud product governed by enterprise terms, categorically different. Gemini in Colab Enterprise provides chat, code completion/generation, and code explanations under Google Cloud's enterprise data commitments — data is not used for model training, IAM controls govern access, and organizational admins control retention. Admins can allow users to delete individual conversations, set automated retention on inactive conversations (3 months, 18 months, or 3 years), or retain conversations indefinitely for the organization.
+
+---
+
+### Whisper (OpenAI)
+
+There are at least three distinct "Whisper AI" products, with very different governance implications — this distinction matters more than the retention policy itself.
+
+**(1) OpenAI Whisper (open-source model via OpenAI's API):** Governed by OpenAI's standard API data policy. Inputs and outputs may be securely retained up to 30 days to provide services and identify abuse, then removed unless legally required; ZDR is available for eligible endpoints with qualifying use cases. API data is not used to train OpenAI's models — this applies to Whisper API audio just as to text.
+**Clinical floor:** Whisper via API + signed BAA + ZDR = HIPAA eligible. Standard Whisper API alone = not HIPAA compliant (Whisper does not sign a BAA as a standalone tool; standard endpoints retaining data up to 30 days are unsuitable for PHI). BAA coverage applies only to API services with ZDR-eligible endpoints.
+
+**(2) WhisperAI (whisperai.com) — a separate third-party company, not OpenAI:** Uses OpenAI's Whisper API for processing but stores audio and transcriptions on its own infrastructure until you delete them. Retention is 30 days maximum for abuse monitoring; no content used for model training; a Data Processing Agreement and Standard Contractual Clauses are in place; transcriptions are saved in access-controlled PostgreSQL databases. This layered data flow means evaluating the governance of two separate organizations, not one.
+
+**(3) Self-hosted Whisper:** OpenAI released Whisper as open-source model weights that organizations can download and run entirely on their own infrastructure — no audio ever leaves the institution's systems. The most privacy-protective option and most relevant to clinical settings, but the institution assumes responsibility for all HIPAA administrative, physical, and technical safeguards itself, since no OpenAI BAA applies. Self-hosting eliminates the cloud retention problem entirely but transfers full compliance responsibility to the institution.
+
+
+
