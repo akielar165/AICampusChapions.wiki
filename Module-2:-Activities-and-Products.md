@@ -180,7 +180,7 @@ The audit question that follows from this is not only "what type of hallucinatio
 
 
 # Self-Paced Tasks
-Task 1: Structured Tool Comparison — Five-Task Protocol [60 min]
+## Task 1: Structured Tool Comparison — Five-Task Protocol [60 min]
 Purpose: Develop calibrated, evidence-based comparisons across LLM tools using a standardized protocol. 
 
 •	Acc. = Accuracy (rated 1–5; factual correctness of claims you can independently verify)
@@ -198,3 +198,5 @@ Purpose: Develop calibrated, evidence-based comparisons across LLM tools using a
 | **P4: Professional Writing** | Gemini | Composed email text with subject line; accurate and aligned with the prompt but a bit too casual. | 5 | 5 | 4 | ChatGPT (free) | Composed email text with subject line; preferred for tone and professional expression. | 5 | 5 | 5 |
 | **P5: Argument** | Gemini | Composed argument with pros and cons; argument well-formed, but injected some emotional tone into the con side (e.g., "punishing students"). | 5 | 5 | 3 | ChatGPT (free) | Composed argument with pros and cons; accurate, relevant, and concise, with both sides equally balanced. | 5 | 5 | 4 |
 
+## Summary Synthesis: 
+Both Gemini and free version of ChatGPT 4.0 did what they were asked. For P1 both tools produced correct response. ChatGPT was more detailed and provided helpful contextual summary. Response to P2: abstract summary was also comparable. Gemini provided helpful descriptive tile, but ChatGPT did not. For P4 the response was comparable. The tone was mor professional for with ChatGPT. P5: argument was more balanced with ChatGPT. Gemini provided argument with cons weighted slightly more heavily. The argument included emotional expressions e.g., “falsely accusing innocent students…” In general, both tools perform similarly on the fact finding and summarization tasks. For professional writing I would prefer ChatGPT because it provided more refined responses. 
