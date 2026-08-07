@@ -285,4 +285,11 @@ There are at least three distinct "Whisper AI" products, with very different gov
 **(3) Self-hosted Whisper:** OpenAI released Whisper as open-source model weights that organizations can download and run entirely on their own infrastructure — no audio ever leaves the institution's systems. The most privacy-protective option and most relevant to clinical settings, but the institution assumes responsibility for all HIPAA administrative, physical, and technical safeguards itself, since no OpenAI BAA applies. Self-hosting eliminates the cloud retention problem entirely but transfers full compliance responsibility to the institution.
 
 
+## Whisper Deployment Options — Summary Table
 
+| Deployment | Audio Retention | Training Use | HIPAA Pathway | Clinical Suitability |
+|---|---|---|---|---|
+| **Standard Whisper API** | 30 days default | Not used for training | No BAA — not HIPAA eligible | Not suitable for PHI |
+| **Whisper API + BAA + ZDR** | Zero retention | Not used for training | HIPAA eligible | Suitable with proper setup |
+| **WhisperAI.com** | Until deleted by user | Not for training (per their policy) | Not confirmed | Requires independent BAA verification |
+| **Self-hosted Whisper** | Controlled by institution | None — model is local | Institution's own responsibility | Highest privacy; institution bears full compliance burden |
