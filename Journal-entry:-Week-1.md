@@ -17,7 +17,7 @@ Journal Entry Week 1
 | **Training approach** | Constitutional AI | RLHF + proprietary | RLHF + proprietary |
 | **Underlying biases / failure modes** | Distinct | Distinct | Distinct |
 	
-They share a family resemblance — but they are not the same system, and they don't share the same failure modes. That distinction matters when institutions are making decisions about which tools to adopt and for what purposes.
+_They share a family resemblance — but they are not the same system, and they don't share the same failure modes. That distinction matters when institutions are making decisions about which tools to adopt and for what purposes._
 
 *********
 
