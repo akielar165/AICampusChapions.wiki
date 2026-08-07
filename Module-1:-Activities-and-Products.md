@@ -286,7 +286,7 @@ Step-by-step instructions:
 [Click here to view the LLM Exploration Table (PDF)](https://github.com/akielar165/AICampusChapions/blob/main/docs/Week%201-LLM-exploration-prompts.pdf)
 
 
-[Gemini-LLM-prompt-exploration-WEEK1.pdf](https://github.com/user-attachments/files/29233061/Gemini-LLM-prompt-exploration-WEEK1.pdf)
+[Gemini-LLM-prompt-exploration-WEEK1.pdf](https://github.com/akielar165/AICampusChampions/blob/main/docs/Gemini-LLM-prompt-exploration-WEEK1.pdf)
 
 [Week 1-LLM-exploration-prompts.pdf](https://github.com/user-attachments/files/29233076/Week.1-LLM-exploration-prompts.pdf)
 
